@@ -24,7 +24,7 @@ python3 -m http.server 8000   # then open http://localhost:8000
   title     = {Architect-Ant: Editable Automatic Furnishing of Architectural Floor Plans},
   author    = {Rodionov, Fedor and Cveji{\'c}, Aleksandar and Birsak, Michael and
                Femiani, John and Wonka, Peter},
-  booktitle = {International Conference on Learning Representations (ICLR)},
+  booktitle = {Proceedings of the International Conference on Learning Representations (ICLR)},
   year      = {2027}
 }
 ```
