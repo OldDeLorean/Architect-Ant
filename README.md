@@ -20,11 +20,11 @@ python3 -m http.server 8000   # then open http://localhost:8000
 ## Citation
 
 ```bibtex
-@article{rodionov2026architectant,
-  title   = {Architect-Ant: Editable Automatic Furnishing of Architectural Floor Plans},
-  author  = {Rodionov, Fedor and Cveji{\'c}, Aleksandar and Birsak, Michael and
-             Femiani, John and Wonka, Peter},
-  journal = {arXiv preprint arXiv:2606.10953},
-  year    = {2026}
+@inproceedings{rodionov2027architectant,
+  title     = {Architect-Ant: Editable Automatic Furnishing of Architectural Floor Plans},
+  author    = {Rodionov, Fedor and Cveji{\'c}, Aleksandar and Birsak, Michael and
+               Femiani, John and Wonka, Peter},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2027}
 }
 ```
