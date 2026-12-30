@@ -1,0 +1,1881 @@
+{
+ "assets": {
+  "holodeck-4054": {
+   "method": "holodeck",
+   "source_id": "colorful_4054_F1_scaled",
+   "sha256": "d6b1345d29425c78e8e46bd52cf91d718f55b1d6064bb344a6c49f9c026bb804",
+   "glb_bytes": 2061080
+  },
+  "ant-4054": {
+   "method": "architect_ant",
+   "source_id": "colorful_4054_F1_scaled",
+   "sha256": "54c9b74b23b4a60ad80ea850236c72594200004e5f665a0e14b47f7625e4b11b",
+   "glb_bytes": 863948
+  },
+  "holodeck-743": {
+   "method": "holodeck",
+   "source_id": "high_quality_743_F1_scaled",
+   "sha256": "fb791c56ee53ca1ee59c61ea4c580c0cd4bc1805967733b345210c6e2be064cd",
+   "glb_bytes": 3112856
+  },
+  "ant-743": {
+   "method": "architect_ant",
+   "source_id": "high_quality_743_F1_scaled",
+   "sha256": "2b7927b1d5618543880905999f48fc8e27a58fa155bf62fba4e444f25bc56c5b",
+   "glb_bytes": 745128
+  },
+  "ant-10605": {
+   "method": "architect_ant",
+   "source_id": "high_quality_architectural_10605_F1_scaled",
+   "sha256": "15d6c6ea1c120e25ac9ee52ead46c296d903649996729bda633103515da487bf",
+   "glb_bytes": 507004
+  },
+  "holodeck-10605": {
+   "method": "holodeck",
+   "source_id": "high_quality_architectural_10605_F1_scaled",
+   "sha256": "227a6ed7747c58d6ec9bb4c1e051f9a35a576317a94bc34b13e585f185773294",
+   "glb_bytes": 2867528
+  },
+  "ant-12597": {
+   "method": "architect_ant",
+   "source_id": "high_quality_architectural_12597_F1_scaled",
+   "sha256": "421af61722da423350af1fe90e2c014e75781d16c6736803795bac137286844d",
+   "glb_bytes": 736956
+  },
+  "holodeck-12597": {
+   "method": "holodeck",
+   "source_id": "high_quality_architectural_12597_F1_scaled",
+   "sha256": "8cf409720df688763787f8cbd061870239eb91df24bb3d40ef8544498436ae99",
+   "glb_bytes": 1263696
+  },
+  "holodeck-14201": {
+   "method": "holodeck",
+   "source_id": "high_quality_architectural_14201_F1_scaled",
+   "sha256": "080d89eef632442f8f121d7e6a4c8d266cfd3260fbe844c691963ccbaa57900d",
+   "glb_bytes": 3853012
+  },
+  "ant-14201": {
+   "method": "architect_ant",
+   "source_id": "high_quality_architectural_14201_F1_scaled",
+   "sha256": "2e9fe3bfd35efb8155cccc89502aed07daf91d8501baebf47a8647c737a6a932",
+   "glb_bytes": 908064
+  },
+  "holodeck-14646": {
+   "method": "holodeck",
+   "source_id": "high_quality_architectural_14646_F1_scaled",
+   "sha256": "7d14b5eb5b1a954e9373e0e78b9a0e1fe4285cbb74f79cd680f3acfab3d59928",
+   "glb_bytes": 2353604
+  },
+  "ant-14646": {
+   "method": "architect_ant",
+   "source_id": "high_quality_architectural_14646_F1_scaled",
+   "sha256": "6b35dfcd2bb4553f1b3e5f33fde8c7892288317ef438496b5e87dc2aada22772",
+   "glb_bytes": 771964
+  },
+  "ant-3910": {
+   "method": "architect_ant",
+   "source_id": "high_quality_architectural_3910_F1_scaled",
+   "sha256": "83b8431916ccee00094b757b38f12fc7d2b38fe9d34ecabf3a5a1aa4af3e4b76",
+   "glb_bytes": 1009648
+  },
+  "holodeck-3910": {
+   "method": "holodeck",
+   "source_id": "high_quality_architectural_3910_F1_scaled",
+   "sha256": "89e368cf04b7e066be4f1af265c5c3cb1b9ec816c404943ad2dff81fc888ec0d",
+   "glb_bytes": 3581044
+  },
+  "ant-6001": {
+   "method": "architect_ant",
+   "source_id": "high_quality_architectural_6001_F1_scaled",
+   "sha256": "00fc153afd1a7a6a8bf7ecb878596b50866e40955ff613ceaff15ec0bdc2da19",
+   "glb_bytes": 666832
+  },
+  "holodeck-6001": {
+   "method": "holodeck",
+   "source_id": "high_quality_architectural_6001_F1_scaled",
+   "sha256": "9c68d58cda85a7bbf27ac8e2491a744a91a82ea085f96348d4c91792bcae438d",
+   "glb_bytes": 2091416
+  },
+  "ant-7598": {
+   "method": "architect_ant",
+   "source_id": "high_quality_architectural_7598_F1_scaled",
+   "sha256": "2f7cb6144e872b293cce498b21d0cbb0f2bb4c76102679f0ae8e688aec359c50",
+   "glb_bytes": 904492
+  },
+  "holodeck-7598": {
+   "method": "holodeck",
+   "source_id": "high_quality_architectural_7598_F1_scaled",
+   "sha256": "109d90b3a0d550744d13c2f882e34a77b527ce9489be085a4ee21e71253513c5",
+   "glb_bytes": 4093856
+  },
+  "ant-9157": {
+   "method": "architect_ant",
+   "source_id": "high_quality_architectural_9157_F1_scaled",
+   "sha256": "160eca890794b72314df907b763cb341e87e73dd00930ad9bd62bb0dbf9ac988",
+   "glb_bytes": 806096
+  },
+  "holodeck-9157": {
+   "method": "holodeck",
+   "source_id": "high_quality_architectural_9157_F1_scaled",
+   "sha256": "c8287ca8793449a4dbfc435e0381487218290672a63f846c32b0fa5e73ba3ea3",
+   "glb_bytes": 2542220
+  },
+  "holodeck-9318": {
+   "method": "holodeck",
+   "source_id": "high_quality_architectural_9318_F1_scaled",
+   "sha256": "f49ac2a9210c3af1d51dcb803aa1bad301ecfac08834350402e936c040ab2a2c",
+   "glb_bytes": 1950156
+  },
+  "ant-9318": {
+   "method": "architect_ant",
+   "source_id": "high_quality_architectural_9318_F1_scaled",
+   "sha256": "2ed3cfecdea44a2d5105a52773d4a6782d0b4f779574da9f644253bbde2522fa",
+   "glb_bytes": 700692
+  },
+  "holodeck-13117": {
+   "method": "holodeck",
+   "source_id": "high_quality_13117_F1_scaled",
+   "sha256": "82eb8af062274b8f40653713466df7e622264cc7adf001b96aabc76213815c61",
+   "glb_bytes": 2507852
+  },
+  "ant-13117": {
+   "method": "architect_ant",
+   "source_id": "high_quality_13117_F1_scaled",
+   "sha256": "32d1f4be0cf626ad739bb4082bf3dfdaa4b32d7fde33f05d3f98045431c8829d",
+   "glb_bytes": 683256
+  },
+  "ant-20188": {
+   "method": "architect_ant",
+   "source_id": "high_quality_20188_F1_scaled",
+   "sha256": "bb95357a269f0f8207b7ec23c617124b8fec60a444caf8259ee5d4f5d6ca171e",
+   "glb_bytes": 438568
+  },
+  "holodeck-20188": {
+   "method": "holodeck",
+   "source_id": "high_quality_20188_F1_scaled",
+   "sha256": "bba621fbe8884a46cca219ae76d9f3d9faea78924e02b1ca5698d561824949b5",
+   "glb_bytes": 1512536
+  },
+  "ant-10702": {
+   "method": "architect_ant",
+   "source_id": "high_quality_architectural_10702_F1_scaled",
+   "sha256": "10f70c357785d2f55aea5230f94fb034f6432ed8f948809827dad24ed0340c34",
+   "glb_bytes": 1160600
+  },
+  "holodeck-10702": {
+   "method": "holodeck",
+   "source_id": "high_quality_architectural_10702_F1_scaled",
+   "sha256": "b017b3fcebc15e4b260643de11ce0246598f9c8fd5384b749d7a86313480d9eb",
+   "glb_bytes": 3605204
+  },
+  "holodeck-14487": {
+   "method": "holodeck",
+   "source_id": "high_quality_architectural_14487_F1_scaled",
+   "sha256": "f2ba8e6fed1bf190d1ae0463be857b3fe54ac5adaa3a094f15ae6f76bf978c4c",
+   "glb_bytes": 1780552
+  },
+  "ant-14487": {
+   "method": "architect_ant",
+   "source_id": "high_quality_architectural_14487_F1_scaled",
+   "sha256": "dce8608d3ed8659875cedeb7d60003b3a3786cd9b19ae36092fe0579bf623c8c",
+   "glb_bytes": 787416
+  },
+  "ant-3210": {
+   "method": "architect_ant",
+   "source_id": "high_quality_architectural_3210_F1_scaled",
+   "sha256": "70845c64ecb7f9dc0b925c46075d77dceb4d17b018973125bfe7c4f1ca70b891",
+   "glb_bytes": 751908
+  },
+  "holodeck-3210": {
+   "method": "holodeck",
+   "source_id": "high_quality_architectural_3210_F1_scaled",
+   "sha256": "7b5a327789c4609268c4c18e8b3a5369c9fa44a7646867ff95137dd53b9ea8ea",
+   "glb_bytes": 1839988
+  },
+  "holodeck-7032": {
+   "method": "holodeck",
+   "source_id": "high_quality_architectural_7032_F1_scaled",
+   "sha256": "e6b2ef9567b2020ad59e5821926e82cd4b053a5b28de87f60e8c04987c943eac",
+   "glb_bytes": 1726480
+  },
+  "ant-7032": {
+   "method": "architect_ant",
+   "source_id": "high_quality_architectural_7032_F1_scaled",
+   "sha256": "f96c6d151efcd4962f2b47bd901ba52f05fe53e828c24e88e40e73efd73db920",
+   "glb_bytes": 696864
+  },
+  "scenesmith-193": {
+   "method": "scenesmith",
+   "source_id": "scene_193",
+   "sha256": "ff8c22e54a618bc6e27721fce23956d2ba3a39912d4f580f251746d0fbdf7775",
+   "glb_bytes": 4274896
+  },
+  "scenesmith-196": {
+   "method": "scenesmith",
+   "source_id": "scene_196",
+   "sha256": "882246fcd681e6288f796965c52bde7100cbe428af8ee0b8c58179f3e819975f",
+   "glb_bytes": 5301428
+  },
+  "scenesmith-198": {
+   "method": "scenesmith",
+   "source_id": "scene_198",
+   "sha256": "5bbd0f20c8d10aac3a205edf0db514cd57a37a0ca7c339271fecf7de362558ae",
+   "glb_bytes": 9851424
+  },
+  "scenesmith-188": {
+   "method": "scenesmith",
+   "source_id": "scene_188",
+   "sha256": "f15770bcf24d683da3886fead30d9a5a863a6ccb6a5fae18bfdd6f31091b4853",
+   "glb_bytes": 2485048
+  },
+  "scenesmith-208": {
+   "method": "scenesmith",
+   "source_id": "scene_208",
+   "sha256": "c19fdb6546f2a69fa55bff377bfbddbea2e5a1396464bfc40c0a0a57866f6318",
+   "glb_bytes": 16309136
+  },
+  "scenesmith-209": {
+   "method": "scenesmith",
+   "source_id": "scene_209",
+   "sha256": "cd5d7d684bc6961ef488d6933ee2cf6f1029341ffaf7f74a377bbd4ac467ea56",
+   "glb_bytes": 16648732
+  },
+  "scenesmith-191": {
+   "method": "scenesmith",
+   "source_id": "scene_191",
+   "sha256": "4afa4e5d952d5ad9e91ac4fcd2799f9d56d6dbe1f0a3ffc02af0b2d9a97d0773",
+   "glb_bytes": 3827136
+  },
+  "scenesmith-099": {
+   "method": "scenesmith",
+   "source_id": "scene_099",
+   "sha256": "345a767cf101d80508ff921903b38cbde3cea3e335e1a9c6cf31fe0fc721dfe1",
+   "glb_bytes": 2514780
+  },
+  "scenesmith-185": {
+   "method": "scenesmith",
+   "source_id": "scene_185",
+   "sha256": "925ff8f396ad73cf9c87adaf51a458f56588df2cb448937b40c88202fcbd22e7",
+   "glb_bytes": 1944236
+  },
+  "scenesmith-186": {
+   "method": "scenesmith",
+   "source_id": "scene_186",
+   "sha256": "1eff7b1622a119fe371c1ece3dcd7754b051897b3a75142f29e875b55da019a7",
+   "glb_bytes": 2050968
+  },
+  "scenesmith-205": {
+   "method": "scenesmith",
+   "source_id": "scene_205",
+   "sha256": "db02f3fbf399f6a22f29cc063cdada2bc24dcc636699685e1a7576b135094293",
+   "glb_bytes": 17124088
+  },
+  "scenesmith-049": {
+   "method": "scenesmith",
+   "source_id": "scene_049",
+   "sha256": "de3fd3fd6a8b7322cdffed63b6c6866191b8e0cdb5375e231d7a196b4d2e788d",
+   "glb_bytes": 2854076
+  },
+  "scenesmith-097": {
+   "method": "scenesmith",
+   "source_id": "scene_097",
+   "sha256": "c4eeac2ec6dfe162216a982febcf8bd1078e7ec11b8ac54207792ffd1df19829",
+   "glb_bytes": 2685608
+  },
+  "scenesmith-187": {
+   "method": "scenesmith",
+   "source_id": "scene_187",
+   "sha256": "d625a9582f8f3acb4a4a48ef8cc116fc82aa6431aff11366774ddf3a38c0f409",
+   "glb_bytes": 2222140
+  },
+  "scenesmith-048": {
+   "method": "scenesmith",
+   "source_id": "scene_048",
+   "sha256": "22807076d673cade33c88e59e66e21268db4c98557cb11bd79334d2dcc81aaee",
+   "glb_bytes": 3844972
+  },
+  "scenesmith-195": {
+   "method": "scenesmith",
+   "source_id": "scene_195",
+   "sha256": "e0edfd535888174c2c7d25421a89692995a26498729b42e9fa5e0d0d769a1fcf",
+   "glb_bytes": 3108348
+  },
+  "scenesmith-098": {
+   "method": "scenesmith",
+   "source_id": "scene_098",
+   "sha256": "3715798e141fdbf60604e45fa4967d1b458c7ad7aa72caf5b40423193a723ae8",
+   "glb_bytes": 3377708
+  }
+ },
+ "homes": [
+  {
+   "id": "4054",
+   "house": "colorful_4054_F1_scaled",
+   "cohort": "fresh",
+   "holodeck": {
+    "pair_id": "0649df3178f550cc3911",
+    "A": "holodeck-4054",
+    "B": "ant-4054",
+    "votes": {
+     "sonnet": {
+      "preference": "B",
+      "reason": "Both share the same shell, but B shows a clearer kitchen (cooktop, sink, round table with chairs) adjacent to the living area, while A's left unit has a living room and large counter/wardrobe blocks but no visible cooking appliances or dining table, making food prep less plausible. Both units have bedrooms and bathrooms with fixtures visible (toilet, sink, tub/shower) in the right-hand unit; B's bathroom shows a tub and toilet more clearly. Circulation in both is similar, with staircases and comparable room adjacencies. Overall B presents a more complete and functionally legible everyday layout.",
+      "zones_A": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "problematic",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      }
+     },
+     "kimi": {
+      "preference": "B",
+      "reason": "Both are plausible two-level homes, but B shows a clearer complete setup: an identifiable kitchen with cooktop/sink, a dining table with seating, a properly arranged living area, an accessible bed, and a bathroom with visible tub/toilet fixtures. A's kitchen and bathroom zones are more ambiguous and some furniture placement (e.g., sparse cooking area) is less convincing.",
+      "zones_A": {
+       "bathroom": "uncertain",
+       "circulation": "usable",
+       "cooking_eating": "problematic",
+       "living": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "living": "usable",
+       "sleeping": "usable"
+      }
+     }
+    },
+    "inventory_check": "Kimi mentions a tub in B (Architect-Ant). The export lists a shower and no bathtub."
+   },
+   "scenesmith": {
+    "pair_id": "75ceb6b73fa30495e5c7",
+    "A": "scenesmith-193",
+    "B": "ant-4054",
+    "votes": {
+     "sonnet": {
+      "preference": "B",
+      "reason": "Option B shows a more complete, coherent two-unit/duplex-style home with distinct kitchen (cooktop, sink, round table), living rooms with sofas, multiple bedrooms with beds, bathrooms with toilet/sink/tub, and staircases providing circulation between levels. Option A appears to be a single floor with a bedroom/office, an empty room, a bathroom with only a toilet, and another room with a sofa and TV but no clear kitchen, making cooking/eating function unidentified and the overall home feels incomplete for everyday living.",
+      "zones_A": {
+       "living": "usable",
+       "circulation": "problematic",
+       "cooking_eating": "not_identified",
+       "bathroom": "problematic",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      }
+     },
+     "kimi": {
+      "preference": "B",
+      "reason": "B shows a complete, well-organized home: a clear kitchen with cooktop and sink plus a dining table, a bathroom with toilet and sink, defined bedrooms with accessible beds, and a comfortable living area with sofa, all connected by workable circulation. In A, the rooms are dominated by desks, the cooking setup is essentially absent (only counters/cabinets with no visible appliances or eating spot), and the bathroom shows only a toilet, so everyday cooking and washing functions are not clearly supported.",
+      "zones_A": {
+       "bathroom": "problematic",
+       "circulation": "usable",
+       "cooking_eating": "problematic",
+       "living": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "living": "usable",
+       "sleeping": "usable"
+      }
+     }
+    },
+    "brief": "A dorm suite with a bedroom, a study room, a common_room, and a bathroom."
+   }
+  },
+  {
+   "id": "743",
+   "house": "high_quality_743_F1_scaled",
+   "cohort": "fresh",
+   "holodeck": {
+    "pair_id": "a24c19de9ab4fd982908",
+    "A": "holodeck-743",
+    "B": "ant-743",
+    "votes": {
+     "sonnet": {
+      "preference": "tie",
+      "reason": "Both layouts share nearly identical structural footprints with living room, bedroom, dining area, kitchen, and bathroom in similar positions. Both have usable furniture arrangements: a seating area with sofa/chairs/coffee table, a bed with clearance, a dining table with chairs, a kitchen with counters/appliances, and a bathroom with toilet and sink fixtures. Option A has a slightly more cluttered bedroom (extra furniture pieces) and a dining table placed centrally in circulation path, while Option B's kitchen appears a bit tighter with appliances close together, and the bathroom sink is separated from the toilet area by a wall. Neither shows major functional blockages or missing zones, so overall usability is comparable.",
+      "zones_A": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      }
+     },
+     "kimi": {
+      "preference": "B",
+      "reason": "B presents a coherent ordinary home: clear living room with sofa/TV, recognizable kitchen run with sink/fridge, dining table, private bedroom with bed and storage, and a usable bathroom, with clean circulation between zones. A is more fragmented: the kitchen/cooking setup is ambiguous and split, the bedroom contains stair-like elements and odd blockages, and several orange/counter pieces near the entry create cluttered circulation, making it less plausible for everyday use.",
+      "zones_A": {
+       "bathroom": "usable",
+       "circulation": "problematic",
+       "cooking_eating": "problematic",
+       "living": "usable",
+       "sleeping": "problematic"
+      },
+      "zones_B": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "living": "usable",
+       "sleeping": "usable"
+      }
+     }
+    }
+   },
+   "scenesmith": {
+    "pair_id": "8cbee392c8db8a699dcf",
+    "A": "scenesmith-188",
+    "B": "ant-743",
+    "votes": {
+     "sonnet": {
+      "preference": "B",
+      "reason": "A has a living room and bedroom but no kitchen/eating area or cooking setup was identified, making it incomplete as a residence. B shows a clear kitchen with appliances/cabinets, a dining table, a living room with sofa, a bedroom, and a bathroom with toilet and shower/tub, forming a more complete and usable home despite some tight circulation near the kitchen/bath area.",
+      "zones_A": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "not_identified",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      }
+     },
+     "kimi": {
+      "preference": "B",
+      "reason": "Option B is a complete, plausible home: clear living room with sectional sofa, dining table, kitchen with cabinets and appliances, bathroom with toilet/sinks/shower, and a bedroom with good access and circulation. Option A has usable living, sleeping and bathroom areas but no identifiable kitchen/cooking setup, only a small sink alcove, making it incomplete for everyday living.",
+      "zones_A": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "not_identified",
+       "living": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "living": "usable",
+       "sleeping": "usable"
+      }
+     }
+    },
+    "brief": "A cozy guest cottage with a bedroom, a sitting area, and a bathroom."
+   }
+  },
+  {
+   "id": "10605",
+   "house": "high_quality_architectural_10605_F1_scaled",
+   "cohort": "fresh",
+   "holodeck": {
+    "pair_id": "55dd0bc3df7aaccb7797",
+    "A": "ant-10605",
+    "B": "holodeck-10605",
+    "votes": {
+     "sonnet": {
+      "preference": "A",
+      "reason": "Both share a similar floorplan, but A has clearer, more functional furniture placement: the living room sofa and table are well-arranged, the bedrooms have clear bed placement with access space, and the kitchen/dining area and bathroom fixtures (toilet, sink) are clearly usable. In B, the second bathroom area is cluttered with oddly placed objects (a sink island, scattered items) making it look less like a functional bathroom, and the kitchen/dining zone has unclear appliance placement with scattered miscellaneous objects suggesting a less coherent real-world setup.",
+      "zones_A": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "problematic",
+       "bathroom": "problematic",
+       "sleeping": "usable"
+      }
+     },
+     "kimi": {
+      "preference": "A",
+      "reason": "Option A shows a coherent, well-organized home: a clear living area with sectional sofa and coffee table, a dining table, identifiable kitchen counters/sink zone, a bathroom with toilet, and two accessible bedrooms with good circulation throughout. Option B has scattered, oddly placed furniture (bed blocking a doorway, floating cabinets, an ambiguous toilet placement in a tiny enclosure, no clear cooking setup) and cluttered circulation, making it less plausible for everyday living.",
+      "zones_A": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "living": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "bathroom": "problematic",
+       "circulation": "problematic",
+       "cooking_eating": "problematic",
+       "living": "usable",
+       "sleeping": "problematic"
+      }
+     }
+    }
+   },
+   "scenesmith": {
+    "pair_id": "7066b5531ed0682d32fb",
+    "A": "ant-10605",
+    "B": "scenesmith-208",
+    "votes": {
+     "sonnet": {
+      "preference": "A",
+      "reason": "Option A is a coherent residential apartment with two bedrooms, a living room with sofa and dining table, a kitchen/dining area, and a bathroom with toilet and sink, all connected by sensible circulation. Option B resembles a commercial/institutional facility (large auditorium with rows of chairs, commercial kitchen, ping-pong room, office cubicles, gym-like spaces) with no clearly identifiable bedroom or everyday living/sleeping arrangement, making it implausible as an ordinary home.",
+      "zones_A": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "living": "problematic",
+       "circulation": "problematic",
+       "cooking_eating": "problematic",
+       "bathroom": "problematic",
+       "sleeping": "not_identified"
+      }
+     },
+     "kimi": {
+      "preference": "A",
+      "reason": "A is a plausible apartment: sofa living area, two bedrooms with beds, a small bathroom, and a kitchen/dining corner with reasonable circulation. B is an institutional/community facility (auditorium with rows of chairs, ping-pong table, offices, classroom kitchen) with no bed or private sleeping area, so it fails as an ordinary home.",
+      "zones_A": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "living": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "living": "problematic",
+       "sleeping": "not_identified"
+      }
+     }
+    },
+    "brief": "A community center with a main hall, four activity rooms, a kitchen, an office, a reception, a locker room, a hallway, two bathrooms, and a storage room."
+   }
+  },
+  {
+   "id": "12597",
+   "house": "high_quality_architectural_12597_F1_scaled",
+   "cohort": "fresh",
+   "holodeck": {
+    "pair_id": "5d316c4264d018e8efc0",
+    "A": "ant-12597",
+    "B": "holodeck-12597",
+    "votes": {
+     "sonnet": {
+      "preference": "A",
+      "reason": "Option A has a complete, clearly furnished layout: a living room with sofa and chairs, a defined dining/kitchen area with table, stove, sink and fridge, a bedroom with bed and wardrobe, and a full bathroom with tub, sink and toilet area. Option B shows only a living room with sofa/TV and a bedroom with a bed; the kitchen area is empty of cooking appliances (only a counter/sink implied) and the bathroom area lacks visible fixtures, making key daily functions unverifiable.",
+      "zones_A": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "problematic",
+       "bathroom": "not_identified",
+       "sleeping": "usable"
+      }
+     },
+     "kimi": {
+      "preference": "A",
+      "reason": "Option A provides a complete, well-organized home: a furnished living room with sofa/chairs/TV, a kitchen with visible cooking appliances and a proper dining table, a bedroom with good bed access plus a desk, and a bathroom with sink, toilet and tub. Option B has a usable bedroom and bathroom, but its living area is sparse (just a sofa), the dining area is cluttered with odd items (picture frame on the floor, single chair) and no identifiable cooking/kitchen setup is visible, making it incomplete for everyday life.",
+      "zones_A": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "living": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "not_identified",
+       "living": "problematic",
+       "sleeping": "usable"
+      }
+     }
+    },
+    "inventory_check": "Kimi mentions a TV in A (Architect-Ant) and a dining chair in B (Holodeck). The respective exports list a TV stand but no TV in that living room, and only wall objects in that dining room."
+   },
+   "scenesmith": {
+    "pair_id": "e0525a16d430cd169925",
+    "A": "scenesmith-191",
+    "B": "ant-12597",
+    "votes": {
+     "sonnet": {
+      "preference": "B",
+      "reason": "B shows a more complete ordinary home: a distinct living room with seating, a separate kitchen with visible cooktop/sink/fridge and a dining table, a bedroom with bed, and a full bathroom with tub, sink and toilet, all with plausible circulation. A has a living/dining area and a bedroom, but its 'bathroom' only shows a toilet in one room while washing fixtures (sink, shower/tub) appear in a separate oddly-furnished room with unclear plumbing, and the kitchen consists only of a counter/cooktop block with no clear sink or fridge, making cooking and washing functions less certain.",
+      "zones_A": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "problematic",
+       "bathroom": "problematic",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      }
+     },
+     "kimi": {
+      "preference": "B",
+      "reason": "B shows a complete home: defined living room with sofas and coffee table, a real kitchen with counter/cooktop and a dining table with chairs, a bathroom with toilet and bathtub, a private bedroom with storage, and a clear entrance with sensible circulation. A has a plausible living/sleeping setup and a toilet room, but its cooking area is minimal and no bathing facility is visible, making it less complete for everyday life.",
+      "zones_A": {
+       "bathroom": "problematic",
+       "circulation": "usable",
+       "cooking_eating": "problematic",
+       "living": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "living": "usable",
+       "sleeping": "usable"
+      }
+     }
+    },
+    "brief": "A tiny house with a bedroom, a living-kitchen, and a bathroom."
+   }
+  },
+  {
+   "id": "14201",
+   "house": "high_quality_architectural_14201_F1_scaled",
+   "cohort": "fresh",
+   "holodeck": {
+    "pair_id": "2bf3e51b938fef08e22b",
+    "A": "holodeck-14201",
+    "B": "ant-14201",
+    "votes": {
+     "sonnet": {
+      "preference": "B",
+      "reason": "Both are duplex-style units with bedrooms upstairs and living/kitchen downstairs, but Option B shows clearer, more complete functional setups: a visible kitchen with cooktop/sink and dining table, a distinct living area with sofa and chairs, and bathrooms with clearly identifiable fixtures (tub, toilet, sink). Option A's right-side 'living' room shows a sofa and dining table but no visible cooking appliances (stove/sink), and its bathroom fixtures are harder to clearly identify, with more ambiguous fixture shapes. Circulation and sleeping areas are roughly comparable in both, but B's cooking and bathroom zones are more clearly usable.",
+      "zones_A": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "problematic",
+       "bathroom": "uncertain",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      }
+     },
+     "kimi": {
+      "preference": "B",
+      "reason": "Both share the same floorplan, but B furnishes it more completely and plausibly: a visible kitchen with stove/sink and adjacent dining table, a clear living area with sofa and TV, bedrooms with accessible beds and nightstands, and bathrooms with identifiable toilet and bathtub. A's zones are more ambiguous — the kitchen area shows only loose orange blocks, the bathroom shows a washer and sinks but no clear toilet or bathing fixture, and furniture placement looks more like placeholders.",
+      "zones_A": {
+       "bathroom": "problematic",
+       "circulation": "usable",
+       "cooking_eating": "problematic",
+       "living": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "living": "usable",
+       "sleeping": "usable"
+      }
+     }
+    }
+   },
+   "scenesmith": {
+    "pair_id": "a39ae7187626d4679edb",
+    "A": "ant-14201",
+    "B": "scenesmith-099",
+    "votes": {
+     "sonnet": {
+      "preference": "A",
+      "reason": "Option A is a complete two-unit/two-level home with clearly usable bedrooms, bathrooms (tub, sink, toilet), a kitchen with stove/sink/counter, a dining table, a living/seating area, and staircases providing circulation between levels. Option B shows only a bedroom, a living room, a small bathroom (tub/toilet/sink) and an ambiguous tiled utility-like room, but no kitchen, stove, or dedicated eating area is visible anywhere, making cooking/eating not supported.",
+      "zones_A": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "not_identified",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      }
+     },
+     "kimi": {
+      "preference": "A",
+      "reason": "A is a complete home with visible kitchen (cooktop/sink counters), dining table, living seating, bathroom with tub/toilet, and bedrooms with sensible circulation. B has a good bedroom, living room, and bathroom, but no cooking or food-preparation setup is visible anywhere, making it incomplete for everyday living.",
+      "zones_A": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "living": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "not_identified",
+       "living": "usable",
+       "sleeping": "usable"
+      }
+     }
+    },
+    "brief": "This bedroom has a full-size bed against a wall with a cartoon painting above."
+   }
+  },
+  {
+   "id": "14646",
+   "house": "high_quality_architectural_14646_F1_scaled",
+   "cohort": "fresh",
+   "holodeck": {
+    "pair_id": "8591c610cb9db5891f1b",
+    "A": "holodeck-14646",
+    "B": "ant-14646",
+    "votes": {
+     "sonnet": {
+      "preference": "B",
+      "reason": "Both are two-bedroom apartments with similar overall layout, but B has a clearer, functional bathroom with visible toilet and sink/basin, while A's 'bathroom' area shows only a vague counter with a small sink-like fixture and no clear toilet, making it problematic. B's kitchen also shows a proper stove/cooktop and sink plus a dining table, while A's kitchen area is ambiguous with unclear counter/appliances. Both have usable living rooms and two bedrooms with reasonable access, and similar circulation via a central corridor-like space.",
+      "zones_A": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "problematic",
+       "bathroom": "problematic",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      }
+     },
+     "kimi": {
+      "preference": "B",
+      "reason": "B shows a complete ordinary home: visible kitchen with stove/sink and dining tables, a clear bathroom with toilet and tub, two proper bedrooms, and a living area with sofa. A has plausible bedrooms and living seating but lacks any visible cooking setup and its bathroom fixtures are unclear, making it less complete for everyday living.",
+      "zones_A": {
+       "bathroom": "uncertain",
+       "circulation": "usable",
+       "cooking_eating": "not_identified",
+       "living": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "living": "usable",
+       "sleeping": "usable"
+      }
+     }
+    },
+    "inventory_check": "Kimi mentions a tub in B (Architect-Ant). The bathroom export has a shower rather than a bathtub."
+   },
+   "scenesmith": {
+    "pair_id": "9285a15ecafd87816847",
+    "A": "ant-14646",
+    "B": "scenesmith-186",
+    "votes": {
+     "sonnet": {
+      "preference": "A",
+      "reason": "Option A is a complete small apartment with two bedrooms, a bathroom (toilet, sink, tub), a living area with sofas, a dining table, and a kitchen with sink/stove/counter, all connected by workable circulation space. Option B shows only a single bedroom and an adjoining small bathroom with no visible kitchen, dining, or living/seating zone beyond the bedroom's own lounge chair, making it an incomplete dwelling for everyday life.",
+      "zones_A": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "living": "problematic",
+       "circulation": "uncertain",
+       "cooking_eating": "not_identified",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      }
+     },
+     "kimi": {
+      "preference": "A",
+      "reason": "Option A is a complete residence with a living room, kitchen with cooktop/sink, dining area, bathroom with toilet and tub/shower, and two bedrooms, with workable circulation between zones. Option B shows only a bedroom suite plus a bathroom, with no visible cooking or eating setup and only a single chair for living, so it fails the cooking/eating function and is far less complete as an everyday home.",
+      "zones_A": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "living": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "not_identified",
+       "living": "problematic",
+       "sleeping": "usable"
+      }
+     }
+    },
+    "brief": "A hotel room with a bedroom and an en-suite bathroom."
+   }
+  },
+  {
+   "id": "3910",
+   "house": "high_quality_architectural_3910_F1_scaled",
+   "cohort": "fresh",
+   "holodeck": {
+    "pair_id": "ba597c3efed4db1b22d5",
+    "A": "ant-3910",
+    "B": "holodeck-3910",
+    "votes": {
+     "sonnet": {
+      "preference": "tie",
+      "reason": "Both plans share nearly identical layouts: an open-plan living/dining/kitchen area along the top, bedrooms at both ends, and a central wet zone with bathrooms/laundry/kitchenette. Both have usable seating, dining tables, beds, and bathroom fixtures (toilet, sink, tub/shower). Circulation through the central tiled hall works in both, with doors and windows generally unobstructed. Option B's furniture (e.g., stools, red accent) is slightly oddly placed but not dysfunctional. Neither has a clear advantage in completeness or usability.",
+      "zones_A": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      }
+     },
+     "kimi": {
+      "preference": "A",
+      "reason": "A shows a more complete, conventional home: clear living room with sofa/TV/coffee table, a defined dining table, a recognizable kitchen run, proper dressed beds with nightstands, and visible bathroom fixtures. B is more scattered and ambiguous: beds read as bare slabs, the kitchen/cooking setup is unclear, seating is oddly dispersed, and several items (curved bench, red table) crowd circulation, making everyday use less plausible.",
+      "zones_A": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "living": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "bathroom": "uncertain",
+       "circulation": "problematic",
+       "cooking_eating": "uncertain",
+       "living": "usable",
+       "sleeping": "problematic"
+      }
+     }
+    }
+   },
+   "scenesmith": {
+    "pair_id": "adfe738b3391defa12c5",
+    "A": "scenesmith-049",
+    "B": "ant-3910",
+    "votes": {
+     "sonnet": {
+      "preference": "B",
+      "reason": "A shows only living, dining, and kitchen/counter zones with no visible bathroom or bedroom, making it an incomplete layout for full-time residential use. B presents a more complete home with living/dining/kitchen, two bedrooms with beds and nightstands, and a cluster of plumbing fixtures (toilets, sinks, shower) indicating functional bathrooms, plus a laundry/utility area and clear circulation paths connecting the zones.",
+      "zones_A": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "bathroom": "not_identified",
+       "sleeping": "not_identified"
+      },
+      "zones_B": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      }
+     },
+     "kimi": {
+      "preference": "B",
+      "reason": "Option A shows only living, dining and a kitchen-like counter with no visible bed or bathroom, so it fails sleeping and washing functions. Option B is a complete residence with living area, dining, kitchen, bedrooms with beds, bathrooms/toilets and workable circulation between zones.",
+      "zones_A": {
+       "bathroom": "not_identified",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "living": "usable",
+       "sleeping": "not_identified"
+      },
+      "zones_B": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "living": "usable",
+       "sleeping": "usable"
+      }
+     }
+    },
+    "brief": "The space includes three rooms: a spacious living room with an L-shaped sectional sofa facing a wall-mounted TV and a rectangular coffee table in front, holding a small serving tray with napkins."
+   }
+  },
+  {
+   "id": "6001",
+   "house": "high_quality_architectural_6001_F1_scaled",
+   "cohort": "fresh",
+   "holodeck": {
+    "pair_id": "9af680a06abbd1073885",
+    "A": "ant-6001",
+    "B": "holodeck-6001",
+    "votes": {
+     "sonnet": {
+      "preference": "A",
+      "reason": "Option A has a clearer, more complete layout with a defined kitchen (stove, sink, counters), dining table, separate bathroom with toilet and laundry/sink area, a well-furnished living room, and a bedroom with bed and nightstands all accessible via sensible circulation paths. Option B shows a living room and bedroom, but the kitchen area is reduced to a shelf unit with no visible stove or sink, the bathroom fixtures are unclear (only a washer-like appliance and clutter visible), and a second room appears to be a bedroom with only a single low bed and scattered décor items, with poorer evidence of a functional cooking/eating zone.",
+      "zones_A": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "problematic",
+       "bathroom": "uncertain",
+       "sleeping": "usable"
+      }
+     },
+     "kimi": {
+      "preference": "A",
+      "reason": "A shows a complete home: a real kitchen with stove, sink and counter, a dining table, a bathroom with toilet and washing fixtures, a well-furnished living room and a private bedroom with good access. B has a living area and bedroom but no identifiable cooking appliances (no stove/sink visible) and its bathroom/washing setup is cluttered and ambiguous, so its cooking and washing functions are not clearly supported.",
+      "zones_A": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "living": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "bathroom": "uncertain",
+       "circulation": "usable",
+       "cooking_eating": "problematic",
+       "living": "usable",
+       "sleeping": "usable"
+      }
+     }
+    }
+   },
+   "scenesmith": {
+    "pair_id": "c332fa9ccba22bd80e2d",
+    "A": "scenesmith-097",
+    "B": "ant-6001",
+    "votes": {
+     "sonnet": {
+      "preference": "B",
+      "reason": "Option A shows only a bedroom and bathroom with no kitchen, living, or dining area visible, making it an incomplete home. Option B shows a more complete layout with a living room (sofa, TV, coffee table), dining table, kitchen with stove and sink, bedroom with bed and nightstands, and a utility area with laundry, though its bathroom is not clearly identified. B offers a more complete set of everyday functions despite some ambiguity in bathroom facilities.",
+      "zones_A": {
+       "living": "usable",
+       "circulation": "problematic",
+       "cooking_eating": "not_identified",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "bathroom": "uncertain",
+       "sleeping": "usable"
+      }
+     },
+     "kimi": {
+      "preference": "B",
+      "reason": "Option A shows only a bedroom and bathroom: there is no kitchen/food-preparation setup and no dining area, and no real living space beyond an armchair, so it fails as a complete residence. Option B contains all essential functions: a living room with sofa/TV, a kitchen with stove and dining table, a bathroom, a bedroom, and workable circulation between zones.",
+      "zones_A": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "not_identified",
+       "living": "problematic",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "living": "usable",
+       "sleeping": "usable"
+      }
+     }
+    },
+    "brief": "This is a modern bedroom with a spa-like bathroom."
+   }
+  },
+  {
+   "id": "7598",
+   "house": "high_quality_architectural_7598_F1_scaled",
+   "cohort": "fresh",
+   "holodeck": {
+    "pair_id": "6fc0015040841cb9cc62",
+    "A": "ant-7598",
+    "B": "holodeck-7598",
+    "votes": {
+     "sonnet": {
+      "preference": "A",
+      "reason": "Both are the same twin-unit floorplan, but A furnishes each room with clear, functional purpose (beds, sofas, dining table with chairs, kitchen counters/stove, toilets and sinks) with sensible clearances, while B has several rooms with ambiguous or incomplete furnishings (a room with only a dresser-like block and chair, a dining area with just a table/chair and no clear kitchen appliances, and a cluttered multi-purpose room with stacked furniture that suggests poor usability).",
+      "zones_A": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "problematic",
+       "bathroom": "usable",
+       "sleeping": "problematic"
+      }
+     },
+     "kimi": {
+      "preference": "A",
+      "reason": "A presents a coherent, uncluttered home: clear living seating, identifiable kitchen with dining, a proper bathroom, accessible bedrooms, and open circulation around the stair. B contains the same basic functions but with implausible/cluttered placement—freestanding cabinets floating in the kitchen/dining area, many scattered small chairs, an odd railed/gated structure in the living room, and beds tightly hemmed by wardrobes—which obstructs routes and reduces everyday usability.",
+      "zones_A": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "living": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "bathroom": "usable",
+       "circulation": "problematic",
+       "cooking_eating": "problematic",
+       "living": "usable",
+       "sleeping": "usable"
+      }
+     }
+    }
+   },
+   "scenesmith": {
+    "pair_id": "d91d6d994cf4d0cd8897",
+    "A": "scenesmith-048",
+    "B": "ant-7598",
+    "votes": {
+     "sonnet": {
+      "preference": "B",
+      "reason": "Option B shows a complete, coherent home with clearly defined living room (sofa, armchairs, coffee table), kitchen with counters/stove and a dining table, a bathroom with toilet/sink/shower, and two bedrooms with beds and wardrobes, plus staircases providing circulation. Option A is ambiguous: the lower area combines a bed, lounge chairs and a desk in one open space with no distinguishable kitchen or dining setup, and the upper rooms resemble a closet/study and another ambiguous space with no clear cooking appliances or proper bathroom fixtures, making core functions like cooking and bathing hard to confirm.",
+      "zones_A": {
+       "living": "usable",
+       "circulation": "uncertain",
+       "cooking_eating": "not_identified",
+       "bathroom": "problematic",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      }
+     },
+     "kimi": {
+      "preference": "B",
+      "reason": "B shows a complete, coherent home: bedrooms with beds, a living room with sofa and chairs, a kitchen with visible cooktop/sink, a dining table, and bathrooms with toilet and sink, all with sensible circulation and door access. A lacks a clearly identifiable cooking setup, its bathroom fixtures are ambiguous, and several rooms contain unclear or oddly placed furniture (large gray block, piano-like object), making it less plausible as a functioning residence.",
+      "zones_A": {
+       "bathroom": "uncertain",
+       "circulation": "usable",
+       "cooking_eating": "not_identified",
+       "living": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "living": "usable",
+       "sleeping": "usable"
+      }
+     }
+    },
+    "brief": "A master bedroom with a king-size bed, an attached walk-in closet, and a master bathroom."
+   }
+  },
+  {
+   "id": "9157",
+   "house": "high_quality_architectural_9157_F1_scaled",
+   "cohort": "fresh",
+   "holodeck": {
+    "pair_id": "3cbea92de1f06111bc39",
+    "A": "ant-9157",
+    "B": "holodeck-9157",
+    "votes": {
+     "sonnet": {
+      "preference": "A",
+      "reason": "Option A has clearer, well-defined zones: a living room with sofa/TV, a separate dining table, a distinct kitchen with stove and sink, a bedroom with a properly made bed and nightstands, and a bathroom with both a tub and sink visible with reasonable circulation through a hallway with multiple doors. Option B's bathroom only shows a toilet with no visible sink or bathing fixture, the kitchen area is cluttered and ambiguous with unclear counter/appliance layout crowded next to the dining table, and the bedroom's red bedding is unusual but the bed placement is less clearly bounded with a desk chair oddly placed in the middle of the floor. Overall A presents more coherent, functional zone separation.",
+      "zones_A": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "problematic",
+       "bathroom": "problematic",
+       "sleeping": "usable"
+      }
+     },
+     "kimi": {
+      "preference": "A",
+      "reason": "A presents a clearer, more coherent ordinary home: a well-defined open living/dining/kitchen zone with visible stove, sink, sofa and dining table, a proper private bedroom with accessible bed, and a bathroom with both tub and toilet. Circulation between zones is direct and furniture does not block doors/windows. B has a usable living area and bed, but its cooking setup is ambiguous (no clear stove/sink), the bathroom appears to lack visible bathing facilities, and furniture placement is more cluttered/awkward, making it less complete and plausible overall.",
+      "zones_A": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "living": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "bathroom": "problematic",
+       "circulation": "problematic",
+       "cooking_eating": "uncertain",
+       "living": "usable",
+       "sleeping": "usable"
+      }
+     }
+    }
+   },
+   "scenesmith": {
+    "pair_id": "684d232c9c19439dd2ae",
+    "A": "scenesmith-195",
+    "B": "ant-9157",
+    "votes": {
+     "sonnet": {
+      "preference": "B",
+      "reason": "Option B has a clearly identifiable kitchen with cooktop/sink/counter and a dining table, plus a living area with sofa and TV, a bedroom with bed and wardrobe, and a bathroom with tub and sinks—together forming a coherent, complete home. Option A lacks any visible kitchen/cooking area (only a living room, bedroom with desk, second bedroom, and a bathroom), making it incomplete for everyday cooking/eating needs despite having two bedrooms.",
+      "zones_A": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "not_identified",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      }
+     },
+     "kimi": {
+      "preference": "B",
+      "reason": "B is a complete open-plan home: living area with sofa and TV, a proper kitchen (counter, cooktop, sink) with adjacent dining table, a full bathroom (tub, toilet, sink), and a private bedroom with good access. A has a decent living room, two sleeping rooms and a bathroom, but its cooking area is only a narrow counter strip with no visible dining space, making everyday cooking/eating less plausible.",
+      "zones_A": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "problematic",
+       "living": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "living": "usable",
+       "sleeping": "usable"
+      }
+     }
+    },
+    "brief": "A two-bedroom apartment with a master bedroom, a second bedroom, a living room, a hallway, and a bathroom."
+   }
+  },
+  {
+   "id": "9318",
+   "house": "high_quality_architectural_9318_F1_scaled",
+   "cohort": "fresh",
+   "holodeck": {
+    "pair_id": "e2c81429e0886a25ab1d",
+    "A": "holodeck-9318",
+    "B": "ant-9318",
+    "votes": {
+     "sonnet": {
+      "preference": "B",
+      "reason": "Both share the same shell, upstairs balcony/stair, bedroom and bathroom layout, but Option B clearly shows a functional kitchen (sink, counter, cooktop/hood, dining table) adjacent to a comfortable seated living area with sofa, two armchairs and TV, giving a logical living-dining-kitchen flow. Option A's main room is dominated by a large sofa and loose furniture (ladder shelf, orange cabinet, green cube) with no visible cooking appliances or dedicated dining table, making the cooking/eating function unclear and the space feel less resolved despite being open-plan.",
+      "zones_A": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "problematic",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      }
+     },
+     "kimi": {
+      "preference": "B",
+      "reason": "Both are plausible, but B presents a more coherent everyday home: a clear living seating group with TV, a dining table with chairs adjacent to an identifiable kitchen counter/cooktop, a well-placed bed with wardrobes, and a bathroom with visible fixtures. In A the kitchen/cooking setup is ambiguous (isolated colored blocks, no clear cooktop or dining spot) and the orange partitions and round table placement clutter circulation between living and entry zones.",
+      "zones_A": {
+       "bathroom": "usable",
+       "circulation": "problematic",
+       "cooking_eating": "uncertain",
+       "living": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "living": "usable",
+       "sleeping": "usable"
+      }
+     }
+    }
+   },
+   "scenesmith": {
+    "pair_id": "b8d64a2faa727e1922ea",
+    "A": "ant-9318",
+    "B": "scenesmith-098",
+    "votes": {
+     "sonnet": {
+      "preference": "A",
+      "reason": "A shows a complete, clearly functional home: living/dining area with sofa, TV, dining table, and an open kitchen with sink, cabinetry and cooktop; a separate bedroom with bed and wardrobe; a full bathroom with sink, toilet and shower/tub; plus a balcony and stairs. B shows a spacious living room and bedroom with a desk, but no visible kitchen/cooking setup, and the second room resembles a seating/lounge area with ottomans rather than a clear bathroom (no visible toilet/sink/shower), making cooking and bathing functions unclear or missing.",
+      "zones_A": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "not_identified",
+       "bathroom": "uncertain",
+       "sleeping": "usable"
+      }
+     },
+     "kimi": {
+      "preference": "A",
+      "reason": "Option A is a complete home: living room with sofa/TV, a kitchen with visible cooktop, sink and dining table, a bathroom with tub, toilet and sink, and a bedroom with a properly placed bed, all connected by workable circulation. Option B has a good living area and bedroom, but no identifiable kitchen/cooking or dining setup (only a desk), and its bathroom area contains ambiguous round fixtures that are hard to read as a usable toilet/wash arrangement. A clearly supports more everyday functions.",
+      "zones_A": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "living": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "bathroom": "uncertain",
+       "circulation": "usable",
+       "cooking_eating": "not_identified",
+       "living": "usable",
+       "sleeping": "usable"
+      }
+     }
+    },
+    "brief": "This cozy bedroom features a full-size bed against a wall with two nightstands on each side where the left one has a small clock."
+   }
+  },
+  {
+   "id": "13117",
+   "house": "high_quality_13117_F1_scaled",
+   "cohort": "ss100",
+   "holodeck": {
+    "pair_id": "6d6cf043b569c9e62acf",
+    "A": "holodeck-13117",
+    "B": "ant-13117",
+    "votes": {
+     "sonnet": {
+      "preference": "B",
+      "reason": "Both share the same overall shell, but B's kitchen has a clear cooktop and sink against a counter run making food prep more plausible, while A's kitchen area shows a desk-like table and wardrobe-like units with no visible cooking appliances, reading more like a study/dressing area than a kitchen. B's bathroom shows a toilet, sink and bathtub clearly, whereas A's bathroom only shows a toilet and a narrow vanity with an unclear large dark unit crowding the room. Both have comparable living rooms and bedrooms with reasonable access, but B's secondary bedroom includes two visible storage/bed elements and better clearance. Overall B presents more coherent and complete functional zones.",
+      "zones_A": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "problematic",
+       "bathroom": "problematic",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      }
+     },
+     "kimi": {
+      "preference": "tie",
+      "reason": "Both homes are complete and similarly plausible: each has a furnished living area with seating and TV, a compact kitchen with visible cooking/appliance setup, a separate bathroom with toilet and washing fixtures, and a private bedroom with a properly accessed bed. Circulation through the central hall works in both, and neither shows serious blocked doors or furniture collisions. Differences are mostly stylistic (A's sectional and dressers vs. B's sofa set and ottomans), not functional.",
+      "zones_A": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "living": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "living": "usable",
+       "sleeping": "usable"
+      }
+     }
+    },
+    "inventory_check": "Kimi describes both washing setups as complete. A (Holodeck) has a toilet and mirror, but no exported bathroom sink, tub or shower."
+   },
+   "scenesmith": {
+    "pair_id": "44ea5cb27c36acb3f11d",
+    "A": "ant-13117",
+    "B": "scenesmith-196",
+    "votes": {
+     "sonnet": {
+      "preference": "A",
+      "reason": "Option A has a complete, recognizable apartment program: living room with sofa/TV, a kitchen with cooktop/sink/counters, a dedicated bathroom with toilet, sink and separate tub/shower, and a bedroom with bed and wardrobe, all connected by clear circulation and an outdoor balcony. Option B shows only bedroom-like spaces (one with a desk/lounge chairs, one with dresser/bench) plus a bathroom and an oddly furnished room with crates and a bench that is not clearly a kitchen; no cooking/eating setup is visible anywhere, and the large lower rooms read as bedrooms/lounges rather than a true living/dining area, making the home read as incomplete for ordinary everyday living.",
+      "zones_A": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "living": "problematic",
+       "circulation": "usable",
+       "cooking_eating": "not_identified",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      }
+     },
+     "kimi": {
+      "preference": "A",
+      "reason": "A is a compact but complete home: clear living area with sofa/TV, a visible kitchen with cooktop/sink/counter, a bathroom with fixtures, and an accessible bedroom with reasonable circulation. B has a bathroom, large living and bedroom spaces, but no identifiable cooking setup (no stove, sink, or kitchen counter visible), so it fails the cooking/eating function as shown.",
+      "zones_A": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "living": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "not_identified",
+       "living": "usable",
+       "sleeping": "usable"
+      }
+     }
+    },
+    "brief": "A boutique hotel suite with a bedroom, a living area, a walk-in closet, a dressing room, and a bathroom."
+   }
+  },
+  {
+   "id": "20188",
+   "house": "high_quality_20188_F1_scaled",
+   "cohort": "ss100",
+   "holodeck": {
+    "pair_id": "bd8411e099cc3c832328",
+    "A": "ant-20188",
+    "B": "holodeck-20188",
+    "votes": {
+     "sonnet": {
+      "preference": "A",
+      "reason": "Both layouts share a similar bedroom-left-bath-middle structure, but A clearly shows a usable kitchen/cooking nook (sink, counter, cabinetry) near the entry and a distinguishable toilet/washbasin bathroom layout, while B lacks any visible cooking appliances or sink in the kitchen-like room (only a wardrobe-like cabinet and an odd angled object), making food prep unclear. B's bathroom also only shows a shower stall and single fixture with no visible toilet, which is more ambiguous. A's living/dining area with table, chairs and sofa is clearly functional, while B's living room, though furnished with a sofa, lacks a dining/eating surface anywhere in the unit.",
+      "zones_A": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "problematic",
+       "bathroom": "problematic",
+       "sleeping": "usable"
+      }
+     },
+     "kimi": {
+      "preference": "B",
+      "reason": "Both layouts are plausible and complete, but B shows a more clearly defined kitchen/dining setup with a counter and dining table, a well-furnished living area (large sofa, armchair, TV, side tables), a bathroom with shower and sink, and a bedroom with bed and storage. A is tidy but its cooking/eating setup is very minimal and harder to identify, with only a small table near the bathroom.",
+      "zones_A": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "problematic",
+       "living": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "living": "usable",
+       "sleeping": "usable"
+      }
+     }
+    },
+    "inventory_check": "Kimi describes a dining table, shower and sink in B (Holodeck). Its export has two side tables in the living room, no dining table, and only cabinets, shelves and a towel rack in the bathroom."
+   },
+   "scenesmith": {
+    "pair_id": "62fd24265e25adedf9da",
+    "A": "ant-20188",
+    "B": "scenesmith-198",
+    "votes": {
+     "sonnet": {
+      "preference": "B",
+      "reason": "Option B shows a complete, coherent single-unit home with a clear living/dining area with sofa, table and TV, a separate functioning kitchen with counters, sink, stove and fridge, a bathroom with tub and toilet, and two bedrooms with beds and wardrobes, all connected by a practical central hallway. Option A appears to be a fragmented or duplicated layout—there are two overlapping kitchen/balcony zones and the bathroom fixtures (toilet, sink, tub) are oddly split and interspersed with what looks like a dining table placed awkwardly in the main room, making the circulation and zone separation confusing and less plausible as an everyday home.",
+      "zones_A": {
+       "living": "problematic",
+       "circulation": "problematic",
+       "cooking_eating": "problematic",
+       "bathroom": "problematic",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      }
+     },
+     "kimi": {
+      "preference": "B",
+      "reason": "Option A lacks a clearly identifiable cooking setup—only a small cabinet and no visible kitchen counter, sink (in kitchen), stove or dining area—making it incomplete as an everyday home. Option B shows a complete, coherent residence: living/dining with sofa and table, a proper kitchen with counters and appliances, a bathroom with tub, toilet and basin, two bedrooms with good access, and a functional entrance hallway with clear circulation between zones.",
+      "zones_A": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "not_identified",
+       "living": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "living": "usable",
+       "sleeping": "usable"
+      }
+     }
+    },
+    "brief": "A small family home with a master bedroom, a kids room, a living-dining room, a kitchen, a hallway, and a bathroom."
+   }
+  },
+  {
+   "id": "10702",
+   "house": "high_quality_architectural_10702_F1_scaled",
+   "cohort": "ss100",
+   "holodeck": {
+    "pair_id": "67a6e0fbd550bdadea73",
+    "A": "ant-10702",
+    "B": "holodeck-10702",
+    "votes": {
+     "sonnet": {
+      "preference": "tie",
+      "reason": "Both options share essentially the same floorplan and layout structure (same rooms, staircases, bathrooms, bedrooms), differing mainly in furniture style and color scheme. Both have a functional upstairs bedroom with ensuite bathroom and stair access, and a downstairs level with living room, kitchen/dining, bathroom with tub, and two more bedrooms. Circulation, bathroom placement, and sleeping areas are comparably usable in both; furniture placement doesn't block doors or windows in either. The differences are cosmetic (bedding colors, decor) rather than functional.",
+      "zones_A": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      }
+     },
+     "kimi": {
+      "preference": "A",
+      "reason": "A shows a clearer complete home: a living room with seating and TV, a distinct kitchen with counter/sink and a dining table, a bathroom with tub, and bedrooms with proper beds and nightstands. B's kitchen/dining area is ambiguous (no clear cooking or eating setup, odd blue blocks) and its bathroom/washing area near the stairs is cramped and unclear, making everyday usability less plausible.",
+      "zones_A": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "living": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "bathroom": "uncertain",
+       "circulation": "usable",
+       "cooking_eating": "problematic",
+       "living": "usable",
+       "sleeping": "usable"
+      }
+     }
+    }
+   },
+   "scenesmith": {
+    "pair_id": "ad0028d03d5728b7a1b3",
+    "A": "scenesmith-209",
+    "B": "ant-10702",
+    "votes": {
+     "sonnet": {
+      "preference": "A",
+      "reason": "Option A has a clear central corridor connecting a kitchen/dining area, multiple bedrooms, bathrooms, a home gym and living/dining space, with furniture generally well placed and rooms accessible without obvious blocked doors. Option B is a duplex with good bedrooms and bathrooms, but the main living level shows a large undefined gray/empty area with no visible seating or sofa, and the kitchen/dining room is cramped with furniture crowding circulation paths; overall living and circulation function is less clearly supported than in A.",
+      "zones_A": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "living": "problematic",
+       "circulation": "problematic",
+       "cooking_eating": "usable",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      }
+     },
+     "kimi": {
+      "preference": "B",
+      "reason": "B reads as a coherent ordinary home with clear living, dining/kitchen, bathrooms, bedrooms and sensible circulation. A is more like a long-corridor institutional/hotel floor: it has beds and baths, but the everyday core is fragmented, the cooking setup is not clearly supported, and circulation is dominated by an excessive central spine.",
+      "zones_A": {
+       "bathroom": "usable",
+       "circulation": "problematic",
+       "cooking_eating": "problematic",
+       "living": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "living": "usable",
+       "sleeping": "usable"
+      }
+     }
+    },
+    "brief": "A boutique hotel with a reception, four guest bedrooms with en-suite bathrooms, a restaurant, a kitchen, a gym, a lounge, and a corridor."
+   }
+  },
+  {
+   "id": "14487",
+   "house": "high_quality_architectural_14487_F1_scaled",
+   "cohort": "ss100",
+   "holodeck": {
+    "pair_id": "9b68f8ca1616b7fea23a",
+    "A": "holodeck-14487",
+    "B": "ant-14487",
+    "votes": {
+     "sonnet": {
+      "preference": "B",
+      "reason": "Option B has a clear, plausible kitchen with stove, sink and counters plus a dedicated dining table, and a visible bathroom with toilet and sink. Option A has no identifiable kitchen or bathroom fixtures (only a shower stall and an ambiguous small room with unclear fixtures), making it less complete as an everyday home. Both have usable living and sleeping areas with reasonable circulation.",
+      "zones_A": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "not_identified",
+       "bathroom": "problematic",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      }
+     },
+     "kimi": {
+      "preference": "B",
+      "reason": "Option B shows a complete, coherent home: a kitchen with cooktop and sink, a dining table with chairs, a clear living area with sofas, two usable bedrooms, and a visible bathroom with toilet, all with sensible circulation. Option A lacks an identifiable cooking setup (the kitchen area is filled with a pool table and random tables), has scattered furniture with unclear dining, and its bathroom is less clearly equipped.",
+      "zones_A": {
+       "bathroom": "uncertain",
+       "circulation": "usable",
+       "cooking_eating": "problematic",
+       "living": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "living": "usable",
+       "sleeping": "usable"
+      }
+     }
+    }
+   },
+   "scenesmith": {
+    "pair_id": "9f532081e0165ea0bf48",
+    "A": "ant-14487",
+    "B": "scenesmith-185",
+    "votes": {
+     "sonnet": {
+      "preference": "A",
+      "reason": "Option A is a complete apartment with distinct, functional zones: a kitchen with cooktop and sink plus a dining table, a living room with sofas and TV, two bedrooms with beds and wardrobes, and two bathrooms with toilet, tub/shower. Circulation between rooms is clear via a central hall. Option B shows only a single bedroom/living combined space with a bed, desk, sofa and small table, plus one bathroom with toilet and tub, but no kitchen or cooking/eating setup is visible anywhere, making it incomplete as an ordinary home.",
+      "zones_A": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "not_identified",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      }
+     },
+     "kimi": {
+      "preference": "A",
+      "reason": "A is a complete home with a visible kitchen (cooktop/sink), dining table, living area with sofas, two private bedrooms, and bathrooms, all connected by workable circulation. B is a single open room mixing a bed, sofa, and desk with no visible cooking or eating setup, so it cannot support everyday cooking/dining.",
+      "zones_A": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "living": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "not_identified",
+       "living": "usable",
+       "sleeping": "usable"
+      }
+     }
+    },
+    "brief": "A compact studio apartment with a single open-plan room and a bathroom."
+   }
+  },
+  {
+   "id": "3210",
+   "house": "high_quality_architectural_3210_F1_scaled",
+   "cohort": "ss100",
+   "holodeck": {
+    "pair_id": "fbfa8828c56718cc6d77",
+    "A": "ant-3210",
+    "B": "holodeck-3210",
+    "votes": {
+     "sonnet": {
+      "preference": "A",
+      "reason": "Option A has a clear, functional kitchen area with counters, cabinetry, and a dining table, plus a distinguishable bathroom with toilet, sink, and shower. Option B lacks any visible kitchen setup (no counters, stove, or sink area) and its 'bathroom' nook appears underdeveloped with only a small sink-like fixture and no clear toilet/shower. Both have usable living and sleeping areas, but A is more complete as an everyday residence.",
+      "zones_A": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "not_identified",
+       "bathroom": "problematic",
+       "sleeping": "usable"
+      }
+     },
+     "kimi": {
+      "preference": "A",
+      "reason": "A shows a coherent, complete residence: clear living area with sofa/TV, defined kitchen with sink and cooktop, a dining table with chairs, an identifiable bathroom, and a properly placed bed with nightstands, all connected by a clear tiled circulation path. B has scattered, ambiguous furnishings, a tilted/awkward bed, an unclear cooking/eating setup, and weaker zone definition, making everyday use less plausible.",
+      "zones_A": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "living": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "bathroom": "usable",
+       "circulation": "problematic",
+       "cooking_eating": "uncertain",
+       "living": "problematic",
+       "sleeping": "problematic"
+      }
+     }
+    }
+   },
+   "scenesmith": {
+    "pair_id": "a7d9a0ca6bb68cc4ea50",
+    "A": "scenesmith-205",
+    "B": "ant-3210",
+    "votes": {
+     "sonnet": {
+      "preference": "A",
+      "reason": "Option A shows a larger, complete home with two full kitchens, two dining areas, a living room, multiple bedrooms with beds and desks, two bathrooms (tub/shower and toilet), and a central circulation corridor linking all zones without obvious furniture collisions or blocked doors. Option B is a smaller unit with a living/dining area, a partial kitchen (counter/cabinets visible but no clear cooktop/sink), a compact bathroom, and one bedroom with a bed partially blocking the window wall; it appears to be a single small apartment rather than a full ordinary residence, making it less complete for everyday living compared to A.",
+      "zones_A": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "problematic",
+       "bathroom": "usable",
+       "sleeping": "problematic"
+      }
+     },
+     "kimi": {
+      "preference": "tie",
+      "reason": "Both layouts show all core functions in plausible arrangements. A offers a living room with seating, dining areas, a kitchen-like room with cabinets, multiple bedrooms and two bathrooms with workable circulation. B is a coherent open-plan one-bedroom home with living seating, kitchen run, dining table, bathroom and bedroom with reasonable access. Neither shows major collisions or blocked access; both are usable ordinary residences.",
+      "zones_A": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "living": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "living": "usable",
+       "sleeping": "usable"
+      }
+     }
+    },
+    "brief": "A large family home with a master bedroom, two kids bedrooms, a living room, a kitchen, a dining room, a hallway, and two bathrooms."
+   }
+  },
+  {
+   "id": "7032",
+   "house": "high_quality_architectural_7032_F1_scaled",
+   "cohort": "ss100",
+   "holodeck": {
+    "pair_id": "b68fbc9e3e617bd0fbab",
+    "A": "holodeck-7032",
+    "B": "ant-7032",
+    "votes": {
+     "sonnet": {
+      "preference": "B",
+      "reason": "Option B has a clear kitchen with stove, sink, and cabinets plus a dedicated dining table, and a bathroom with both a toilet/bidet and separate tub room, giving a more complete everyday home. Option A lacks any visible cooking setup (only a small cabinet with no stove/sink), and its combined bathroom only has a tub with no visible toilet, making basic functions less supported. Both have usable living and sleeping areas with reasonable circulation.",
+      "zones_A": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "problematic",
+       "bathroom": "problematic",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      }
+     },
+     "kimi": {
+      "preference": "B",
+      "reason": "B shows a complete functional kitchen (stove, sink, counter) with a dining table and chairs, and a full bathroom (toilet, sink, tub), plus coherent living and bedroom zones. A's kitchen lacks any visible cooking appliance, its dining/eating setup is ambiguous, and its bathroom shows only a tub with no clear toilet, making it less complete for everyday living.",
+      "zones_A": {
+       "bathroom": "problematic",
+       "circulation": "usable",
+       "cooking_eating": "problematic",
+       "living": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "living": "usable",
+       "sleeping": "usable"
+      }
+     }
+    }
+   },
+   "scenesmith": {
+    "pair_id": "df79d01357a828c3e557",
+    "A": "ant-7032",
+    "B": "scenesmith-187",
+    "votes": {
+     "sonnet": {
+      "preference": "A",
+      "reason": "Option A is a complete apartment with a distinct kitchen (stove, sink, cabinets, dining table), a living room with sofa and TV, a full bathroom (tub, toilet, bidet/sink) and a separate bedroom with bed and wardrobes, all connected by clear doorways. Option B only shows a living/sleeping combined space, a bedroom and a bathroom with tub and toilet, but no kitchen or cooking/eating area is visible anywhere, making it incomplete as an everyday residence.",
+      "zones_A": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "living": "usable",
+       "circulation": "usable",
+       "cooking_eating": "not_identified",
+       "bathroom": "usable",
+       "sleeping": "usable"
+      }
+     },
+     "kimi": {
+      "preference": "A",
+      "reason": "A includes a visible kitchen with stove/sink and dining table, a full bathroom, bedroom and living area with workable circulation. B shows living and sleeping areas and a partial bathroom, but no cooking or eating setup is visible, making it incomplete for everyday living.",
+      "zones_A": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "usable",
+       "living": "usable",
+       "sleeping": "usable"
+      },
+      "zones_B": {
+       "bathroom": "usable",
+       "circulation": "usable",
+       "cooking_eating": "not_identified",
+       "living": "usable",
+       "sleeping": "usable"
+      }
+     }
+    },
+    "brief": "A one-bedroom apartment with a bedroom, a living room, and a bathroom."
+   }
+  }
+ ]
+}

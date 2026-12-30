@@ -197,7 +197,7 @@ class Viewer {
     this.dirty = true;
   }
 
-  async show(url, { onProgress, reframe = true, view = 'south' } = {}) {
+  async show(url, { onProgress, reframe = true, view = 'south', flipPlan = false } = {}) {
     const token = ++this.token;
     const gltf = await fetchModel(url, onProgress);
     if (token !== this.token) return false;
@@ -208,6 +208,8 @@ class Viewer {
     this.url = url;
     this.ownMaterials = [];
     const root = gltf.scene.clone(true);
+    // CubiCasa image coordinates run down the page; the submitted top views flip Blender's Y axis.
+    if (flipPlan) root.scale.z *= -1;
     // per-instance wall materials: fading / clipping must not leak into the other panel
     this.walls = [];
     root.traverse((o) => {
@@ -281,7 +283,21 @@ class Viewer {
     const radius = 0.5 * Math.hypot(size.x, size.z, this.kind === 'house' ? 0 : size.y * 0.6);
     const vfov = THREE.MathUtils.degToRad(this.camera.fov);
     const hfov = 2 * Math.atan(Math.tan(vfov / 2) * this.camera.aspect);
-    const dist = (radius / Math.sin(Math.min(vfov, hfov) / 2)) * (mode === 'top' ? 0.9 : 0.96);
+    let dist = (radius / Math.sin(Math.min(vfov, hfov) / 2)) * (mode === 'top' ? 0.9 : 0.96);
+    if (this.kind === 'room') {
+      // The diagonal estimate can crop the back wall of a small, tall room.
+      // Fit the shell, not the furniture: outliers must not change the scale between methods.
+      const width = view === 'east' ? size.z : size.x;
+      const depth = view === 'east' ? size.x : size.z;
+      const sin = Math.sin(el), cos = Math.cos(el);
+      const xFit = width / (2 * 0.94 * Math.tan(hfov / 2));
+      const yScale = 1 / (0.94 * Math.tan(vfov / 2));
+      for (const y of [this.arch.min.y - target.y, this.arch.max.y - target.y]) {
+        for (const z of [-depth / 2, depth / 2]) {
+          dist = Math.max(dist, sin * y + cos * z + Math.max(xFit, Math.abs(cos * y - sin * z) * yScale));
+        }
+      }
+    }
     this.camera.position.copy(target).addScaledVector(dir, dist);
     this.controls.target.copy(target);
     this.controls.minDistance = radius * 0.25;
@@ -385,7 +401,7 @@ function progressFor(p, bytes) {
 function doneLoading(p) { p.poster.classList.add('hidden'); }
 function failLoading(p, err) {
   console.error(err);
-  $('.lt', p.loaderEl).textContent = '3D unavailable, showing the paper render';
+  $('.lt', p.loaderEl).textContent = '3D unavailable, showing the preview';
   $('.bar', p.loaderEl).style.display = 'none';
   p.posterImg.style.opacity = 1;
   p.posterImg.style.filter = 'none';
@@ -425,14 +441,6 @@ function initRooms(data, gl) {
 
   const room = () => data.rooms[state.room];
   const method = (key) => room().methods.find((m) => m.key === key);
-  const sel = data.selection;
-  if (sel) {
-    const names = { livingroom: 'living rooms', bedroom: 'bedrooms', kitchen: 'kitchens and dining rooms', bathroom: 'bathrooms' };
-    const pools = Object.entries(sel.pools).map(([t, n]) => `${n} ${names[t] || t}`);
-    $('#room-rule').textContent = `A showcase selection: for each type, ${sel.per_type} benchmark shells where Architect-Ant performs well ` +
-      `(out of ${pools.slice(0, -1).join(', ')} and ${pools.slice(-1)}). ` +
-      `Averages over all 109 shells are in the results below. Rooms from the paper figure are marked.`;
-  }
 
   if (gl) {
     for (const s of ['A', 'B']) {
@@ -515,7 +523,7 @@ function initRooms(data, gl) {
           } },
         h('img', { src: posterOf(o), alt: '', loading: 'lazy' }),
         h('div', { class: 'mi' },
-          h('div', { class: 'mt' }, h('b', {}, `Room ${k + 1}`), ` · shell #${r.id}`, r.figure ? h('span', { class: 'figtag' }, 'paper figure') : null),
+          h('div', { class: 'mt' }, h('b', {}, `Room ${k + 1}`), ` · shell #${r.id}`, r.figure ? h('span', { class: 'figtag' }, 'paper shell') : null),
           h('div', { class: 'ms' }, `${mixedKinds(r.room) ? r.kind + ' · ' : ''}${r.interior_m[0]} × ${r.interior_m[1]} m · ${r.methods.length} methods · LRS ${fmt(o.metrics.lrs)}`)));
       });
       const menu = h('ul', { class: 'menu', role: 'listbox', 'aria-label': `${list[0][0].label} rooms`, hidden: true }, items);
@@ -543,7 +551,7 @@ function initRooms(data, gl) {
     $('#room-line').replaceChildren(
       h('button', { class: 'step', type: 'button', 'aria-label': 'Previous room', onclick: () => step(-1) }, '‹'),
       h('span', {}, h('b', {}, `${cur.label} ${k + 1} of ${list.length}`), mixedKinds(cur.room) ? ` · ${cur.kind}` : '', ` · shell #${cur.id} · ${cur.interior_m[0]} × ${cur.interior_m[1]} m`,
-        cur.figure ? h('span', { class: 'figtag' }, 'paper figure') : null),
+        cur.figure ? h('span', { class: 'figtag' }, 'paper shell') : null),
       h('button', { class: 'step', type: 'button', 'aria-label': 'Next room', onclick: () => step(1) }, '›'));
   }
 
@@ -581,7 +589,7 @@ function initRooms(data, gl) {
       }, h('img', { src: posterOf(m), alt: `${m.name} render`, loading: 'lazy' }),
       h('div', { class: 'slots' }, slots.map((s) => h('span', {}, s))),
       h('div', { class: 'nm' }, m.name),
-      h('div', { class: 'sc' }, `LRS ${fmt(m.metrics.lrs)} · ${m.metrics.objects} obj`));
+      h('div', { class: 'sc' }, `LRS ${fmt(m.metrics.lrs)}`));
     }));
   }
 
@@ -598,14 +606,15 @@ function initRooms(data, gl) {
     $('#room-table').replaceChildren(h('table', { class: 'mini' },
       h('thead', {}, h('tr', {}, h('th', {}, 'Method'), h('th', {}, 'Objects'), h('th', {}, 'COL+ % ↓'), h('th', {}, 'OOB % ↓'), h('th', {}, 'FUN+ % ↑'), h('th', {}, 'LRS ↑'))),
       tbody));
-    const name = (k) => ({ ours: 'Architect-Ant', scenesmith: 'SceneSmith', tie: 'tie' }[k] || k);
-    const pos = roomsOf(r.room).findIndex(([, i]) => i === state.room) + 1;
-    $('#room-judges-title').textContent = `Judges' votes for the room shown above: ${r.label.toLowerCase()} ${pos}, shell #${r.id}`;
-    $('#room-judges').replaceChildren(
-      h('span', { class: 'judge' }, 'Claude Sonnet 5 → ', h('b', {}, name(r.judges.sonnet))),
-      h('span', { class: 'judge' }, 'Kimi K3 → ', h('b', {}, name(r.judges.kimi))));
-    const ours = r.methods.find((m) => m.key === 'oursv11b');
-    $('#room-dsl-title').textContent = ours.dsl_label || 'What Architect-Ant wrote for this room';
+    $('#room-study-link').href = studyLink(r.id);
+    const ours = method('oursv11b');
+    const native = r.methods.some((m) => m.protocol === 'native');
+    $('#room-protocol').textContent = 'SceneSmith shows its released scene. Holodeck, LayoutVLM and LayoutGPT received its furniture list.' +
+      (native ? ' The remaining baselines chose their own furniture.' : '') +
+      (r.kind === 'dining room' ? ' ReSpace uses its living-room label for dining. The original Architect-Ant demo used the kitchen model.' : '') +
+      (r.no_valid?.length ? ` No valid scene in four runs: ${r.no_valid.join(', ')}.` : '') +
+      r.methods.filter((m) => m.proxy_count).map((m) => ` ${m.name} uses ${m.proxy_count} boxes for unavailable meshes.`).join('') +
+      ' Counts refer to evaluated objects. The Architect-Ant demo scores are from the original protocol.';
     $('#room-dsl').innerHTML = dslHTML(ours.dsl);
   }
 
@@ -661,69 +670,217 @@ function initRooms(data, gl) {
   themeHooks.add(() => { renderTabs(); renderStrip(); });
 }
 
-/* ------------------------------------------------------------------ houses */
-function initHouses(data, gl) {
-  const tabs = $('#house-tabs');
-  const stage = $('#house-stage');
-  const panels = { A: makePanel('A', 'house'), B: makePanel('B', 'house') };
-  stage.append(panels.A.el, panels.B.el);
-  let current = 0;
-  const viewers = {};
-  let started = false;
+/* ------------------------------------------------------------------ blind room study */
+const judges = { sonnet: 'Claude Sonnet 5', kimi: 'Kimi K3' };
+const studyLink = (id) => `?room=${id}#preference`;
 
-  const start = () => {
-    if (started) return;
-    started = true;
-    if (gl) {
-      for (const s of ['A', 'B']) {
-        const p = panels[s];
-        const v = (viewers[s] = new Viewer(p.viewport, { kind: 'house' }));
-        p.tool('reset', 'Reset view', () => v.frame('south'));
-        p.tool('top', 'Top view', () => v.frame('south', 'top'));
-        p.tool('full', 'Fullscreen', () => toggleFullscreen(p.el));
-        const input = h('input', { type: 'range', min: '0.3', max: '2.8', step: '0.05', value: String(v.cutHeight), 'aria-label': 'Plan cut height' });
-        const out = h('span', {}, `${v.cutHeight.toFixed(1)} m`);
-        input.addEventListener('input', () => {
-          v.cutHeight = +input.value;
-          out.textContent = v.cutHeight >= 2.75 ? 'full' : `${v.cutHeight.toFixed(1)} m`;
-          v.dirty = true;
-        });
-        p.hud.append(h('label', { class: 'range', title: 'Plan cut: hide everything above this height' }, 'cut', input, out));
+function showVotes(votes, methods, host, reasons) {
+  reasons.replaceChildren();
+  host.replaceChildren(...Object.entries(judges).map(([tag, name]) => {
+    const { preference, reason } = votes[tag];
+    const verdict = preference === 'tie' ? 'Tie' : `${preference} · ${methods[preference]}`;
+    reasons.append(h('p', {}, h('b', {}, name), reason));
+    return h('span', { class: 'judge' }, name, ' → ', h('b', {}, verdict));
+  }));
+}
+
+function roomSummary(pairs) {
+  const groups = [
+    ['Bathroom', pairs.filter((p) => p.room === 'bathroom')],
+    ['Bedroom', pairs.filter((p) => p.room === 'bedroom')],
+    ['Kitchen / dining', pairs.filter((p) => p.room === 'kitchen' || p.room === 'diningroom')],
+    ['Living room', pairs.filter((p) => p.room === 'livingroom')],
+    ['Overall', pairs],
+  ];
+  const bars = $('#pref-bars');
+  for (const [tag, name] of Object.entries(judges)) {
+    const box = h('div', { class: 'pref-judge' }, h('h4', {}, name));
+    for (const [label, rows] of groups) {
+      const counts = { ant: 0, tie: 0, scenesmith: 0 };
+      for (const p of rows) counts[p[p.votes[tag].preference] ?? 'tie']++;
+      const { ant, tie, scenesmith } = counts;
+      const bar = h('div', { class: 'bar', role: 'img',
+        'aria-label': `${label}: Architect-Ant ${ant}, tie ${tie}, SceneSmith ${scenesmith}` });
+      for (const [cls, title, n] of [['w', 'Architect-Ant', ant], ['t', 'Tie', tie], ['l', 'SceneSmith', scenesmith]]) {
+        if (n) bar.append(h('i', { class: cls, style: `flex:${n}`, 'data-tip': `${title}: ${n} of ${rows.length}` },
+          cls === 'w' ? h('span', {}, n) : null));
       }
+      box.append(h('div', { class: 'pref-row' },
+        h('div', { class: 'lab' }, label, h('span', {}, `n=${rows.length}`)), bar,
+        h('div', { class: 'val' }, `${ant} / ${tie} / ${scenesmith}`)));
     }
-    show(current);
-  };
+    bars.append(box);
+  }
+  const scores = groups.map(([label, rows]) => {
+    const mean = (key) => fmt(rows.reduce((sum, p) => sum + p.lrs[key], 0) / rows.length, 2);
+    return `${label} ${mean('ant')} / ${mean('scenesmith')}`;
+  });
+  bars.append(h('p', { class: 'table-note' }, `Mean LRS (Architect-Ant / SceneSmith): ${scores.join(' · ')}.`));
+}
 
-  function show(i) {
-    current = i;
-    const pair = data.houses[i];
-    tabs.replaceChildren(...data.houses.map((x, j) => h('button', {
-      class: 'tab', role: 'tab', type: 'button', 'aria-selected': String(j === i), onclick: () => show(j),
-    }, `(${x.id}) ${x.title.replace('Architect-Ant preferred over ', 'vs ').replace(' preferred over Architect-Ant', ' preferred')}`)));
-    for (const s of ['A', 'B']) {
-      const side = pair[s];
-      const p = panels[s];
-      p.select.replaceChildren(h('option', {}, `${side.name} · house ${side.house_index}`));
-      p.select.disabled = true;
-      p.select.style.backgroundImage = 'none';
-      p.meta.replaceChildren(h('span', { class: `badge-win${pair.winner === s ? ' on' : ''}` }, pair.winner === s ? 'Preferred' : 'Not preferred'));
-      if (!gl) { p.posterImg.src = side.poster; p.posterImg.style.opacity = 1; p.posterImg.style.filter = 'none'; p.loaderEl.style.display = 'none'; continue; }
-      setLoading(p, side.glb, side.poster, side.glb_bytes);
-      viewers[s].show(side.glb, { onProgress: progressFor(p, side.glb_bytes), reframe: true, view: 'south' })
-        .then((ok) => ok && doneLoading(p)).catch((e) => failLoading(p, e));
-    }
-    const win = pair[pair.winner];
-    $('#house-verdict').innerHTML = `<b>${pair.judge}</b> preferred <b>${pair.winner} (${win.name})</b> ${pair.reason}. ` +
-      `The judge saw anonymous top-down renders; the two houses have different floor plans.`;
+function initRoomStudy(pairs) {
+  roomSummary(pairs);
+  const filter = $('#study-filter');
+  const labels = Object.fromEntries([...filter.options].map((o) => [o.value, o.text]));
+  const names = { ant: 'Architect-Ant', scenesmith: 'SceneSmith' };
+  const select = $('#study-pair');
+  const results = $('#study-results');
+  const reveal = $('#study-reveal');
+  const stage = $('#study-stage');
+  const requested = new URLSearchParams(location.search).get('room');
+  let visible;
+
+  function filterPairs(id) {
+    visible = filter.value ? pairs.filter((p) => p.room === filter.value) : pairs;
+    select.replaceChildren(...visible.map((p) => h('option', { value: p.id }, `${labels[p.room]} · #${p.id}`)));
+    show(Math.max(0, visible.findIndex((p) => String(p.id) === id)));
   }
 
-  const sides = data.houses.flatMap((p) => [p.A, p.B]);
-  const cap = Math.max(...sides.map((x) => x.max_tris || 0));
-  const dec = sides.reduce((a, x) => a + (x.decimated_objects || 0), 0);
-  if (cap) $('#house-cap-note').textContent = `For the web, every house object above ${cap.toLocaleString('en-US')} triangles is decimated, ` +
-    `the same rule for all methods (${dec} objects across these ${sides.length} houses). Layouts and placements are unchanged.`;
+  function display(revealed) {
+    const pair = visible[select.selectedIndex];
+    results.hidden = !revealed;
+    reveal.textContent = revealed ? 'Hide methods and votes' : 'Reveal methods and votes';
+    reveal.setAttribute('aria-expanded', String(revealed));
+    const methods = { A: names[pair.A], B: names[pair.B] };
+    for (const slot of ['A', 'B']) {
+      $(`[data-letter="${slot}"]`, stage).textContent = revealed
+        ? `${slot} · ${methods[slot]} · LRS ${fmt(pair.lrs[pair[slot]], 2)}` : `Image ${slot}`;
+    }
+    if (revealed) showVotes(pair.votes, methods, $('.judges', results), $('.reasons', results));
+  }
 
-  new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) start(); }, { rootMargin: '400px' }).observe(stage);
+  function show(index) {
+    select.selectedIndex = (index + visible.length) % visible.length;
+    const { id } = visible[select.selectedIndex];
+    $('#study-link').href = studyLink(id);
+    stage.replaceChildren(...['A', 'B'].map((slot) => {
+      const url = `assets/img/room-study/${id}-${slot}.jpg`;
+      return h('a', { class: 'panel', href: url, target: '_blank', rel: 'noopener' },
+        h('div', { class: 'panel-head' }, h('b', { 'data-letter': slot }), h('span', { class: 'small' }, 'Full image ↗')),
+        h('img', { loading: 'lazy', src: url, alt: `Judged room #${id}, option ${slot}` }));
+    }));
+    display(false);
+  }
+  filter.onchange = () => filterPairs(select.value);
+  reveal.onclick = () => display(results.hidden);
+  select.onchange = () => show(select.selectedIndex);
+  $$('#study-controls .step').forEach((b, i) => { b.onclick = () => show(select.selectedIndex + (i ? 1 : -1)); });
+  filterPairs(requested);
+}
+
+/* ------------------------------------------------------------------ houses */
+function initHouses({ homes, assets }, gl) {
+  const names = { architect_ant: 'Architect-Ant', holodeck: 'Holodeck', scenesmith: 'SceneSmith' };
+  const baselines = ['holodeck', 'scenesmith'];
+  const winner = (pair, tag) => {
+    const key = pair[pair.votes[tag].preference];
+    return key ? assets[key].method : 'tie';
+  };
+  for (const [tag, name] of Object.entries(judges)) {
+    $('#house-results tbody').append(h('tr', {}, h('td', {}, name), baselines.map((vs) => {
+      const votes = homes.map((row) => winner(row[vs], tag));
+      return h('td', {}, ['architect_ant', 'tie', vs].map((m) => votes.filter((w) => w === m).length).join(' / '));
+    })));
+  }
+
+  const stage = $('#house-stage');
+  const query = new URLSearchParams(location.search);
+  let baseline = query.get('vs') === 'scenesmith' ? 'scenesmith' : 'holodeck';
+  let current = Math.max(0, homes.findIndex((item) => item.id === query.get('house')));
+  let interactive = false;
+  const panels = ['A', 'B'].map((slot) => {
+    const p = makePanel(slot, 'house');
+    p.title = h('span');
+    p.select.replaceWith(p.title);
+    p.link = h('a', { class: 'panel-meta', target: '_blank', rel: 'noopener' }, 'Full image ↗');
+    p.meta.replaceWith(p.link);
+    p.image = h('img', { loading: 'lazy' });
+    p.original = h('a', { class: 'original', target: '_blank', rel: 'noopener' }, p.image);
+    p.el.append(p.original);
+    stage.append(p.el);
+    return p;
+  });
+
+  function createViewer(p) {
+    const v = new Viewer(p.viewport, { kind: 'house' });
+    p.tool('reset', 'Reset view', () => v.frame('south'));
+    p.tool('top', 'Top view', () => v.frame('south', 'top'));
+    p.tool('full', 'Fullscreen', () => toggleFullscreen(p.el));
+    const input = h('input', { type: 'range', min: '0.3', max: '2.8', step: '0.05', value: String(v.cutHeight), 'aria-label': 'Plan cut height' });
+    const out = h('span', {}, `${v.cutHeight.toFixed(1)} m`);
+    input.addEventListener('input', () => {
+      v.cutHeight = +input.value;
+      out.textContent = v.cutHeight >= 2.75 ? 'full' : `${v.cutHeight.toFixed(1)} m`;
+      v.dirty = true;
+    });
+    p.hud.append(h('label', { class: 'range', title: 'Hide everything above this height' }, 'cut', input, out));
+    return v;
+  }
+
+  function showPanel(p, key) {
+    const asset = assets[key];
+    const url = `assets/img/houses/${key}.jpg`;
+    const label = `${names[asset.method]} · ${key.split('-')[1]}`;
+    p.title.textContent = label;
+    p.link.href = p.original.href = url;
+    p.image.src = url;
+    p.image.alt = `Judged top view ${p.slot}: ${label}`;
+    p.viewport.hidden = !interactive;
+    p.original.hidden = interactive;
+    if (!interactive) return;
+    const v = p.viewer ??= createViewer(p);
+    v.resize();
+    if (p.loaded === key) return;
+    p.loaded = key;
+    const model = `assets/scenes/houses/${key}.glb`;
+    setLoading(p, model, url, asset.glb_bytes);
+    v.show(model, { onProgress: progressFor(p, asset.glb_bytes), flipPlan: asset.method !== 'scenesmith' })
+      .then((ok) => { if (ok) doneLoading(p); })
+      .catch((err) => {
+        if (p.loaded !== key) return;
+        p.loaded = null;
+        failLoading(p, err);
+      });
+  }
+
+  const thumbnails = homes.map((home, i) => h('button', {
+    type: 'button', title: `Plan ${home.id}`, 'aria-label': `Show home ${i + 1}, plan ${home.id}`, onclick: () => show(i),
+  }, h('img', { loading: 'lazy', src: `assets/img/houses/ant-${home.id}.webp`, alt: '' })));
+  $('#house-strip').append(...thumbnails);
+  function show(index) {
+    current = (index + homes.length) % homes.length;
+    const home = homes[current];
+    const pair = home[baseline];
+    for (const b of $$('#house-tabs button')) b.setAttribute('aria-pressed', String(b.dataset.vs === baseline));
+    thumbnails.forEach((b, i) => b.setAttribute('aria-current', String(i === current)));
+    $('#house-position').textContent = `Home ${current + 1} of ${homes.length} · Plan ${home.id}`;
+    $('#house-link').href = `?house=${home.id}&vs=${baseline}#houses`;
+    $('#house-context').textContent = pair.brief
+      ? `Different plans. SceneSmith’s brief (excerpt): ${pair.brief}`
+      : 'Same plan and camera. Each method chose its own furniture.';
+    for (const p of panels) showPanel(p, pair[p.slot]);
+    showVotes(pair.votes, { A: names[assets[pair.A].method], B: names[assets[pair.B].method] },
+      $('#house-verdict'), $('#house-reasons .split'));
+    $('#house-check').textContent = pair.inventory_check ? `Inventory check: ${pair.inventory_check}` : '';
+  }
+  for (const b of $$('#house-tabs button')) b.onclick = () => { baseline = b.dataset.vs; show(current); };
+  for (const b of $$('#house-mode button')) {
+    if (!gl && b.dataset.mode === '3d') { b.disabled = true; b.title = 'WebGL 2 unavailable'; }
+    b.onclick = () => {
+      interactive = b.dataset.mode === '3d';
+      for (const x of $$('#house-mode button')) x.setAttribute('aria-pressed', String(x === b));
+      show(current);
+    };
+  }
+  $$('#house-line button').forEach((b, i) => { b.onclick = () => show(current + (i ? 1 : -1)); });
+  $('#houses').addEventListener('keydown', (e) => {
+    if (e.altKey || e.ctrlKey || e.metaKey || e.target.matches('input, canvas')) return;
+    if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+      e.preventDefault();
+      show(current + (e.key === 'ArrowRight' ? 1 : -1));
+    }
+  });
+  show(current);
 }
 
 /* ------------------------------------------------------------------ page chrome */
@@ -781,11 +938,22 @@ async function main() {
   initChrome();
   const gl = webglOK();
   if (!gl) $$('.needs-webgl').forEach((el) => (el.hidden = false));
-  const data = await (await fetch('assets/data/scenes.json')).json();
-  initRooms(data, gl);
-  initHouses(data, gl);
   if (gl) requestAnimationFrame(loop);
   window.__viewers = viewers; // for automated checks
+  const load = async (file, init) => {
+    const response = await fetch(`assets/data/${file}.json?v=houses17`);
+    if (!response.ok) throw new Error(`${file}: ${response.status}`);
+    init(await response.json(), gl);
+  };
+  await Promise.all([load('scenes', initRooms), load('houses', initHouses), load('room-study', initRoomStudy)]);
+  // The room explorer changes the position of links below it as it loads.
+  const anchor = location.hash;
+  if (['#houses', '#antplan', '#preference', '#results', '#training'].includes(anchor)) {
+    await document.fonts.ready;
+    const target = anchor === '#preference' && new URLSearchParams(location.search).has('room') ? '#study-controls' : anchor;
+    if (location.hash === anchor) $(target).scrollIntoView({ behavior: 'instant' });
+  }
+  document.documentElement.classList.add('gallery-ready');
 }
 
 export { Viewer, fetchModel };

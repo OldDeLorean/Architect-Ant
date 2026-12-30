@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/style.css?v=room-study">
   <script type="importmap">
     {
       "imports": {
@@ -30,7 +30,7 @@
       }
     }
   </script>
-  <script type="module" src="assets/js/app.js"></script>
+  <script type="module" src="assets/js/app.js?v=room-study"></script>
 </head>
 <body>
 
@@ -86,12 +86,17 @@
     <a class="btn" href="#" aria-disabled="true">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>
       Code <span class="soon">soon</span></a>
-    <a class="btn" href="https://huggingface.co/datasets/OldDelorean/AntPlan" target="_blank" rel="noopener">
+    <a class="btn" href="#antplan">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>
       AntPlan data</a>
-    <a class="btn" href="#explore">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 16-9 5-9-5V8l9-5 9 5z"/><path d="m3.3 7 8.7 5 8.7-5M12 22V12"/></svg>
-      3D comparison</a>
+    <div class="gallery-links">
+      <a class="btn" href="#explore">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 16-9 5-9-5V8l9-5 9 5z"/><path d="m3.3 7 8.7 5 8.7-5M12 22V12"/></svg>
+        3D rooms</a>
+      <a class="btn" href="#houses">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-8 9 8v11h-6v-8H9v8H3z"/></svg>
+        3D homes</a>
+    </div>
   </div>
   <figure class="teaser">
     <img src="assets/img/teaser_ap.webp" width="2400" height="588" alt="Architect-Ant turns an empty structured floor plan into an editable furniture layout and a furnished 3D scene.">
@@ -101,13 +106,13 @@
 
 <main>
   <section class="tldr wrap" aria-label="Summary">
-    <p>A fine-tuned vision-language model writes furniture layouts for real floor plans as short, editable code. It learns professional furnishing patterns from <b>AntPlan</b>, a collection of 505 real architectural drawings, and is then refined with reinforcement learning against a room-aware <b>Layout Rule Score</b>. It generates layouts directly, without an iterative agentic critique loop at inference.</p>
+    <p>Architect-Ant takes a text description of a room and a furniture list, then writes the layout as short, editable code. It learns from <a href="#antplan"><b>AntPlan</b></a>, a collection of 505 professional floor plans, and from reinforcement learning with a room-specific <b>Layout Rule Score</b> (LRS).</p>
     <div class="stats">
       <div class="stat"><div class="v">505</div><div class="k">professional floor plans in AntPlan, 10 room categories</div></div>
       <div class="stat"><div class="v">92</div><div class="k">annotated furniture classes, 53 objects per plan on average</div></div>
-      <div class="stat"><div class="v">94<small>%</small></div><div class="k">functional completeness (FUN+), best of eight methods</div></div>
-      <div class="stat"><div class="v">8.80</div><div class="k">mean Layout Rule Score on 109 shared room shells, best overall</div></div>
-      <div class="stat"><div class="v">95<small>s</small></div><div class="k">estimated per room, with 20 candidates and 3D scene construction (SceneSmith: ~1,555 s)</div></div>
+      <div class="stat"><div class="v">9.67</div><div class="k">mean LRS on 109 shells with matched furniture requests</div></div>
+      <div class="stat"><div class="v">9.22</div><div class="k">mean LRS on 90 shells with each method’s own inputs</div></div>
+      <div class="stat"><div class="v">29<small>s</small></div><div class="k">per room in the matched comparison, including four candidates and 3D construction</div></div>
     </div>
   </section>
 
@@ -115,9 +120,8 @@
   <section class="block wrap" id="explore">
     <div class="sec-head">
       <div class="sec-num">01 — Interactive comparison</div>
-      <h2>Same room, eight methods</h2>
-      <p class="lede">Six SceneSmith room shells for each of four room types, rebuilt in 3D from the benchmark layouts with the paper's assets. Every method furnishes the same walls, doors and windows. Pick a room from a room-type menu and any two methods, then orbit and look from any angle. The two cameras stay linked.</p>
-      <p class="small muted" id="room-rule" style="max-width:var(--text);margin-top:12px"></p>
+      <h2>One room, different layouts</h2>
+      <p class="lede">Explore 24 room shells from SceneSmith. Choose two methods to compare their furniture choices, clearances and use of space. Drag either view to move both cameras.</p>
     </div>
 
     <div id="explorer">
@@ -140,11 +144,13 @@
 
       <div class="details">
         <div>
-          <h4>This room, per method</h4>
+          <h4>Layouts on this shell</h4>
           <div class="table-wrap" id="room-table"></div>
+          <p class="table-note" id="room-protocol"></p>
+          <a class="small" id="room-study-link">View the original blind comparison for this shell</a>
         </div>
         <div>
-          <h4 id="room-dsl-title">What Architect-Ant wrote for this room</h4>
+          <h4>Architect-Ant · demo layout</h4>
           <pre class="code" id="room-dsl" aria-label="Architect-Ant layout DSL"></pre>
         </div>
       </div>
@@ -166,7 +172,7 @@
 
     <h3 id="antplan"><span class="tag">2.1</span>AntPlan: real professional floor plans</h3>
     <div class="prose">
-      <p>AntPlan contains 505 residential floor-plan drawings with structural, room and furniture annotations across ten room categories and 92 object classes, with 53 objects per plan on average. Walls, doors, windows and railings are extracted with an RT-DETR-X detector trained on CubiCasa5K, and room labels are assigned manually. A furniture detector bootstrapped from a hand-labeled subset proposes objects, which are then reviewed and corrected by hand. The experiments use cleaned bedroom, bathroom, kitchen and living-room subsets with 2,259 training and 243 validation rooms. Rooms from one source plan never appear in both splits. The dataset card is on <a href="https://huggingface.co/datasets/OldDelorean/AntPlan" target="_blank" rel="noopener">Hugging Face</a>.</p>
+      <p>AntPlan contains 505 residential floor-plan drawings with annotations across ten room categories and 92 object classes. An RT-DETR-X detector trained on CubiCasa5K extracts walls, doors, windows and railings. Annotators assign room labels and correct proposals from a furniture detector trained on a hand-labeled subset. The experiments use 2,320 training rooms and 257 validation rooms across bedrooms, bathrooms, kitchens, living rooms and dining rooms. Within each room type, the two splits use different source plans. Explore the data on <a href="https://huggingface.co/datasets/OldDelorean/AntPlan" target="_blank" rel="noopener">Hugging Face</a>.</p>
     </div>
     <figure class="fig">
       <img src="assets/img/examples_fp.webp" width="2400" height="517" loading="lazy" alt="Examples of original architectural floor-plan images from AntPlan.">
@@ -203,23 +209,25 @@
 <span class="kw">OBJ</span> <span class="at">class=</span>bed <span class="at">x=</span><span class="nu">0.30</span> <span class="at">y=</span><span class="nu">0.50</span> <span class="at">w=</span><span class="nu">1.60</span> <span class="at">h=</span><span class="nu">2.00</span>
 <span class="kw">OBJ</span> <span class="at">class=</span>nightstand <span class="at">x=</span><span class="nu">1.90</span> <span class="at">y=</span><span class="nu">0.50</span> <span class="at">w=</span><span class="nu">0.50</span> <span class="at">h=</span><span class="nu">0.50</span>
 <span class="kw">END</span></pre>
-        <p class="table-note">Syntax example. The real output for each room above is shown under the viewer.</p>
+        <p class="table-note">Syntax example. The interactive viewer shows the demo layouts, some with presentation edits. The blind study uses the original renders.</p>
       </div>
     </div>
 
     <h3 id="training"><span class="tag">2.3</span>Supervised adaptation, then GRPO</h3>
     <div class="prose">
-      <p>Gemma-4-31B-it is fine-tuned with LoRA on the language model, with the vision encoder frozen. The inputs are the room geometry as text, a structure-only raster of the room and a furniture request. The target is the final layout alone, with no reasoning traces. Reinforcement learning then starts from this checkpoint. Each rollout contains a free-form reasoning block followed by a layout, and the reward is computed <i>only</i> from the parsed final layout. The model therefore develops its own strategy for satisfying spatial requirements, following the outcome-supervision principle of DeepSeek-R1-Zero.</p>
+      <p>Each room type has its own LoRA adapter for Gemma-4-31B-it. The final models use text only: the room geometry, openings and a furniture request. Supervised fine-tuning targets the layout alone. In the reasoning variant of GRPO, the model writes a reasoning block before the layout, but only the parsed layout earns a reward.</p>
     </div>
     <figure class="fig">
       <img src="assets/img/gemma_circle.webp" width="2400" height="570" loading="lazy" alt="Data preparation and training pipeline: detection, room extraction, SFT and GRPO on Gemma 4 31B.">
       <figcaption>Data preparation and training. Detector-assisted annotations form room-level examples for supervised fine-tuning, followed by GRPO with final-layout rewards. Each room category gets its own LoRA adapter.</figcaption>
     </figure>
     <dl class="kv">
-      <dt>Rollouts</dt><dd>16 responses per room, 8 rooms per update (128 on-policy rollouts), one policy-gradient step per batch</dd>
-      <dt>Advantage</dt><dd>reward centred by the room-group mean, scaled by the pooled batch standard deviation, clipped to [−2, 2]</dd>
-      <dt>Dr. GRPO</dt><dd>no per-group variance normalisation; loss normalised by a fixed 1,024-token constant</dd>
-      <dt>Schedule</dt><dd>15 updates, learning rate 2×10⁻⁵, KL coefficient 0.001 to the frozen base model, no learned critic</dd>
+      <dt>Rollouts</dt><dd>16 fresh responses per room × 8 rooms = 128 on-policy rollouts per update. One policy-gradient step, no rollout reuse.</dd>
+      <dt>Advantage</dt><dd>Subtract the room’s mean reward, divide by the standard deviation of all 128 rewards, then clip to [−2, 2]. Skip groups with identical rewards.</dd>
+      <dt>Dr. GRPO</dt><dd>Divide the policy loss by 1,024, not by response length. No per-room variance normalisation or PPO ratio clipping.</dd>
+      <dt>Schedule</dt><dd>8 AdamW updates, learning rate 2×10⁻⁵ with cosine decay to zero, no KL penalty.</dd>
+      <dt>Generation</dt><dd>Up to 4,096 new tokens in training and evaluation, temperature 1.0, top-p 0.95.</dd>
+      <dt>Truncation</dt><dd>Responses that hit the token limit still count toward the reward statistics, but contribute no policy gradient.</dd>
     </dl>
 
     <h3 id="lrs"><span class="tag">2.4</span>Layout Rule Score</h3>
@@ -236,11 +244,11 @@
 
     <h3 id="inference"><span class="tag">2.5</span>Inference and 3D scene construction</h3>
     <div class="prose">
-      <p>For a new room shell, Architect-Ant retrieves the eight most similar same-type training rooms by size and samples four furniture requests from them, each specifying categories, counts and approximate sizes. It generates five layouts per request, 20 candidates in total, and the rule scorer selects one of them. The selected layout remains editable and is converted into a furnished 3D scene.</p>
+      <p>Give the model a furniture list, or let it retrieve one from a training room of the same type and similar dimensions. A list specifies categories, counts and approximate sizes, not placements. The model generates alternative layouts. The scorer selects one, and the user can still edit the code before it becomes a 3D scene.</p>
     </div>
     <figure class="fig">
       <img src="assets/img/inference_pipeline.webp" width="2400" height="446" loading="lazy" alt="Inference pipeline: structural input, fine-tuned Gemma, DSL output, rule-based scorer, semantic mask and 3D scene.">
-      <figcaption>Inference. The room geometry, a structure-only image and a retrieved furniture request condition the room adapter, which produces a reasoning trace and an editable layout. Layouts are scored and selected before 3D assets are retrieved and rendered.</figcaption>
+      <figcaption>The floor plan on the left illustrates the geometry supplied as text. The model predicts furniture footprints. The renderer retrieves 3D assets only after layout selection.</figcaption>
     </figure>
   </section>
 
@@ -248,51 +256,85 @@
   <section class="block wrap" id="results">
     <div class="sec-head">
       <div class="sec-num">03 — Results</div>
-      <h2>Fuller rooms, fewer violations</h2>
-      <p class="lede">The benchmark uses 109 released SceneSmith room shells: 31 bedrooms, 32 living rooms, 27 dining rooms, 13 kitchens and 6 bathrooms. Architect-Ant, Holodeck, LayoutGPT and LayoutVLM share the same Gemma-4-31B backbone. SceneSmith contributes its released GPT-5.2 scenes, refined by its own agentic loop.</p>
+      <h2>Two ways to compare layouts</h2>
+      <p class="lede">With a common furniture request, Architect-Ant scores 9.67 and Holodeck 9.45 on average. Holodeck has fewer collisions, but omits 23.3% of requested items. A second comparison lets each trained method use its own inputs and choose its furniture.</p>
     </div>
 
+    <div class="rank-key"><span class="small">Table 3</span><b class="best">Best</b><span class="second">Second</span><span class="third">Third</span></div>
     <div class="table-wrap">
-      <table>
+      <table id="comparison" aria-label="SceneSmith room comparisons, ranked separately within each group">
         <thead>
-          <tr class="group"><th></th><th></th><th colspan="4" class="sep">Scene statistics</th><th colspan="6" class="sep">Metrics and runtime</th></tr>
+          <tr class="group"><th colspan="2"></th><th colspan="4" class="sep">Scene statistics</th><th colspan="6" class="sep">Metrics and runtime</th><th class="sep" colspan="3">Missing / blocked</th></tr>
           <tr>
             <th>Method</th><th>Base model</th>
-            <th class="sep">Scenes</th><th>Obj./room</th><th>Obj./10 m²</th><th>Cov. %</th>
-            <th class="sep">COL+ % ↓</th><th>OOB % ↓</th><th>Acc. pairs % ↑</th><th>FUN+ % ↑</th><th>LRS ↑</th><th>Time s ↓</th>
+            <th class="sep">N</th><th>Obj./<br>room</th><th>Obj./<br>10 m²</th><th>Cov.<br>%</th>
+            <th class="sep">COL+<br>% ↓</th><th>OOB<br>% ↓</th><th>Acc. pairs<br>% ↑</th><th>FUN+<br>% ↑</th><th>LRS ↑</th><th>Time<br>s ↓</th>
+            <th class="sep">Req. miss.<br>% ↓</th><th>Door<br>% ↓</th><th>Win.<br>% ↓</th>
           </tr>
         </thead>
         <tbody>
-          <tr><td>ATISS</td><td>Transformer</td><td class="sep">90</td><td>6.5</td><td>3.10</td><td>29.5</td><td class="sep">24.1</td><td>18.1</td><td>95.2</td><td>84</td><td>1.50</td><td>20.2</td></tr>
-          <tr><td>InstructScene</td><td>Graph diff.</td><td class="sep">90</td><td>7.2</td><td>3.15</td><td>26.3</td><td class="sep">13.7</td><td>20.9</td><td>86.9</td><td>63</td><td>−2.82</td><td>21.6</td></tr>
-          <tr><td>DiffuScene</td><td>Diffusion</td><td class="sep">90</td><td>8.0</td><td>3.47</td><td>26.5</td><td class="sep">18.1</td><td>20.8</td><td>82.7</td><td>71</td><td>−3.55</td><td>74.3</td></tr>
-          <tr><td>LayoutGPT</td><td>Gemma-4</td><td class="sep">109</td><td>7.8</td><td>4.00</td><td>21.9</td><td class="sep">8.6</td><td>8.5</td><td>97.4</td><td>84</td><td>2.10</td><td>67.7</td></tr>
-          <tr><td>LayoutVLM</td><td>Gemma-4</td><td class="sep">109</td><td>8.2</td><td>4.22</td><td>28.1</td><td class="sep">12.7</td><td>16.0</td><td>94.0</td><td>86</td><td>6.29</td><td>272.0</td></tr>
-          <tr><td>Holodeck</td><td>Gemma-4</td><td class="sep">109</td><td>9.1</td><td>4.59</td><td>34.7</td><td class="sep best">0.0</td><td class="best">0.0</td><td class="best">99.5</td><td>78</td><td>7.84</td><td>432</td></tr>
-          <tr><td>SceneSmith</td><td>GPT-5.2</td><td class="sep">109</td><td>8.9</td><td>4.50</td><td>23.4</td><td class="sep">3.4</td><td>1.3</td><td class="second">99.4</td><td class="second">91</td><td class="second">8.44</td><td>1,555</td></tr>
-          <tr class="ours"><td>Architect-Ant</td><td>Gemma-4</td><td class="sep">109</td><td>10.8</td><td>5.45</td><td>29.1</td><td class="sep second">0.6</td><td class="second">0.6</td><td>97.2</td><td class="best">94</td><td class="best">8.80</td><td>95.4</td></tr>
+          <tr><th scope="rowgroup" colspan="15">3a · Matched furniture requests · 109 shells</th></tr>
+          <tr class="ours"><td>Architect-Ant</td><td>Gemma-4</td><td class="sep">109</td><td>7.7</td><td>3.78</td><td>21.8</td><td class="sep third">0.9</td><td class="second">0.1</td><td class="best">100.0</td><td class="second">90</td><td class="best">9.67</td><td class="best">29</td><td class="sep best">0.0</td><td class="second">8.8</td><td class="second">1.9</td></tr>
+          <tr><td>LayoutGPT</td><td>Gemma-4</td><td class="sep">109</td><td>7.4</td><td>3.67</td><td>20.8</td><td class="sep">3.8</td><td>2.7</td><td>98.7</td><td>86</td><td>7.51</td><td class="second">77</td><td class="sep second">3.1</td><td>28.9</td><td>14.0</td></tr>
+          <tr><td>Holodeck</td><td>Gemma-4</td><td class="sep">109</td><td>9.6</td><td>4.67</td><td>30.6</td><td class="sep best">0.0</td><td class="best">0.0</td><td class="second">99.5</td><td class="best">91</td><td class="second">9.45</td><td class="third">513</td><td class="sep third">23.3</td><td class="best">0.0</td><td>32.6</td></tr>
+          <tr><td>LayoutVLM</td><td>Gemma-4</td><td class="sep">109</td><td>7.6</td><td>3.78</td><td>22.1</td><td class="sep second">0.2</td><td>6.9</td><td>97.9</td><td class="third">89</td><td class="third">8.81</td><td>904</td><td class="sep best">0.0</td><td class="third">16.7</td><td class="third">5.8</td></tr>
+          <tr><td>SceneSmith</td><td>GPT-5.2</td><td class="sep">109</td><td>8.9</td><td>4.50</td><td>23.4</td><td class="sep">4.0</td><td class="third">1.3</td><td class="third">99.4</td><td class="best">91</td><td>8.33</td><td>1,555*</td><td class="sep">—</td><td>21.1</td><td class="best">1.6</td></tr>
+        </tbody>
+        <tbody>
+          <tr><th scope="rowgroup" colspan="15">3b · Native inputs · 90 bedroom, living room and dining room shells</th></tr>
+          <tr class="ours"><td>Architect-Ant</td><td>Gemma-4</td><td class="sep">90</td><td>9.4</td><td>4.08</td><td>27.7</td><td class="sep best">2.2</td><td class="best">1.2</td><td class="second">98.5</td><td class="best">93</td><td class="best">9.22</td><td class="third">32</td><td class="sep">—</td><td class="best">12.9</td><td class="best">6.3</td></tr>
+          <tr><td>ReSpace</td><td>Qwen + Llama</td><td class="sep">90</td><td>6.2</td><td>2.72</td><td>29.0</td><td class="sep second">3.9</td><td class="second">7.6</td><td class="best">99.3</td><td class="third">71</td><td class="second">6.24</td><td>760</td><td class="sep">—</td><td>53.3</td><td>15.8</td></tr>
+          <tr><td>ATISS</td><td>Transformer</td><td class="sep">90</td><td>6.5</td><td>3.08</td><td>29.3</td><td class="sep">24.1</td><td class="third">18.3</td><td class="third">95.2</td><td class="second">84</td><td class="third">0.92</td><td class="best">20</td><td class="sep">—</td><td>55.9</td><td>16.2</td></tr>
+          <tr><td>InstructScene</td><td>Graph diff.</td><td class="sep">90</td><td>7.2</td><td>3.13</td><td>26.1</td><td class="sep third">13.3</td><td>21.2</td><td>86.8</td><td>63</td><td>−3.14</td><td class="second">22</td><td class="sep">—</td><td class="third">48.4</td><td class="second">12.2</td></tr>
+          <tr><td>DiffuScene</td><td>Diffusion</td><td class="sep">90</td><td>7.9</td><td>3.46</td><td>26.4</td><td class="sep">18.1</td><td>20.8</td><td>82.5</td><td class="third">71</td><td>−3.78</td><td>74</td><td class="sep">—</td><td class="second">45.2</td><td class="third">12.6</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="table-note">Room-level means. <b>Bold</b> marks the best result and <u>underline</u> the second best among the geometric and functional metrics. Counts, coverage and runtimes are not ranked. COL+ is the fraction of objects in a disallowed collision after category-aware filtering, OOB the fraction outside the room, and FUN+ the share of required room functions served by contained, reachable objects. SceneSmith's time is an object-count-normalised estimate from its full pipeline, not a measured rerun. Timing scopes and hardware differ between methods.</p>
+    <p class="table-note">Ranks are separate for 3a and 3b. Tied values share a rank. Arrows indicate the preferred direction. COL+ measures the share of objects in disallowed collisions, OOB the share outside the room, and FUN+ the share of functions served by contained, reachable objects. The last three columns report missing requested items and blocked doors and windows.</p>
+    <p class="table-note">In 3a the four Gemma methods receive SceneSmith’s furniture requests and openings. Selection among four runs penalizes underfilling; the table reports raw LRS. SceneSmith contributes its single released scene. In 3b, ReSpace uses its living-room label for dining rooms. It had no valid result on 17 of 90 shells: failures count as −5 for LRS and are excluded from other layout metrics. *SceneSmith time is an estimate scaled by object count. Timing scopes and hardware differ.</p>
 
-    <div class="split" style="margin-top:56px">
-      <div>
-        <h3 id="preference" style="margin-top:0"><span class="tag">3.1</span>Blind visual preference</h3>
-        <div class="prose"><p>Two vision-language judges compare anonymous Architect-Ant and SceneSmith renders of the same shell, with randomised A/B order. Both prefer Architect-Ant overall. Their preference is strongest on kitchen and dining shells, while SceneSmith wins four of the six bathrooms.</p></div>
-        <div class="legend"><span><i class="lg-w"></i>Architect-Ant preferred</span><span><i class="lg-t"></i>Tie</span><span><i class="lg-l"></i>SceneSmith preferred</span></div>
-        <div class="room-votes">
-          <h4 id="room-judges-title">Judges' votes for the room shown above</h4>
-          <div class="judges" id="room-judges"></div>
+    <section id="preference">
+      <h3><span class="tag">3.1</span>Blind room preference</h3>
+      <div class="split">
+        <div>
+          <div class="prose">
+            <p>Which layout looks more natural and practical for everyday use? Claude Sonnet 5 and Kimi K3 each compared 109 pairs of anonymous room images on the same floor plans.</p>
+            <p>Browse the original images in the randomized A/B order shown to both judges. The paper’s room study compares the image-conditioned Architect-Ant model with SceneSmith, independently of the text-only results in Table 3 and the interactive demos.</p>
+          </div>
+          <div class="legend"><span><i class="lg-w"></i>Architect-Ant preferred</span><span><i class="lg-t"></i>Tie</span><span><i class="lg-l"></i>SceneSmith preferred</span></div>
+          <p class="table-note">The kitchen group includes 13 kitchens and 27 dining rooms furnished with the kitchen model. These are automated votes, not a human study.</p>
+          <p class="small"><a href="assets/data/room-votes.csv" download>Download all 218 votes, explanations and scores (CSV)</a></p>
         </div>
+        <div class="pref" id="pref-bars"></div>
       </div>
-      <div class="pref" id="pref-bars"></div>
-    </div>
+      <div class="toolbar" id="study-controls">
+        <select id="study-filter" aria-label="Filter by room type">
+          <option value="">All room types</option>
+          <option value="bathroom">Bathroom</option>
+          <option value="bedroom">Bedroom</option>
+          <option value="kitchen">Kitchen</option>
+          <option value="diningroom">Dining room</option>
+          <option value="livingroom">Living room</option>
+        </select>
+        <div class="room-line">
+          <button type="button" class="step" aria-label="Previous room pair">‹</button>
+          <select id="study-pair" aria-label="Room pair"></select>
+          <button type="button" class="step" aria-label="Next room pair">›</button>
+          <a class="small" id="study-link">Pair link</a>
+        </div>
+        <button type="button" class="tab" id="study-reveal" aria-expanded="false" aria-controls="study-results">Reveal methods and votes</button>
+      </div>
+      <div class="stage" id="study-stage"></div>
+      <div id="study-results" hidden>
+        <div class="judges" aria-live="polite"></div>
+        <div class="split reasons"></div>
+      </div>
+    </section>
 
     <div class="split" style="margin-top:56px">
       <div>
         <h3 id="sft-grpo" style="margin-top:0"><span class="tag">3.2</span>What SFT and GRPO each contribute</h3>
-        <div class="prose"><p>On the 243 held-out AntPlan rooms, each model generates eight samples per room. Only parseable, non-empty layouts are retained and scored with raw LRS. Supervised fine-tuning gives the largest jump. Reasoning GRPO on top improves both the mean and the best-of-eight score in every room type.</p></div>
+        <div class="prose"><p>On 257 held-out AntPlan rooms, each model generates eight layouts per room. Reasoning GRPO gives the highest best-of-eight scores in every room type. It does not always improve the mean: in bedrooms, for example, the mean drops from 5.82 after SFT to 5.49.</p></div>
       </div>
       <div class="table-wrap">
         <table>
@@ -301,24 +343,25 @@
             <tr><th>Room</th><th class="sep">Base</th><th>SFT</th><th>+GRPO</th><th class="sep">Base</th><th>SFT</th><th>+GRPO</th></tr>
           </thead>
           <tbody>
-            <tr><td>Kitchen</td><td class="sep">−11.71</td><td>−0.75</td><td class="best">3.48</td><td class="sep">−2.37</td><td>5.73</td><td class="best">5.80</td></tr>
-            <tr><td>Bathroom</td><td class="sep">−0.53</td><td>6.25</td><td class="best">7.00</td><td class="sep">4.00</td><td>8.50</td><td class="best">9.00</td></tr>
-            <tr><td>Living room</td><td class="sep">2.29</td><td>5.41</td><td class="best">6.22</td><td class="sep">6.54</td><td>8.77</td><td class="best">8.95</td></tr>
-            <tr><td>Bedroom</td><td class="sep">−1.51</td><td>5.71</td><td class="best">6.02</td><td class="sep">3.89</td><td>8.48</td><td class="best">8.79</td></tr>
+            <tr><td>Kitchen</td><td class="sep">−12.13</td><td>−0.85</td><td class="best">1.76</td><td class="sep">−3.65</td><td>5.16</td><td class="best">6.07</td></tr>
+            <tr><td>Bathroom</td><td class="sep">−2.80</td><td>5.91</td><td class="best">6.58</td><td class="sep">2.03</td><td>8.45</td><td class="best">9.09</td></tr>
+            <tr><td>Living room</td><td class="sep">1.45</td><td>5.70</td><td class="best">6.02</td><td class="sep">6.05</td><td>8.95</td><td class="best">9.21</td></tr>
+            <tr><td>Bedroom</td><td class="sep">−3.40</td><td class="best">5.82</td><td>5.49</td><td class="sep">2.56</td><td>8.61</td><td class="best">8.86</td></tr>
+            <tr><td>Dining</td><td class="sep">4.39</td><td>2.75</td><td class="best">6.84</td><td class="sep">6.93</td><td>8.17</td><td class="best">9.48</td></tr>
           </tbody>
         </table>
       </div>
     </div>
-    <p class="table-note">Base and SFT generate the layout directly. The +GRPO column adds reasoning-enabled GRPO after SFT. Confidence intervals are reported in the paper.</p>
+    <p class="table-note">+GRPO denotes reasoning GRPO after SFT. Invalid outputs count as −5 in the mean; a room without a valid output receives −5 for best of eight. The paper also reports direct-DSL GRPO and confidence intervals.</p>
 
     <h3 id="knowledge"><span class="tag">3.3</span>Knowledge sources in the compared configurations</h3>
     <div class="table-wrap">
       <table>
-        <thead><tr><th>Source</th><th>ATISS</th><th>InstructScene</th><th>DiffuScene</th><th>LayoutGPT</th><th>LayoutVLM</th><th>Holodeck</th><th>SceneSmith</th><th>Architect-Ant</th></tr></thead>
+        <thead><tr><th>Source</th><th>ATISS</th><th>InstructScene</th><th>DiffuScene</th><th>LayoutGPT</th><th>LayoutVLM</th><th>Holodeck</th><th>SceneSmith</th><th>ReSpace</th><th>Architect-Ant</th></tr></thead>
         <tbody>
-          <tr><td>Layout examples</td><td><i class="dot on"></i></td><td><i class="dot on"></i></td><td><i class="dot on"></i></td><td><i class="dot"></i></td><td><i class="dot"></i></td><td><i class="dot"></i></td><td><i class="dot"></i></td><td><i class="dot on"></i></td></tr>
-          <tr><td>Spatial constraints</td><td><i class="dot"></i></td><td><i class="dot"></i></td><td><i class="dot on"></i></td><td><i class="dot"></i></td><td><i class="dot on"></i></td><td><i class="dot on"></i></td><td><i class="dot on"></i></td><td><i class="dot on"></i></td></tr>
-          <tr><td>Pretrained model knowledge</td><td><i class="dot"></i></td><td><i class="dot on"></i></td><td><i class="dot"></i></td><td><i class="dot on"></i></td><td><i class="dot on"></i></td><td><i class="dot on"></i></td><td><i class="dot on"></i></td><td><i class="dot on"></i></td></tr>
+          <tr><td>Layout examples</td><td><i class="dot on"></i></td><td><i class="dot on"></i></td><td><i class="dot on"></i></td><td><i class="dot"></i></td><td><i class="dot"></i></td><td><i class="dot"></i></td><td><i class="dot"></i></td><td><i class="dot on"></i></td><td><i class="dot on"></i></td></tr>
+          <tr><td>Spatial constraints</td><td><i class="dot"></i></td><td><i class="dot"></i></td><td><i class="dot on"></i></td><td><i class="dot"></i></td><td><i class="dot on"></i></td><td><i class="dot on"></i></td><td><i class="dot on"></i></td><td><i class="dot on"></i></td><td><i class="dot on"></i></td></tr>
+          <tr><td>Pretrained model knowledge</td><td><i class="dot"></i></td><td><i class="dot on"></i></td><td><i class="dot"></i></td><td><i class="dot on"></i></td><td><i class="dot on"></i></td><td><i class="dot on"></i></td><td><i class="dot on"></i></td><td><i class="dot on"></i></td><td><i class="dot on"></i></td></tr>
         </tbody>
       </table>
     </div>
@@ -328,31 +371,60 @@
   <!-- ============================================================ HOUSES -->
   <section class="block wrap" id="houses">
     <div class="sec-head">
-      <div class="sec-num">04 — Whole houses</div>
-      <h2>From rooms to complete apartments</h2>
-      <p class="lede">Architect-Ant furnishes every room of a floor plan with its room adapters. In a whole-house study, 17 selected Architect-Ant houses are each paired at random with 17 Holodeck and 17 SceneSmith houses. Judges compare anonymous top-down renders for living, circulation, cooking and eating, bathroom and sleeping functions. The three pairs below come from the paper, including one where SceneSmith was preferred.</p>
+      <div class="sec-num">04 — Interactive comparison</div>
+      <h2>3D homes</h2>
     </div>
     <div class="toolbar">
-      <div class="tabs" id="house-tabs" role="tablist" aria-label="House pair"></div>
+      <div class="tabs" id="house-tabs" role="group" aria-label="Compare Architect-Ant with">
+        <button type="button" class="tab" data-vs="holodeck" aria-pressed="true">Holodeck <span class="dim">same plan</span></button>
+        <button type="button" class="tab" data-vs="scenesmith" aria-pressed="false">SceneSmith <span class="dim">different plan</span></button>
+      </div>
+      <div class="seg" id="house-mode" role="group" aria-label="Home view">
+        <button type="button" data-mode="judged" aria-pressed="true">Judged images</button>
+        <button type="button" data-mode="3d" aria-pressed="false">Interactive 3D</button>
+      </div>
     </div>
+    <div id="house-strip" role="group" aria-label="Choose a CubiCasa5K plan"></div>
+    <div class="room-line" id="house-line">
+      <button type="button" class="step" aria-label="Previous home">‹</button>
+      <span id="house-position" aria-live="polite"></span>
+      <button type="button" class="step" aria-label="Next home">›</button>
+      <a id="house-link" class="small" href="#houses">Pair link</a>
+    </div>
+    <p class="small muted" id="house-context"></p>
     <div class="stage" id="house-stage"></div>
-    <p class="caption" id="house-verdict"></p>
+    <div id="house-verdict" class="judges" aria-live="polite"></div>
+    <details id="house-reasons">
+      <summary>Read both judges’ explanations</summary>
+      <div class="split"></div>
+      <p class="table-note" id="house-check"></p>
+    </details>
 
-    <div class="split" style="margin-top:44px">
+    <h3>Which home would you live in?</h3>
+    <div class="split">
       <div class="prose">
-        <p>We selected 17 residential houses from the SceneSmith set and 17 Holodeck houses, and paired each of them with one of 17 Architect-Ant houses. The same Architect-Ant houses are used against both baselines.</p>
+        <p>Both judges saw the same anonymous A/B images once per pair. They assessed living, circulation, cooking and eating, bathing, and sleeping. The labels show the methods after judging.</p>
+        <p>We selected the Architect-Ant examples first, so these votes describe the gallery, not a random sample of homes. SceneSmith’s original briefs include hotel suites and a community center. Only six mention a kitchen.</p>
       </div>
-      <div class="table-wrap">
-        <table>
-          <thead><tr><th>Judge</th><th>vs Holodeck</th><th>vs SceneSmith</th><th>Total</th></tr></thead>
-          <tbody>
-            <tr><td>Claude Sonnet 5</td><td>16/17 <span class="sub">94.1%</span></td><td>14/17 <span class="sub">82.4%</span></td><td><b>30/34</b> <span class="sub">88.2%</span></td></tr>
-            <tr><td>Kimi K3</td><td>17/17 <span class="sub">100%</span></td><td>15/17 <span class="sub">88.2%</span></td><td><b>32/34</b> <span class="sub">94.1%</span></td></tr>
-          </tbody>
-        </table>
+      <div>
+        <div class="table-wrap">
+          <table id="house-results">
+            <thead><tr><th>Judge</th><th>vs Holodeck</th><th>vs SceneSmith</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <p class="table-note">Architect-Ant wins / ties / baseline wins. Each cell covers 17 pairs. <a href="assets/data/house-votes.csv" download>Download all 68 votes and zone ratings (CSV)</a>.</p>
       </div>
     </div>
-    <p class="table-note">Architect-Ant wins out of all judgments. <span id="house-cap-note"></span></p>
+    <details class="small" id="house-protocol">
+      <summary>How we selected and rendered the homes</summary>
+      <div class="prose">
+        <p>We chose 11 of 104 apartments that scored above 8 LRS in every target room, from 769 plans with all five room types. Six more came from a separate 100-plan collection with four target types and no such threshold. The final text-only Architect-Ant models used the highest-LRS candidate of eight in each of the 99 rooms. Mesh fitting can change poses relative to the scored boxes.</p>
+        <p>Holodeck used one run per apartment and chose its own furniture. Both renders use the same shell, lighting and camera. The solver could not match 13 doors and 12 windows to room edges, but all openings appear in the renders. The 685 displayed objects include 13 added from Holodeck’s support plans and 101 category-matched substitutions.</p>
+        <p>We paired the same 17 Architect-Ant images one-to-one with 17 of 31 released SceneSmith scenes, selected for usable and complete zones. This is not a comparison of placement on identical geometry. In the six pairs whose SceneSmith briefs mention a kitchen, Sonnet split 3 / 0 / 3 and Kimi voted 4 / 1 / 1.</p>
+        <p>Judged images are the original JPEGs. Interactive models use simplified furniture meshes and materials for the browser. The judges did not see these interactive views or the source briefs.</p>
+      </div>
+    </details>
   </section>
 
   <!-- ============================================================ CITATION -->
@@ -363,12 +435,12 @@
     </div>
     <div class="bib">
       <button class="copy" id="copy-bib" type="button">Copy</button>
-<pre id="bibtex">@article{rodionov2026architectant,
-  title   = {Architect-Ant: Editable Automatic Furnishing of Architectural Floor Plans},
-  author  = {Rodionov, Fedor and Cveji{\'c}, Aleksandar and Birsak, Michael and
-             Femiani, John and Wonka, Peter},
-  journal = {arXiv preprint arXiv:2606.10953},
-  year    = {2026}
+<pre id="bibtex">@inproceedings{rodionov2027architectant,
+  title     = {Architect-Ant: Editable Automatic Furnishing of Architectural Floor Plans},
+  author    = {Rodionov, Fedor and Cveji{\'c}, Aleksandar and Birsak, Michael and
+               Femiani, John and Wonka, Peter},
+  booktitle = {Proceedings of the International Conference on Learning Representations (ICLR)},
+  year      = {2027}
 }</pre>
     </div>
   </section>
@@ -378,44 +450,9 @@
 <footer>
   <div class="wrap">
     <p><b style="color:var(--ink)">Acknowledgments.</b> The work is supported by funding from King Abdullah University of Science and Technology (KAUST) — Center of Excellence for Generative AI, under award number 5940, and a gift from Google.</p>
-    <p>3D scenes rendered in the browser with three.js. Baseline assets retain their original sources.</p>
+    <p>3D scenes rendered in the browser with three.js.</p>
   </div>
 </footer>
 
-<script>
-  // preference bars: static data from the paper (Architect-Ant wins / ties / SceneSmith wins)
-  (function () {
-    var cats = ['Bathroom', 'Bedroom', 'Kitchen / dining', 'Living room', 'Overall'];
-    var n = [6, 31, 40, 32, 109];
-    var judges = [
-      ['Claude Sonnet 5', [[2, 0, 4], [18, 1, 12], [32, 0, 8], [20, 0, 12], [72, 1, 36]]],
-      ['Kimi K3', [[2, 0, 4], [19, 0, 12], [31, 0, 9], [22, 1, 9], [74, 1, 34]]]
-    ];
-    var host = document.getElementById('pref-bars');
-    judges.forEach(function (j) {
-      var box = document.createElement('div'); box.className = 'pref-judge';
-      var t = document.createElement('h4'); t.textContent = j[0]; box.appendChild(t);
-      j[1].forEach(function (v, i) {
-        var row = document.createElement('div'); row.className = 'pref-row';
-        var total = v[0] + v[1] + v[2];
-        var seg = function (cls, k, label) {
-          if (!k) return '';
-          return '<i class="' + cls + '" style="width:' + (100 * k / total) + '%" data-tip="' + label + ': ' + k + ' of ' + total + '">' +
-            (cls === 'w' ? '<span>' + k + '</span>' : '') + '</i>';
-        };
-        row.innerHTML = '<div class="lab">' + cats[i] + '<span>n=' + n[i] + '</span></div>' +
-          '<div class="bar" role="img" aria-label="' + cats[i] + ': Architect-Ant ' + v[0] + ', tie ' + v[1] + ', SceneSmith ' + v[2] + '">' +
-          seg('w', v[0], 'Architect-Ant preferred') + seg('t', v[1], 'Tie') + seg('l', v[2], 'SceneSmith preferred') + '</div>' +
-          '<div class="val">' + v[0] + ' / ' + v[1] + ' / ' + v[2] + '</div>';
-        if (i === 4) row.style.fontWeight = '600';
-        box.appendChild(row);
-      });
-      host.appendChild(box);
-    });
-    var lrs = document.createElement('p'); lrs.className = 'table-note';
-    lrs.textContent = 'Mean LRS on the same pairs, Architect-Ant / SceneSmith: bathroom 9.00 / 9.17, bedroom 9.12 / 8.54, kitchen & dining 8.30 / 8.15, living room 9.09 / 8.56, overall 8.80 / 8.44. Automated judges, not a human study.';
-    host.appendChild(lrs);
-  })();
-</script>
 </body>
 </html>

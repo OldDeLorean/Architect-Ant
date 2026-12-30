@@ -6,7 +6,7 @@
    "label": "Living room",
    "view": "south",
    "rank": 1,
-   "figure": true,
+   "figure": false,
    "kind": "living room",
    "interior_m": [
     5.9,
@@ -96,7 +96,7 @@
      "name": "SceneSmith",
      "desc": "GPT-5.2 · released agentic scenes",
      "glb": "assets/scenes/rooms/scene_29/scenesmith.glb",
-     "glb_bytes": 4498640,
+     "glb_bytes": 6115728,
      "poster": "assets/img/rooms/scene_29/scenesmith.webp",
      "poster_dark": "assets/img/rooms/scene_29/scenesmith.dark.webp",
      "poster_size": [
@@ -110,7 +110,7 @@
       "oob": 0.0,
       "fun": 100
      },
-     "shown_objects": 11,
+     "shown_objects": 14,
      "inventory": [
       [
        "bookshelf",
@@ -121,38 +121,47 @@
        2
       ],
       [
-       "side table",
+       "plant",
        2
       ],
       [
-       "coffee table",
+       "side_table",
+       2
+      ],
+      [
+       "coffee_table",
        1
       ],
       [
-       "console table",
+       "console_table",
        1
       ],
       [
-       "floor lamp",
+       "floor_lamp",
        1
       ],
       [
-       "lounge armchair",
+       "lounge_armchair",
        1
       ],
       [
        "rug",
        1
+      ],
+      [
+       "shelf",
+       1
       ]
      ],
-     "scored_not_shown": 3
+     "protocol": "released",
+     "selected": "scenesmith_029__R00__released"
     },
     {
      "key": "holodeck",
      "name": "Holodeck",
-     "desc": "Gemma-4-31B · constraint search",
+     "desc": "Gemma-4-31B · door-aware floor solver · four runs",
      "glb": "assets/scenes/rooms/scene_29/holodeck.glb",
-     "glb_bytes": 1008044,
+     "glb_bytes": 2841560,
      "poster": "assets/img/rooms/scene_29/holodeck.webp",
      "poster_dark": "assets/img/rooms/scene_29/holodeck.dark.webp",
      "poster_size": [
@@ -160,36 +169,36 @@
       480
      ],
      "metrics": {
-      "objects": 11,
-      "lrs": 6.0,
+      "objects": 15,
+      "lrs": 10.0,
       "col": 0.0,
       "oob": 0.0,
       "fun": 100
      },
-     "shown_objects": 17,
+     "shown_objects": 19,
      "inventory": [
       [
-       "cabinet",
+       "side_table",
+       4
+      ],
+      [
+       "bookcase",
        3
       ],
       [
-       "shelves",
-       3
-      ],
-      [
-       "SideTable",
+       "armchair",
        2
       ],
       [
-       "chair",
+       "floor lamp",
        2
       ],
       [
-       "painting",
+       "shelf",
        2
       ],
       [
-       "stool",
+       "sofa",
        2
       ],
       [
@@ -197,22 +206,27 @@
        1
       ],
       [
-       "bookcase",
+       "cabinet",
        1
       ],
       [
-       "sofa",
+       "coffee_table",
+       1
+      ],
+      [
+       "painting",
        1
       ]
      ],
-     "elevated_not_evaluated": 6
+     "protocol": "matched",
+     "selected": "scenesmith_029__R00__t3c_c00"
     },
     {
      "key": "layoutvlm",
      "name": "LayoutVLM",
-     "desc": "Gemma-4-31B · constraint program + optimisation",
+     "desc": "Gemma-4-31B · overlap-loss correction · four runs",
      "glb": "assets/scenes/rooms/scene_29/layoutvlm.glb",
-     "glb_bytes": 1771256,
+     "glb_bytes": 2232708,
      "poster": "assets/img/rooms/scene_29/layoutvlm.webp",
      "poster_dark": "assets/img/rooms/scene_29/layoutvlm.dark.webp",
      "poster_size": [
@@ -220,16 +234,28 @@
       480
      ],
      "metrics": {
-      "objects": 10,
+      "objects": 14,
       "lrs": 10.0,
       "col": 0.0,
-      "oob": 10.0,
+      "oob": 7.14,
       "fun": 100
      },
-     "shown_objects": 10,
+     "shown_objects": 14,
      "inventory": [
       [
-       "coffee table",
+       "side_table",
+       3
+      ],
+      [
+       "bookcase",
+       2
+      ],
+      [
+       "plant",
+       2
+      ],
+      [
+       "sofa",
        2
       ],
       [
@@ -237,11 +263,11 @@
        1
       ],
       [
-       "chimney",
+       "coffee_table",
        1
       ],
       [
-       "curtains",
+       "floor_lamp",
        1
       ],
       [
@@ -249,30 +275,19 @@
        1
       ],
       [
-       "sofa",
-       1
-      ],
-      [
-       "tv",
-       1
-      ],
-      [
-       "tv stand",
-       1
-      ],
-      [
-       "wardrobe",
+       "shelf",
        1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "matched",
+     "selected": "scenesmith_029__R00__t3c_c02"
     },
     {
      "key": "layoutgpt",
      "name": "LayoutGPT",
-     "desc": "Gemma-4-31B · zero-shot CSS layout",
+     "desc": "Gemma-4-31B · zero-shot CSS · four runs",
      "glb": "assets/scenes/rooms/scene_29/layoutgpt.glb",
-     "glb_bytes": 1529080,
+     "glb_bytes": 2823984,
      "poster": "assets/img/rooms/scene_29/layoutgpt.webp",
      "poster_dark": "assets/img/rooms/scene_29/layoutgpt.dark.webp",
      "poster_size": [
@@ -280,16 +295,28 @@
       480
      ],
      "metrics": {
-      "objects": 8,
-      "lrs": 8.0,
+      "objects": 13,
+      "lrs": 10.0,
       "col": 0.0,
-      "oob": 20.0,
+      "oob": 0.0,
       "fun": 100
      },
-     "shown_objects": 10,
+     "shown_objects": 14,
      "inventory": [
       [
-       "coffee table",
+       "side_table",
+       3
+      ],
+      [
+       "bookcase",
+       2
+      ],
+      [
+       "plant",
+       2
+      ],
+      [
+       "sofa",
        2
       ],
       [
@@ -297,11 +324,11 @@
        1
       ],
       [
-       "chimney",
+       "coffee_table",
        1
       ],
       [
-       "curtains",
+       "floor_lamp",
        1
       ],
       [
@@ -309,30 +336,19 @@
        1
       ],
       [
-       "sofa",
-       1
-      ],
-      [
-       "tv",
-       1
-      ],
-      [
-       "tv stand",
-       1
-      ],
-      [
-       "wardrobe",
+       "shelf",
        1
       ]
      ],
-     "elevated_not_evaluated": 2
+     "protocol": "matched",
+     "selected": "scenesmith_029__R00__t3c_c03"
     },
     {
      "key": "diffuscene",
      "name": "DiffuScene",
      "desc": "3D-FRONT diffusion model",
      "glb": "assets/scenes/rooms/scene_29/diffuscene.glb",
-     "glb_bytes": 2119608,
+     "glb_bytes": 2687432,
      "poster": "assets/img/rooms/scene_29/diffuscene.webp",
      "poster_dark": "assets/img/rooms/scene_29/diffuscene.dark.webp",
      "poster_size": [
@@ -341,54 +357,75 @@
      ],
      "metrics": {
       "objects": 17,
-      "lrs": -49.0,
-      "col": 0.0,
-      "oob": 73.7,
-      "fun": 100
+      "lrs": -30.0,
+      "col": 10.53,
+      "oob": 52.63,
+      "fun": 0
      },
-     "shown_objects": 19,
+     "shown_objects": 17,
      "inventory": [
       [
-       "dining chair",
-       8
-      ],
-      [
-       "corner side table",
+       "armchair",
        2
       ],
       [
-       "lounge chair",
+       "cabinet",
        2
       ],
       [
-       "multi seat sofa",
+       "corner_side_table",
        2
       ],
       [
-       "pendant lamp",
+       "dining_chair",
        2
       ],
       [
-       "coffee table",
+       "bookshelf",
        1
       ],
       [
-       "dining table",
+       "coffee_table",
        1
       ],
       [
-       "tv stand",
+       "console_table",
+       1
+      ],
+      [
+       "desk",
+       1
+      ],
+      [
+       "dining_table",
+       1
+      ],
+      [
+       "multi_seat_sofa",
+       1
+      ],
+      [
+       "shelf",
+       1
+      ],
+      [
+       "stool",
+       1
+      ],
+      [
+       "tv_stand",
        1
       ]
      ],
-     "elevated_not_evaluated": 2
+     "protocol": "native",
+     "selected": "scenesmith_029__R00__s01"
     },
     {
      "key": "instructscene",
      "name": "InstructScene",
      "desc": "3D-FRONT graph diffusion",
      "glb": "assets/scenes/rooms/scene_29/instructscene.glb",
-     "glb_bytes": 586568,
+     "glb_bytes": 871980,
      "poster": "assets/img/rooms/scene_29/instructscene.webp",
      "poster_dark": "assets/img/rooms/scene_29/instructscene.dark.webp",
      "poster_size": [
@@ -397,42 +434,35 @@
      ],
      "metrics": {
       "objects": 6,
-      "lrs": 5.0,
-      "col": 33.3,
+      "lrs": 9.0,
+      "col": 0.0,
       "oob": 0.0,
       "fun": 0
      },
-     "shown_objects": 9,
+     "shown_objects": 6,
      "inventory": [
       [
-       "dining chair",
+       "dining_chair",
        4
-      ],
-      [
-       "pendant lamp",
-       2
       ],
       [
        "bookshelf",
        1
       ],
       [
-       "ceiling lamp",
-       1
-      ],
-      [
-       "dining table",
+       "dining_table",
        1
       ]
      ],
-     "elevated_not_evaluated": 3
+     "protocol": "native",
+     "selected": "scenesmith_029__R00__s02"
     },
     {
      "key": "atiss",
      "name": "ATISS",
      "desc": "3D-FRONT autoregressive transformer",
      "glb": "assets/scenes/rooms/scene_29/atiss.glb",
-     "glb_bytes": 2633080,
+     "glb_bytes": 2067944,
      "poster": "assets/img/rooms/scene_29/atiss.webp",
      "poster_dark": "assets/img/rooms/scene_29/atiss.dark.webp",
      "poster_size": [
@@ -440,40 +470,118 @@
       480
      ],
      "metrics": {
-      "objects": 7,
-      "lrs": 2.0,
-      "col": 50.0,
+      "objects": 12,
+      "lrs": 4.0,
+      "col": 14.29,
+      "oob": 14.29,
+      "fun": 100
+     },
+     "shown_objects": 12,
+     "inventory": [
+      [
+       "dining_chair",
+       4
+      ],
+      [
+       "armchair",
+       2
+      ],
+      [
+       "bookshelf",
+       1
+      ],
+      [
+       "coffee_table",
+       1
+      ],
+      [
+       "dining_table",
+       1
+      ],
+      [
+       "multi_seat_sofa",
+       1
+      ],
+      [
+       "tv_stand",
+       1
+      ],
+      [
+       "wine_cabinet",
+       1
+      ]
+     ],
+     "protocol": "native",
+     "selected": "scenesmith_029__R00__s02"
+    },
+    {
+     "key": "respace",
+     "name": "ReSpace",
+     "desc": "Qwen + Llama · native furniture planning",
+     "poster_size": [
+      480,
+      480
+     ],
+     "protocol": "native",
+     "selected": "scenesmith_029__R00__c01",
+     "metrics": {
+      "objects": 11,
+      "lrs": 10.0,
+      "col": 0.0,
       "oob": 0.0,
       "fun": 100
      },
-     "shown_objects": 8,
+     "shown_objects": 11,
      "inventory": [
-      [
-       "corner side table",
-       2
-      ],
-      [
-       "multi seat sofa",
-       2
-      ],
       [
        "armchair",
        1
       ],
       [
-       "coffee table",
+       "bookshelf",
        1
       ],
       [
-       "pendant lamp",
+       "coffee_table",
        1
       ],
       [
-       "tv stand",
+       "console_table",
+       1
+      ],
+      [
+       "corner_side_table",
+       1
+      ],
+      [
+       "desk",
+       1
+      ],
+      [
+       "dining_chair",
+       1
+      ],
+      [
+       "floor_lamp",
+       1
+      ],
+      [
+       "multi_seat_sofa",
+       1
+      ],
+      [
+       "stool",
+       1
+      ],
+      [
+       "unknown_category",
        1
       ]
      ],
-     "elevated_not_evaluated": 1
+     "glb_bytes": 3719812,
+     "glb": "assets/scenes/rooms/scene_29/respace.glb",
+     "poster": "assets/img/rooms/scene_29/respace.webp",
+     "poster_dark": "assets/img/rooms/scene_29/respace.dark.webp"
     }
    ]
   },
@@ -483,7 +591,7 @@
    "label": "Living room",
    "view": "south",
    "rank": 2,
-   "figure": false,
+   "figure": true,
    "kind": "living room",
    "interior_m": [
     5.9,
@@ -573,7 +681,7 @@
      "name": "SceneSmith",
      "desc": "GPT-5.2 · released agentic scenes",
      "glb": "assets/scenes/rooms/scene_43/scenesmith.glb",
-     "glb_bytes": 6902348,
+     "glb_bytes": 8253168,
      "poster": "assets/img/rooms/scene_43/scenesmith.webp",
      "poster_dark": "assets/img/rooms/scene_43/scenesmith.dark.webp",
      "poster_size": [
@@ -587,26 +695,30 @@
       "oob": 0.0,
       "fun": 100
      },
-     "shown_objects": 13,
+     "shown_objects": 16,
      "inventory": [
       [
-       "dining chair",
+       "dining_chair",
        4
       ],
       [
-       "side table",
+       "lamp",
        3
       ],
       [
-       "accent armchair",
+       "side_table",
+       3
+      ],
+      [
+       "accent_armchair",
        2
       ],
       [
-       "coffee table",
+       "coffee_table",
        1
       ],
       [
-       "dining table",
+       "dining_table",
        1
       ],
       [
@@ -614,18 +726,19 @@
        1
       ],
       [
-       "tv stand",
+       "tv_stand",
        1
       ]
      ],
-     "scored_not_shown": 3
+     "protocol": "released",
+     "selected": "scenesmith_043__R00__released"
     },
     {
      "key": "holodeck",
      "name": "Holodeck",
-     "desc": "Gemma-4-31B · constraint search",
+     "desc": "Gemma-4-31B · door-aware floor solver · four runs",
      "glb": "assets/scenes/rooms/scene_43/holodeck.glb",
-     "glb_bytes": 3372900,
+     "glb_bytes": 3265152,
      "poster": "assets/img/rooms/scene_43/holodeck.webp",
      "poster_dark": "assets/img/rooms/scene_43/holodeck.dark.webp",
      "poster_size": [
@@ -633,28 +746,24 @@
       480
      ],
      "metrics": {
-      "objects": 10,
-      "lrs": 8.0,
+      "objects": 14,
+      "lrs": 10.0,
       "col": 0.0,
       "oob": 0.0,
       "fun": 100
      },
-     "shown_objects": 15,
+     "shown_objects": 18,
      "inventory": [
       [
-       "box",
-       3
+       "chair",
+       4
       ],
       [
-       "table",
+       "side_table",
        3
       ],
       [
        "armchair",
-       2
-      ],
-      [
-       "shelves",
        2
       ],
       [
@@ -662,11 +771,7 @@
        1
       ],
       [
-       "cabinet",
-       1
-      ],
-      [
-       "coffee table",
+       "coffee_table",
        1
       ],
       [
@@ -674,18 +779,39 @@
        1
       ],
       [
+       "picture",
+       1
+      ],
+      [
+       "shelf",
+       1
+      ],
+      [
        "sofa",
+       1
+      ],
+      [
+       "table",
+       1
+      ],
+      [
+       "tv",
+       1
+      ],
+      [
+       "tv_stand",
        1
       ]
      ],
-     "elevated_not_evaluated": 5
+     "protocol": "matched",
+     "selected": "scenesmith_043__R00__t3c_c01"
     },
     {
      "key": "layoutvlm",
      "name": "LayoutVLM",
-     "desc": "Gemma-4-31B · constraint program + optimisation",
+     "desc": "Gemma-4-31B · overlap-loss correction · four runs",
      "glb": "assets/scenes/rooms/scene_43/layoutvlm.glb",
-     "glb_bytes": 1809236,
+     "glb_bytes": 1931176,
      "poster": "assets/img/rooms/scene_43/layoutvlm.webp",
      "poster_dark": "assets/img/rooms/scene_43/layoutvlm.dark.webp",
      "poster_size": [
@@ -693,32 +819,28 @@
       480
      ],
      "metrics": {
-      "objects": 10,
-      "lrs": 2.0,
-      "col": 40.0,
-      "oob": 0.0,
+      "objects": 13,
+      "lrs": 10.0,
+      "col": 0.0,
+      "oob": 15.38,
       "fun": 100
      },
-     "shown_objects": 10,
+     "shown_objects": 13,
      "inventory": [
       [
-       "coffee table",
-       2
+       "chair",
+       4
+      ],
+      [
+       "side_table",
+       3
       ],
       [
        "armchair",
-       1
+       2
       ],
       [
-       "chimney",
-       1
-      ],
-      [
-       "curtains",
-       1
-      ],
-      [
-       "rug",
+       "coffee_table",
        1
       ],
       [
@@ -726,26 +848,23 @@
        1
       ],
       [
-       "tv",
+       "table",
        1
       ],
       [
-       "tv stand",
-       1
-      ],
-      [
-       "wardrobe",
+       "tv_stand",
        1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "matched",
+     "selected": "scenesmith_043__R00__t3c_c01"
     },
     {
      "key": "layoutgpt",
      "name": "LayoutGPT",
-     "desc": "Gemma-4-31B · zero-shot CSS layout",
+     "desc": "Gemma-4-31B · zero-shot CSS · four runs",
      "glb": "assets/scenes/rooms/scene_43/layoutgpt.glb",
-     "glb_bytes": 1229244,
+     "glb_bytes": 2190788,
      "poster": "assets/img/rooms/scene_43/layoutgpt.webp",
      "poster_dark": "assets/img/rooms/scene_43/layoutgpt.dark.webp",
      "poster_size": [
@@ -753,32 +872,28 @@
       480
      ],
      "metrics": {
-      "objects": 9,
-      "lrs": 7.0,
-      "col": 0.0,
-      "oob": 20.0,
+      "objects": 13,
+      "lrs": 5.0,
+      "col": 15.38,
+      "oob": 15.38,
       "fun": 100
      },
-     "shown_objects": 10,
+     "shown_objects": 13,
      "inventory": [
       [
-       "coffee table",
-       2
+       "chair",
+       4
+      ],
+      [
+       "side_table",
+       3
       ],
       [
        "armchair",
-       1
+       2
       ],
       [
-       "chimney",
-       1
-      ],
-      [
-       "curtains",
-       1
-      ],
-      [
-       "rug",
+       "coffee_table",
        1
       ],
       [
@@ -786,19 +901,16 @@
        1
       ],
       [
-       "tv",
+       "table",
        1
       ],
       [
-       "tv stand",
-       1
-      ],
-      [
-       "wardrobe",
+       "tv_stand",
        1
       ]
      ],
-     "elevated_not_evaluated": 1
+     "protocol": "matched",
+     "selected": "scenesmith_043__R00__t3c_c00"
     },
     {
      "key": "diffuscene",
@@ -819,10 +931,10 @@
       "oob": 0.0,
       "fun": 100
      },
-     "shown_objects": 8,
+     "shown_objects": 7,
      "inventory": [
       [
-       "corner side table",
+       "corner_side_table",
        2
       ],
       [
@@ -830,34 +942,31 @@
        1
       ],
       [
-       "coffee table",
+       "coffee_table",
        1
       ],
       [
-       "loveseat sofa",
+       "loveseat_sofa",
        1
       ],
       [
-       "multi seat sofa",
+       "multi_seat_sofa",
        1
       ],
       [
-       "pendant lamp",
-       1
-      ],
-      [
-       "tv stand",
+       "tv_stand",
        1
       ]
      ],
-     "elevated_not_evaluated": 1
+     "protocol": "native",
+     "selected": "scenesmith_043__R00__s00"
     },
     {
      "key": "instructscene",
      "name": "InstructScene",
      "desc": "3D-FRONT graph diffusion",
      "glb": "assets/scenes/rooms/scene_43/instructscene.glb",
-     "glb_bytes": 3538820,
+     "glb_bytes": 2698584,
      "poster": "assets/img/rooms/scene_43/instructscene.webp",
      "poster_dark": "assets/img/rooms/scene_43/instructscene.dark.webp",
      "poster_size": [
@@ -865,55 +974,48 @@
       480
      ],
      "metrics": {
-      "objects": 10,
-      "lrs": -32.0,
+      "objects": 9,
+      "lrs": -10.0,
       "col": 0.0,
-      "oob": 75.0,
-      "fun": 50
+      "oob": 30.0,
+      "fun": 100
      },
-     "shown_objects": 12,
+     "shown_objects": 9,
      "inventory": [
       [
-       "lounge chair",
-       4
-      ],
-      [
-       "pendant lamp",
+       "armchair",
        2
       ],
       [
-       "coffee table",
+       "corner_side_table",
+       2
+      ],
+      [
+       "wine_cabinet",
+       2
+      ],
+      [
+       "coffee_table",
        1
       ],
       [
-       "console table",
+       "multi_seat_sofa",
        1
       ],
       [
-       "corner side table",
-       1
-      ],
-      [
-       "dining table",
-       1
-      ],
-      [
-       "multi seat sofa",
-       1
-      ],
-      [
-       "tv stand",
+       "tv_stand",
        1
       ]
      ],
-     "elevated_not_evaluated": 2
+     "protocol": "native",
+     "selected": "scenesmith_043__R00__s01"
     },
     {
      "key": "atiss",
      "name": "ATISS",
      "desc": "3D-FRONT autoregressive transformer",
      "glb": "assets/scenes/rooms/scene_43/atiss.glb",
-     "glb_bytes": 2751412,
+     "glb_bytes": 2826996,
      "poster": "assets/img/rooms/scene_43/atiss.webp",
      "poster_dark": "assets/img/rooms/scene_43/atiss.dark.webp",
      "poster_size": [
@@ -922,15 +1024,19 @@
      ],
      "metrics": {
       "objects": 7,
-      "lrs": -1.0,
-      "col": 50.0,
-      "oob": 25.0,
-      "fun": 0
+      "lrs": 2.0,
+      "col": 25.0,
+      "oob": 12.5,
+      "fun": 100
      },
-     "shown_objects": 8,
+     "shown_objects": 7,
      "inventory": [
       [
-       "corner side table",
+       "corner_side_table",
+       2
+      ],
+      [
+       "multi_seat_sofa",
        2
       ],
       [
@@ -938,27 +1044,65 @@
        1
       ],
       [
-       "coffee table",
+       "coffee_table",
        1
       ],
       [
-       "multi seat sofa",
-       1
-      ],
-      [
-       "pendant lamp",
-       1
-      ],
-      [
-       "stool",
-       1
-      ],
-      [
-       "tv stand",
+       "tv_stand",
        1
       ]
      ],
-     "elevated_not_evaluated": 1
+     "protocol": "native",
+     "selected": "scenesmith_043__R00__s02"
+    },
+    {
+     "key": "respace",
+     "name": "ReSpace",
+     "desc": "Qwen + Llama · native furniture planning",
+     "poster_size": [
+      480,
+      480
+     ],
+     "protocol": "native",
+     "selected": "scenesmith_043__R00__c00",
+     "metrics": {
+      "objects": 7,
+      "lrs": 10.0,
+      "col": 0.0,
+      "oob": 0.0,
+      "fun": 100
+     },
+     "shown_objects": 7,
+     "inventory": [
+      [
+       "armchair",
+       2
+      ],
+      [
+       "coffee_table",
+       1
+      ],
+      [
+       "corner_side_table",
+       1
+      ],
+      [
+       "floor_lamp",
+       1
+      ],
+      [
+       "multi_seat_sofa",
+       1
+      ],
+      [
+       "tv_stand",
+       1
+      ]
+     ],
+     "glb_bytes": 2057840,
+     "glb": "assets/scenes/rooms/scene_43/respace.glb",
+     "poster": "assets/img/rooms/scene_43/respace.webp",
+     "poster_dark": "assets/img/rooms/scene_43/respace.dark.webp"
     }
    ]
   },
@@ -968,7 +1112,7 @@
    "label": "Living room",
    "view": "south",
    "rank": 3,
-   "figure": false,
+   "figure": true,
    "kind": "living room",
    "interior_m": [
     5.9,
@@ -1053,9 +1197,123 @@
      "name": "SceneSmith",
      "desc": "GPT-5.2 · released agentic scenes",
      "glb": "assets/scenes/rooms/scene_67/scenesmith.glb",
-     "glb_bytes": 3193404,
+     "glb_bytes": 3294720,
      "poster": "assets/img/rooms/scene_67/scenesmith.webp",
      "poster_dark": "assets/img/rooms/scene_67/scenesmith.dark.webp",
+     "poster_size": [
+      480,
+      480
+     ],
+     "metrics": {
+      "objects": 10,
+      "lrs": 10.0,
+      "col": 0.0,
+      "oob": 0.0,
+      "fun": 100
+     },
+     "shown_objects": 11,
+     "inventory": [
+      [
+       "lounge_chair",
+       4
+      ],
+      [
+       "end_table",
+       2
+      ],
+      [
+       "bookcase",
+       1
+      ],
+      [
+       "coffee_table",
+       1
+      ],
+      [
+       "floor_lamp",
+       1
+      ],
+      [
+       "media_console",
+       1
+      ],
+      [
+       "shelf",
+       1
+      ]
+     ],
+     "protocol": "released",
+     "selected": "scenesmith_067__R00__released"
+    },
+    {
+     "key": "holodeck",
+     "name": "Holodeck",
+     "desc": "Gemma-4-31B · door-aware floor solver · four runs",
+     "glb": "assets/scenes/rooms/scene_67/holodeck.glb",
+     "glb_bytes": 2379084,
+     "poster": "assets/img/rooms/scene_67/holodeck.webp",
+     "poster_dark": "assets/img/rooms/scene_67/holodeck.dark.webp",
+     "poster_size": [
+      480,
+      480
+     ],
+     "metrics": {
+      "objects": 17,
+      "lrs": 10.0,
+      "col": 0.0,
+      "oob": 0.0,
+      "fun": 100
+     },
+     "shown_objects": 23,
+     "inventory": [
+      [
+       "side_table",
+       5
+      ],
+      [
+       "armchair",
+       4
+      ],
+      [
+       "lamp",
+       4
+      ],
+      [
+       "painting",
+       3
+      ],
+      [
+       "bookcase",
+       2
+      ],
+      [
+       "floor lamp",
+       2
+      ],
+      [
+       "coffee_table",
+       1
+      ],
+      [
+       "tv",
+       1
+      ],
+      [
+       "tv_stand",
+       1
+      ]
+     ],
+     "protocol": "matched",
+     "selected": "scenesmith_067__R00__t3c_c00"
+    },
+    {
+     "key": "layoutvlm",
+     "name": "LayoutVLM",
+     "desc": "Gemma-4-31B · overlap-loss correction · four runs",
+     "glb": "assets/scenes/rooms/scene_67/layoutvlm.glb",
+     "glb_bytes": 1750256,
+     "poster": "assets/img/rooms/scene_67/layoutvlm.webp",
+     "poster_dark": "assets/img/rooms/scene_67/layoutvlm.dark.webp",
      "poster_size": [
       480,
       480
@@ -1070,11 +1328,11 @@
      "shown_objects": 10,
      "inventory": [
       [
-       "lounge chair",
+       "armchair",
        4
       ],
       [
-       "end table",
+       "side_table",
        2
       ],
       [
@@ -1082,138 +1340,27 @@
        1
       ],
       [
-       "coffee table",
+       "coffee_table",
        1
       ],
       [
-       "floor lamp",
+       "floor_lamp",
        1
       ],
       [
-       "media console",
-       1
-      ]
-     ],
-     "scored_not_shown": 0
-    },
-    {
-     "key": "holodeck",
-     "name": "Holodeck",
-     "desc": "Gemma-4-31B · constraint search",
-     "glb": "assets/scenes/rooms/scene_67/holodeck.glb",
-     "glb_bytes": 4197192,
-     "poster": "assets/img/rooms/scene_67/holodeck.webp",
-     "poster_dark": "assets/img/rooms/scene_67/holodeck.dark.webp",
-     "poster_size": [
-      480,
-      480
-     ],
-     "metrics": {
-      "objects": 12,
-      "lrs": 5.0,
-      "col": 0.0,
-      "oob": 0.0,
-      "fun": 100
-     },
-     "shown_objects": 17,
-     "inventory": [
-      [
-       "Chair",
-       3
-      ],
-      [
-       "box",
-       3
-      ],
-      [
-       "armchair",
-       2
-      ],
-      [
-       "table",
-       2
-      ],
-      [
-       "Painting",
-       1
-      ],
-      [
-       "bench",
-       1
-      ],
-      [
-       "bookcase",
-       1
-      ],
-      [
-       "couch",
-       1
-      ],
-      [
-       "desk",
-       1
-      ],
-      [
-       "painting",
-       1
-      ],
-      [
-       "shelves",
+       "tv_stand",
        1
       ]
      ],
-     "elevated_not_evaluated": 5
-    },
-    {
-     "key": "layoutvlm",
-     "name": "LayoutVLM",
-     "desc": "Gemma-4-31B · constraint program + optimisation",
-     "glb": "assets/scenes/rooms/scene_67/layoutvlm.glb",
-     "glb_bytes": 1465812,
-     "poster": "assets/img/rooms/scene_67/layoutvlm.webp",
-     "poster_dark": "assets/img/rooms/scene_67/layoutvlm.dark.webp",
-     "poster_size": [
-      480,
-      480
-     ],
-     "metrics": {
-      "objects": 9,
-      "lrs": 7.0,
-      "col": 22.2,
-      "oob": 22.2,
-      "fun": 100
-     },
-     "shown_objects": 9,
-     "inventory": [
-      [
-       "chair",
-       3
-      ],
-      [
-       "armchair",
-       2
-      ],
-      [
-       "table",
-       2
-      ],
-      [
-       "coffee table",
-       1
-      ],
-      [
-       "sofa",
-       1
-      ]
-     ],
-     "elevated_not_evaluated": 0
+     "protocol": "matched",
+     "selected": "scenesmith_067__R00__t3c_c00"
     },
     {
      "key": "layoutgpt",
      "name": "LayoutGPT",
-     "desc": "Gemma-4-31B · zero-shot CSS layout",
+     "desc": "Gemma-4-31B · zero-shot CSS · four runs",
      "glb": "assets/scenes/rooms/scene_67/layoutgpt.glb",
-     "glb_bytes": 1567668,
+     "glb_bytes": 1543836,
      "poster": "assets/img/rooms/scene_67/layoutgpt.webp",
      "poster_dark": "assets/img/rooms/scene_67/layoutgpt.dark.webp",
      "poster_size": [
@@ -1221,43 +1368,48 @@
       480
      ],
      "metrics": {
-      "objects": 9,
-      "lrs": 10.0,
+      "objects": 10,
+      "lrs": 9.0,
       "col": 0.0,
       "oob": 0.0,
       "fun": 100
      },
-     "shown_objects": 9,
+     "shown_objects": 10,
      "inventory": [
       [
-       "chair",
-       3
-      ],
-      [
        "armchair",
+       4
+      ],
+      [
+       "side_table",
        2
       ],
       [
-       "table",
-       2
-      ],
-      [
-       "coffee table",
+       "bookcase",
        1
       ],
       [
-       "sofa",
+       "coffee_table",
+       1
+      ],
+      [
+       "floor_lamp",
+       1
+      ],
+      [
+       "tv_stand",
        1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "matched",
+     "selected": "scenesmith_067__R00__t3c_c01"
     },
     {
      "key": "diffuscene",
      "name": "DiffuScene",
      "desc": "3D-FRONT diffusion model",
      "glb": "assets/scenes/rooms/scene_67/diffuscene.glb",
-     "glb_bytes": 2657692,
+     "glb_bytes": 1710036,
      "poster": "assets/img/rooms/scene_67/diffuscene.webp",
      "poster_dark": "assets/img/rooms/scene_67/diffuscene.dark.webp",
      "poster_size": [
@@ -1265,63 +1417,56 @@
       480
      ],
      "metrics": {
-      "objects": 14,
-      "lrs": -43.0,
-      "col": 26.7,
-      "oob": 86.7,
-      "fun": 0
+      "objects": 9,
+      "lrs": 7.0,
+      "col": 0.0,
+      "oob": 20.0,
+      "fun": 100
      },
-     "shown_objects": 15,
+     "shown_objects": 9,
      "inventory": [
       [
-       "dining chair",
-       4
+       "chinese_chair",
+       2
       ],
       [
-       "corner side table",
-       3
-      ],
-      [
-       "bookshelf",
+       "armchair",
        1
       ],
       [
-       "coffee table",
+       "coffee_table",
        1
       ],
       [
-       "console table",
+       "corner_side_table",
        1
       ],
       [
-       "dining table",
+       "multi_seat_sofa",
        1
       ],
       [
-       "multi seat sofa",
+       "round_end_table",
        1
       ],
       [
-       "pendant lamp",
+       "shelf",
        1
       ],
       [
-       "stool",
-       1
-      ],
-      [
-       "tv stand",
+       "tv_stand",
        1
       ]
      ],
-     "elevated_not_evaluated": 1
+     "protocol": "native",
+     "selected": "scenesmith_067__R00__s03"
     },
     {
      "key": "instructscene",
      "name": "InstructScene",
      "desc": "3D-FRONT graph diffusion",
      "glb": "assets/scenes/rooms/scene_67/instructscene.glb",
-     "glb_bytes": 2863068,
+     "glb_bytes": 1476404,
      "poster": "assets/img/rooms/scene_67/instructscene.webp",
      "poster_dark": "assets/img/rooms/scene_67/instructscene.dark.webp",
      "poster_size": [
@@ -1329,71 +1474,44 @@
       480
      ],
      "metrics": {
-      "objects": 17,
-      "lrs": -51.0,
-      "col": 10.5,
-      "oob": 42.1,
+      "objects": 6,
+      "lrs": 10.0,
+      "col": 0.0,
+      "oob": 0.0,
       "fun": 100
      },
-     "shown_objects": 19,
+     "shown_objects": 6,
      "inventory": [
       [
-       "lounge chair",
-       4
-      ],
-      [
-       "corner side table",
-       3
-      ],
-      [
-       "pendant lamp",
+       "corner_side_table",
        2
       ],
       [
-       "stool",
-       2
-      ],
-      [
-       "armchair",
+       "chaise_longue_sofa",
        1
       ],
       [
-       "cabinet",
+       "coffee_table",
        1
       ],
       [
-       "chaise longue sofa",
+       "lounge_chair",
        1
       ],
       [
-       "coffee table",
-       1
-      ],
-      [
-       "console table",
-       1
-      ],
-      [
-       "dining table",
-       1
-      ],
-      [
-       "multi seat sofa",
-       1
-      ],
-      [
-       "tv stand",
+       "multi_seat_sofa",
        1
       ]
      ],
-     "elevated_not_evaluated": 2
+     "protocol": "native",
+     "selected": "scenesmith_067__R00__s01"
     },
     {
      "key": "atiss",
      "name": "ATISS",
      "desc": "3D-FRONT autoregressive transformer",
      "glb": "assets/scenes/rooms/scene_67/atiss.glb",
-     "glb_bytes": 5546168,
+     "glb_bytes": 2433568,
      "poster": "assets/img/rooms/scene_67/atiss.webp",
      "poster_dark": "assets/img/rooms/scene_67/atiss.dark.webp",
      "poster_size": [
@@ -1401,40 +1519,28 @@
       480
      ],
      "metrics": {
-      "objects": 15,
-      "lrs": -24.0,
-      "col": 25.0,
-      "oob": 25.0,
-      "fun": 100
+      "objects": 6,
+      "lrs": 4.0,
+      "col": 28.57,
+      "oob": 14.29,
+      "fun": 0
      },
-     "shown_objects": 16,
+     "shown_objects": 6,
      "inventory": [
-      [
-       "dining chair",
-       6
-      ],
-      [
-       "multi seat sofa",
-       2
-      ],
       [
        "armchair",
        1
       ],
       [
-       "coffee table",
+       "coffee_table",
        1
       ],
       [
-       "console table",
+       "corner_side_table",
        1
       ],
       [
-       "dining table",
-       1
-      ],
-      [
-       "pendant lamp",
+       "multi_seat_sofa",
        1
       ],
       [
@@ -1442,16 +1548,16 @@
        1
       ],
       [
-       "tv stand",
-       1
-      ],
-      [
-       "wine cabinet",
+       "tv_stand",
        1
       ]
      ],
-     "elevated_not_evaluated": 1
+     "protocol": "native",
+     "selected": "scenesmith_067__R00__s01"
     }
+   ],
+   "no_valid": [
+    "ReSpace"
    ]
   },
   {
@@ -1545,7 +1651,7 @@
      "name": "SceneSmith",
      "desc": "GPT-5.2 · released agentic scenes",
      "glb": "assets/scenes/rooms/scene_7/scenesmith.glb",
-     "glb_bytes": 2967208,
+     "glb_bytes": 3538204,
      "poster": "assets/img/rooms/scene_7/scenesmith.webp",
      "poster_dark": "assets/img/rooms/scene_7/scenesmith.dark.webp",
      "poster_size": [
@@ -1555,14 +1661,14 @@
      "metrics": {
       "objects": 9,
       "lrs": 5.0,
-      "col": 22.2,
+      "col": 22.22,
       "oob": 0.0,
       "fun": 100
      },
-     "shown_objects": 8,
+     "shown_objects": 9,
      "inventory": [
       [
-       "side table",
+       "side_table",
        2
       ],
       [
@@ -1570,11 +1676,15 @@
        1
       ],
       [
-       "floor lamp",
+       "floor_lamp",
        1
       ],
       [
-       "lounge armchair",
+       "lamp",
+       1
+      ],
+      [
+       "lounge_armchair",
        1
       ],
       [
@@ -1586,18 +1696,19 @@
        1
       ],
       [
-       "tv panel",
+       "tv_panel",
        1
       ]
      ],
-     "scored_not_shown": 1
+     "protocol": "released",
+     "selected": "scenesmith_007__R00__released"
     },
     {
      "key": "holodeck",
      "name": "Holodeck",
-     "desc": "Gemma-4-31B · constraint search",
+     "desc": "Gemma-4-31B · door-aware floor solver · four runs",
      "glb": "assets/scenes/rooms/scene_7/holodeck.glb",
-     "glb_bytes": 3270004,
+     "glb_bytes": 2007048,
      "poster": "assets/img/rooms/scene_7/holodeck.webp",
      "poster_dark": "assets/img/rooms/scene_7/holodeck.dark.webp",
      "poster_size": [
@@ -1605,20 +1716,16 @@
       480
      ],
      "metrics": {
-      "objects": 10,
-      "lrs": 6.0,
+      "objects": 12,
+      "lrs": 10.0,
       "col": 0.0,
       "oob": 0.0,
       "fun": 100
      },
-     "shown_objects": 16,
+     "shown_objects": 17,
      "inventory": [
       [
-       "painting",
-       4
-      ],
-      [
-       "cabinet",
+       "side_table",
        3
       ],
       [
@@ -1626,15 +1733,27 @@
        2
       ],
       [
-       "picture",
+       "painting",
        2
       ],
       [
-       "stool",
+       "poster",
        2
       ],
       [
-       "coffee table",
+       "shelf",
+       2
+      ],
+      [
+       "bookcase",
+       1
+      ],
+      [
+       "coffee_table",
+       1
+      ],
+      [
+       "floor lamp",
        1
       ],
       [
@@ -1642,18 +1761,23 @@
        1
       ],
       [
-       "table",
+       "tv",
+       1
+      ],
+      [
+       "tv_stand",
        1
       ]
      ],
-     "elevated_not_evaluated": 6
+     "protocol": "matched",
+     "selected": "scenesmith_007__R00__t3c_c02"
     },
     {
      "key": "layoutvlm",
      "name": "LayoutVLM",
-     "desc": "Gemma-4-31B · constraint program + optimisation",
+     "desc": "Gemma-4-31B · overlap-loss correction · four runs",
      "glb": "assets/scenes/rooms/scene_7/layoutvlm.glb",
-     "glb_bytes": 2233196,
+     "glb_bytes": 1575972,
      "poster": "assets/img/rooms/scene_7/layoutvlm.webp",
      "poster_dark": "assets/img/rooms/scene_7/layoutvlm.dark.webp",
      "poster_size": [
@@ -1661,20 +1785,32 @@
       480
      ],
      "metrics": {
-      "objects": 6,
-      "lrs": 8.0,
+      "objects": 8,
+      "lrs": 10.0,
       "col": 0.0,
       "oob": 0.0,
       "fun": 100
      },
-     "shown_objects": 6,
+     "shown_objects": 8,
      "inventory": [
       [
-       "plant",
+       "side_table",
        2
       ],
       [
-       "coffee table",
+       "armchair",
+       1
+      ],
+      [
+       "bookcase",
+       1
+      ],
+      [
+       "floor_lamp",
+       1
+      ],
+      [
+       "rug",
        1
       ],
       [
@@ -1682,22 +1818,19 @@
        1
       ],
       [
-       "tv",
-       1
-      ],
-      [
-       "tv stand",
+       "tv_stand",
        1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "matched",
+     "selected": "scenesmith_007__R00__t3c_c00"
     },
     {
      "key": "layoutgpt",
      "name": "LayoutGPT",
-     "desc": "Gemma-4-31B · zero-shot CSS layout",
+     "desc": "Gemma-4-31B · zero-shot CSS · four runs",
      "glb": "assets/scenes/rooms/scene_7/layoutgpt.glb",
-     "glb_bytes": 1004464,
+     "glb_bytes": 1455764,
      "poster": "assets/img/rooms/scene_7/layoutgpt.webp",
      "poster_dark": "assets/img/rooms/scene_7/layoutgpt.dark.webp",
      "poster_size": [
@@ -1705,20 +1838,32 @@
       480
      ],
      "metrics": {
-      "objects": 6,
+      "objects": 7,
       "lrs": 10.0,
       "col": 0.0,
       "oob": 0.0,
       "fun": 100
      },
-     "shown_objects": 6,
+     "shown_objects": 8,
      "inventory": [
       [
-       "plant",
+       "side_table",
        2
       ],
       [
-       "coffee table",
+       "armchair",
+       1
+      ],
+      [
+       "bookcase",
+       1
+      ],
+      [
+       "floor_lamp",
+       1
+      ],
+      [
+       "rug",
        1
       ],
       [
@@ -1726,22 +1871,19 @@
        1
       ],
       [
-       "tv",
-       1
-      ],
-      [
-       "tv stand",
+       "tv_stand",
        1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "matched",
+     "selected": "scenesmith_007__R00__t3c_c02"
     },
     {
      "key": "diffuscene",
      "name": "DiffuScene",
      "desc": "3D-FRONT diffusion model",
      "glb": "assets/scenes/rooms/scene_7/diffuscene.glb",
-     "glb_bytes": 2960636,
+     "glb_bytes": 3640016,
      "poster": "assets/img/rooms/scene_7/diffuscene.webp",
      "poster_dark": "assets/img/rooms/scene_7/diffuscene.dark.webp",
      "poster_size": [
@@ -1749,75 +1891,52 @@
       480
      ],
      "metrics": {
-      "objects": 17,
-      "lrs": -37.0,
+      "objects": 12,
+      "lrs": -16.0,
       "col": 0.0,
-      "oob": 63.2,
+      "oob": 46.67,
       "fun": 0
      },
-     "shown_objects": 19,
+     "shown_objects": 12,
      "inventory": [
       [
-       "armchair",
+       "dining_chair",
+       4
+      ],
+      [
+       "corner_side_table",
        2
       ],
       [
-       "cabinet",
+       "lounge_chair",
        2
       ],
       [
-       "console table",
-       2
-      ],
-      [
-       "corner side table",
-       2
-      ],
-      [
-       "dining chair",
-       2
-      ],
-      [
-       "pendant lamp",
-       2
-      ],
-      [
-       "coffee table",
+       "coffee_table",
        1
       ],
       [
-       "desk",
+       "console_table",
        1
       ],
       [
-       "dining table",
+       "dining_table",
        1
       ],
       [
-       "multi seat sofa",
-       1
-      ],
-      [
-       "shelf",
-       1
-      ],
-      [
-       "stool",
-       1
-      ],
-      [
-       "tv stand",
+       "multi_seat_sofa",
        1
       ]
      ],
-     "elevated_not_evaluated": 2
+     "protocol": "native",
+     "selected": "scenesmith_007__R00__s03"
     },
     {
      "key": "instructscene",
      "name": "InstructScene",
      "desc": "3D-FRONT graph diffusion",
      "glb": "assets/scenes/rooms/scene_7/instructscene.glb",
-     "glb_bytes": 1362404,
+     "glb_bytes": 1363264,
      "poster": "assets/img/rooms/scene_7/instructscene.webp",
      "poster_dark": "assets/img/rooms/scene_7/instructscene.dark.webp",
      "poster_size": [
@@ -1826,38 +1945,39 @@
      ],
      "metrics": {
       "objects": 6,
-      "lrs": -17.0,
+      "lrs": -7.0,
       "col": 0.0,
-      "oob": 33.3,
+      "oob": 33.33,
       "fun": 50
      },
      "shown_objects": 6,
      "inventory": [
       [
-       "dining chair",
+       "dining_chair",
        3
       ],
       [
-       "dining table",
+       "dining_table",
        1
       ],
       [
-       "multi seat sofa",
+       "multi_seat_sofa",
        1
       ],
       [
-       "tv stand",
+       "tv_stand",
        1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "native",
+     "selected": "scenesmith_007__R00__s01"
     },
     {
      "key": "atiss",
      "name": "ATISS",
      "desc": "3D-FRONT autoregressive transformer",
      "glb": "assets/scenes/rooms/scene_7/atiss.glb",
-     "glb_bytes": 2689300,
+     "glb_bytes": 2514148,
      "poster": "assets/img/rooms/scene_7/atiss.webp",
      "poster_dark": "assets/img/rooms/scene_7/atiss.dark.webp",
      "poster_size": [
@@ -1865,20 +1985,20 @@
       480
      ],
      "metrics": {
-      "objects": 8,
-      "lrs": -9.0,
-      "col": 66.7,
-      "oob": 22.2,
+      "objects": 7,
+      "lrs": 6.0,
+      "col": 25.0,
+      "oob": 12.5,
       "fun": 100
      },
-     "shown_objects": 9,
+     "shown_objects": 7,
      "inventory": [
       [
-       "multi seat sofa",
-       3
+       "corner_side_table",
+       2
       ],
       [
-       "corner side table",
+       "multi_seat_sofa",
        2
       ],
       [
@@ -1886,20 +2006,20 @@
        1
       ],
       [
-       "coffee table",
+       "coffee_table",
        1
       ],
       [
-       "pendant lamp",
-       1
-      ],
-      [
-       "tv stand",
+       "tv_stand",
        1
       ]
      ],
-     "elevated_not_evaluated": 1
+     "protocol": "native",
+     "selected": "scenesmith_007__R00__s00"
     }
+   ],
+   "no_valid": [
+    "ReSpace"
    ]
   },
   {
@@ -1993,7 +2113,7 @@
      "name": "SceneSmith",
      "desc": "GPT-5.2 · released agentic scenes",
      "glb": "assets/scenes/rooms/scene_68/scenesmith.glb",
-     "glb_bytes": 2746068,
+     "glb_bytes": 2745748,
      "poster": "assets/img/rooms/scene_68/scenesmith.webp",
      "poster_dark": "assets/img/rooms/scene_68/scenesmith.dark.webp",
      "poster_size": [
@@ -2010,15 +2130,15 @@
      "shown_objects": 8,
      "inventory": [
       [
-       "accent armchair",
+       "accent_armchair",
        1
       ],
       [
-       "coffee table",
+       "coffee_table",
        1
       ],
       [
-       "floor lamp",
+       "floor_lamp",
        1
       ],
       [
@@ -2030,7 +2150,7 @@
        1
       ],
       [
-       "side table",
+       "side_table",
        1
       ],
       [
@@ -2038,18 +2158,19 @@
        1
       ],
       [
-       "tv console",
+       "tv_console",
        1
       ]
      ],
-     "scored_not_shown": 0
+     "protocol": "released",
+     "selected": "scenesmith_068__R00__released"
     },
     {
      "key": "holodeck",
      "name": "Holodeck",
-     "desc": "Gemma-4-31B · constraint search",
+     "desc": "Gemma-4-31B · door-aware floor solver · four runs",
      "glb": "assets/scenes/rooms/scene_68/holodeck.glb",
-     "glb_bytes": 3789632,
+     "glb_bytes": 2030844,
      "poster": "assets/img/rooms/scene_68/holodeck.webp",
      "poster_dark": "assets/img/rooms/scene_68/holodeck.dark.webp",
      "poster_size": [
@@ -2057,55 +2178,65 @@
       480
      ],
      "metrics": {
-      "objects": 10,
-      "lrs": 8.0,
+      "objects": 13,
+      "lrs": 10.0,
       "col": 0.0,
       "oob": 0.0,
       "fun": 100
      },
-     "shown_objects": 15,
+     "shown_objects": 17,
      "inventory": [
       [
-       "chair",
+       "light",
        4
       ],
       [
-       "box",
-       3
+       "armchair",
+       2
+      ],
+      [
+       "lamp",
+       2
+      ],
+      [
+       "pouf",
+       2
+      ],
+      [
+       "side_table",
+       2
+      ],
+      [
+       "bookcase",
+       1
+      ],
+      [
+       "coffee_table",
+       1
       ],
       [
        "sofa",
-       2
-      ],
-      [
-       "table",
-       2
-      ],
-      [
-       "Painting",
        1
       ],
       [
-       "SideTable",
+       "tv",
        1
       ],
       [
-       "painting",
-       1
-      ],
-      [
-       "tv stand",
+       "tv_stand",
        1
       ]
      ],
-     "elevated_not_evaluated": 5
+     "proxy_count": 2,
+     "protocol": "matched",
+     "selected": "scenesmith_068__R00__t3c_c00"
     },
     {
      "key": "layoutvlm",
      "name": "LayoutVLM",
-     "desc": "Gemma-4-31B · constraint program + optimisation",
+     "desc": "Gemma-4-31B · overlap-loss correction · four runs",
      "glb": "assets/scenes/rooms/scene_68/layoutvlm.glb",
-     "glb_bytes": 2023336,
+     "glb_bytes": 1167044,
      "poster": "assets/img/rooms/scene_68/layoutvlm.webp",
      "poster_dark": "assets/img/rooms/scene_68/layoutvlm.dark.webp",
      "poster_size": [
@@ -2113,43 +2244,56 @@
       480
      ],
      "metrics": {
-      "objects": 10,
-      "lrs": 8.0,
-      "col": 20.0,
+      "objects": 8,
+      "lrs": 9.0,
+      "col": 0.0,
       "oob": 0.0,
-      "fun": 100
+      "fun": 50
      },
-     "shown_objects": 10,
+     "shown_objects": 8,
      "inventory": [
       [
-       "chair",
-       4
+       "armchair",
+       1
       ],
       [
-       "coffee table",
-       2
+       "coffee_table",
+       1
+      ],
+      [
+       "floor_lamp",
+       1
+      ],
+      [
+       "pouf",
+       1
+      ],
+      [
+       "rug",
+       1
+      ],
+      [
+       "side_table",
+       1
       ],
       [
        "sofa",
-       2
-      ],
-      [
-       "tv",
        1
       ],
       [
-       "tv stand",
+       "tv_stand",
        1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "matched",
+     "selected": "scenesmith_068__R00__t3c_c00"
     },
     {
      "key": "layoutgpt",
      "name": "LayoutGPT",
-     "desc": "Gemma-4-31B · zero-shot CSS layout",
+     "desc": "Gemma-4-31B · zero-shot CSS · four runs",
      "glb": "assets/scenes/rooms/scene_68/layoutgpt.glb",
-     "glb_bytes": 1783920,
+     "glb_bytes": 1178016,
      "poster": "assets/img/rooms/scene_68/layoutgpt.webp",
      "poster_dark": "assets/img/rooms/scene_68/layoutgpt.dark.webp",
      "poster_size": [
@@ -2157,36 +2301,49 @@
       480
      ],
      "metrics": {
-      "objects": 10,
-      "lrs": 6.0,
-      "col": 40.0,
+      "objects": 8,
+      "lrs": 10.0,
+      "col": 0.0,
       "oob": 0.0,
       "fun": 100
      },
-     "shown_objects": 10,
+     "shown_objects": 8,
      "inventory": [
       [
-       "chair",
-       4
+       "armchair",
+       1
       ],
       [
-       "coffee table",
-       2
+       "coffee_table",
+       1
+      ],
+      [
+       "floor_lamp",
+       1
+      ],
+      [
+       "pouf",
+       1
+      ],
+      [
+       "rug",
+       1
+      ],
+      [
+       "side_table",
+       1
       ],
       [
        "sofa",
-       2
-      ],
-      [
-       "tv",
        1
       ],
       [
-       "tv stand",
+       "tv_stand",
        1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "matched",
+     "selected": "scenesmith_068__R00__t3c_c00"
     },
     {
      "key": "diffuscene",
@@ -2204,13 +2361,13 @@
       "objects": 15,
       "lrs": -28.0,
       "col": 0.0,
-      "oob": 58.8,
+      "oob": 58.82,
       "fun": 0
      },
-     "shown_objects": 17,
+     "shown_objects": 15,
      "inventory": [
       [
-       "dining chair",
+       "dining_chair",
        4
       ],
       [
@@ -2218,15 +2375,11 @@
        2
       ],
       [
-       "corner side table",
+       "corner_side_table",
        2
       ],
       [
-       "dining table",
-       2
-      ],
-      [
-       "pendant lamp",
+       "dining_table",
        2
       ],
       [
@@ -2234,11 +2387,11 @@
        1
       ],
       [
-       "coffee table",
+       "coffee_table",
        1
       ],
       [
-       "multi seat sofa",
+       "multi_seat_sofa",
        1
       ],
       [
@@ -2246,11 +2399,12 @@
        1
       ],
       [
-       "tv stand",
+       "tv_stand",
        1
       ]
      ],
-     "elevated_not_evaluated": 2
+     "protocol": "native",
+     "selected": "scenesmith_068__R00__s00"
     },
     {
      "key": "instructscene",
@@ -2268,21 +2422,17 @@
       "objects": 15,
       "lrs": -25.0,
       "col": 0.0,
-      "oob": 35.3,
+      "oob": 35.29,
       "fun": 0
      },
-     "shown_objects": 17,
+     "shown_objects": 15,
      "inventory": [
       [
-       "dining chair",
+       "dining_chair",
        6
       ],
       [
-       "corner side table",
-       2
-      ],
-      [
-       "pendant lamp",
+       "corner_side_table",
        2
       ],
       [
@@ -2294,19 +2444,19 @@
        1
       ],
       [
-       "coffee table",
+       "coffee_table",
        1
       ],
       [
-       "console table",
+       "console_table",
        1
       ],
       [
-       "dining table",
+       "dining_table",
        1
       ],
       [
-       "multi seat sofa",
+       "multi_seat_sofa",
        1
       ],
       [
@@ -2314,14 +2464,15 @@
        1
       ]
      ],
-     "elevated_not_evaluated": 2
+     "protocol": "native",
+     "selected": "scenesmith_068__R00__s00"
     },
     {
      "key": "atiss",
      "name": "ATISS",
      "desc": "3D-FRONT autoregressive transformer",
      "glb": "assets/scenes/rooms/scene_68/atiss.glb",
-     "glb_bytes": 1300424,
+     "glb_bytes": 540796,
      "poster": "assets/img/rooms/scene_68/atiss.webp",
      "poster_dark": "assets/img/rooms/scene_68/atiss.dark.webp",
      "poster_size": [
@@ -2329,37 +2480,33 @@
       480
      ],
      "metrics": {
-      "objects": 4,
-      "lrs": 9.0,
+      "objects": 3,
+      "lrs": 10.0,
       "col": 0.0,
-      "oob": 20.0,
+      "oob": 0.0,
       "fun": 100
      },
-     "shown_objects": 5,
+     "shown_objects": 3,
      "inventory": [
       [
-       "ceiling lamp",
+       "coffee_table",
        1
       ],
       [
-       "coffee table",
+       "console_table",
        1
       ],
       [
-       "console table",
-       1
-      ],
-      [
-       "l shaped sofa",
-       1
-      ],
-      [
-       "tv stand",
+       "l_shaped_sofa",
        1
       ]
      ],
-     "elevated_not_evaluated": 1
+     "protocol": "native",
+     "selected": "scenesmith_068__R00__s00"
     }
+   ],
+   "no_valid": [
+    "ReSpace"
    ]
   },
   {
@@ -2445,7 +2592,7 @@
      "name": "SceneSmith",
      "desc": "GPT-5.2 · released agentic scenes",
      "glb": "assets/scenes/rooms/scene_10/scenesmith.glb",
-     "glb_bytes": 3986936,
+     "glb_bytes": 3986620,
      "poster": "assets/img/rooms/scene_10/scenesmith.webp",
      "poster_dark": "assets/img/rooms/scene_10/scenesmith.dark.webp",
      "poster_size": [
@@ -2466,15 +2613,15 @@
        2
       ],
       [
-       "coffee table",
+       "coffee_table",
        1
       ],
       [
-       "floor lamp",
+       "floor_lamp",
        1
       ],
       [
-       "lounge chair",
+       "lounge_chair",
        1
       ],
       [
@@ -2482,7 +2629,7 @@
        1
       ],
       [
-       "side table",
+       "side_table",
        1
       ],
       [
@@ -2490,18 +2637,19 @@
        1
       ],
       [
-       "tv stand",
+       "tv_stand",
        1
       ]
      ],
-     "scored_not_shown": 0
+     "protocol": "released",
+     "selected": "scenesmith_010__R00__released"
     },
     {
      "key": "holodeck",
      "name": "Holodeck",
-     "desc": "Gemma-4-31B · constraint search",
+     "desc": "Gemma-4-31B · door-aware floor solver · four runs",
      "glb": "assets/scenes/rooms/scene_10/holodeck.glb",
-     "glb_bytes": 1538288,
+     "glb_bytes": 1247736,
      "poster": "assets/img/rooms/scene_10/holodeck.webp",
      "poster_dark": "assets/img/rooms/scene_10/holodeck.dark.webp",
      "poster_size": [
@@ -2509,55 +2657,56 @@
       480
      ],
      "metrics": {
-      "objects": 10,
-      "lrs": 8.0,
+      "objects": 9,
+      "lrs": 10.0,
       "col": 0.0,
       "oob": 0.0,
       "fun": 100
      },
-     "shown_objects": 10,
+     "shown_objects": 9,
      "inventory": [
       [
-       "armchair",
+       "floor lamp",
        2
+      ],
+      [
+       "armchair",
+       1
+      ],
+      [
+       "bookcase",
+       1
+      ],
+      [
+       "coffee_table",
+       1
+      ],
+      [
+       "side_table",
+       1
       ],
       [
        "sofa",
-       2
-      ],
-      [
-       "SideTable",
        1
       ],
       [
-       "box",
+       "tv",
        1
       ],
       [
-       "dresser",
-       1
-      ],
-      [
-       "floor lamp",
-       1
-      ],
-      [
-       "ottoman",
-       1
-      ],
-      [
-       "table",
+       "tv_stand",
        1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "matched",
+     "selected": "scenesmith_010__R00__t3c_c00"
     },
     {
      "key": "layoutvlm",
      "name": "LayoutVLM",
-     "desc": "Gemma-4-31B · constraint program + optimisation",
+     "desc": "Gemma-4-31B · overlap-loss correction · four runs",
      "glb": "assets/scenes/rooms/scene_10/layoutvlm.glb",
-     "glb_bytes": 485052,
+     "glb_bytes": 1473356,
      "poster": "assets/img/rooms/scene_10/layoutvlm.webp",
      "poster_dark": "assets/img/rooms/scene_10/layoutvlm.dark.webp",
      "poster_size": [
@@ -2565,124 +2714,16 @@
       480
      ],
      "metrics": {
-      "objects": 7,
-      "lrs": 7.0,
-      "col": 28.6,
-      "oob": 28.6,
+      "objects": 9,
+      "lrs": 9.0,
+      "col": 0.0,
+      "oob": 22.22,
       "fun": 100
      },
-     "shown_objects": 7,
+     "shown_objects": 9,
      "inventory": [
       [
-       "sofa",
-       2
-      ],
-      [
-       "coffee table",
-       1
-      ],
-      [
-       "pouf",
-       1
-      ],
-      [
-       "rug",
-       1
-      ],
-      [
-       "side table",
-       1
-      ],
-      [
-       "tv stand",
-       1
-      ]
-     ],
-     "elevated_not_evaluated": 0
-    },
-    {
-     "key": "layoutgpt",
-     "name": "LayoutGPT",
-     "desc": "Gemma-4-31B · zero-shot CSS layout",
-     "glb": "assets/scenes/rooms/scene_10/layoutgpt.glb",
-     "glb_bytes": 1630512,
-     "poster": "assets/img/rooms/scene_10/layoutgpt.webp",
-     "poster_dark": "assets/img/rooms/scene_10/layoutgpt.dark.webp",
-     "poster_size": [
-      480,
-      480
-     ],
-     "metrics": {
-      "objects": 7,
-      "lrs": 6.0,
-      "col": 0.0,
-      "oob": 14.3,
-      "fun": 100
-     },
-     "shown_objects": 7,
-     "inventory": [
-      [
-       "sofa",
-       2
-      ],
-      [
-       "coffee table",
-       1
-      ],
-      [
-       "pouf",
-       1
-      ],
-      [
-       "rug",
-       1
-      ],
-      [
-       "side table",
-       1
-      ],
-      [
-       "tv stand",
-       1
-      ]
-     ],
-     "elevated_not_evaluated": 0
-    },
-    {
-     "key": "diffuscene",
-     "name": "DiffuScene",
-     "desc": "3D-FRONT diffusion model",
-     "glb": "assets/scenes/rooms/scene_10/diffuscene.glb",
-     "glb_bytes": 2853332,
-     "poster": "assets/img/rooms/scene_10/diffuscene.webp",
-     "poster_dark": "assets/img/rooms/scene_10/diffuscene.dark.webp",
-     "poster_size": [
-      480,
-      480
-     ],
-     "metrics": {
-      "objects": 16,
-      "lrs": -26.0,
-      "col": 0.0,
-      "oob": 44.4,
-      "fun": 0
-     },
-     "shown_objects": 18,
-     "inventory": [
-      [
-       "dining chair",
-       6
-      ],
-      [
-       "corner side table",
-       2
-      ],
-      [
-       "dining table",
-       2
-      ],
-      [
-       "pendant lamp",
+       "bookcase",
        2
       ],
       [
@@ -2690,34 +2731,137 @@
        1
       ],
       [
-       "console table",
+       "coffee_table",
        1
       ],
       [
-       "loveseat sofa",
+       "floor_lamp",
        1
       ],
       [
-       "multi seat sofa",
+       "rug",
        1
       ],
       [
-       "tv stand",
+       "side_table",
        1
       ],
       [
-       "wine cabinet",
+       "sofa",
+       1
+      ],
+      [
+       "tv_stand",
        1
       ]
      ],
-     "elevated_not_evaluated": 2
+     "protocol": "matched",
+     "selected": "scenesmith_010__R00__t3c_c00"
+    },
+    {
+     "key": "layoutgpt",
+     "name": "LayoutGPT",
+     "desc": "Gemma-4-31B · zero-shot CSS · four runs",
+     "glb": "assets/scenes/rooms/scene_10/layoutgpt.glb",
+     "glb_bytes": 1541696,
+     "poster": "assets/img/rooms/scene_10/layoutgpt.webp",
+     "poster_dark": "assets/img/rooms/scene_10/layoutgpt.dark.webp",
+     "poster_size": [
+      480,
+      480
+     ],
+     "metrics": {
+      "objects": 8,
+      "lrs": 9.0,
+      "col": 22.22,
+      "oob": 0.0,
+      "fun": 100
+     },
+     "shown_objects": 9,
+     "inventory": [
+      [
+       "bookcase",
+       2
+      ],
+      [
+       "armchair",
+       1
+      ],
+      [
+       "coffee_table",
+       1
+      ],
+      [
+       "floor_lamp",
+       1
+      ],
+      [
+       "rug",
+       1
+      ],
+      [
+       "side_table",
+       1
+      ],
+      [
+       "sofa",
+       1
+      ],
+      [
+       "tv_stand",
+       1
+      ]
+     ],
+     "protocol": "matched",
+     "selected": "scenesmith_010__R00__t3c_c03"
+    },
+    {
+     "key": "diffuscene",
+     "name": "DiffuScene",
+     "desc": "3D-FRONT diffusion model",
+     "glb": "assets/scenes/rooms/scene_10/diffuscene.glb",
+     "glb_bytes": 1649124,
+     "poster": "assets/img/rooms/scene_10/diffuscene.webp",
+     "poster_dark": "assets/img/rooms/scene_10/diffuscene.dark.webp",
+     "poster_size": [
+      480,
+      480
+     ],
+     "metrics": {
+      "objects": 7,
+      "lrs": -4.0,
+      "col": 28.57,
+      "oob": 14.29,
+      "fun": 100
+     },
+     "shown_objects": 7,
+     "inventory": [
+      [
+       "lounge_chair",
+       4
+      ],
+      [
+       "cabinet",
+       1
+      ],
+      [
+       "console_table",
+       1
+      ],
+      [
+       "dining_table",
+       1
+      ]
+     ],
+     "protocol": "native",
+     "selected": "scenesmith_010__R00__s02"
     },
     {
      "key": "instructscene",
      "name": "InstructScene",
      "desc": "3D-FRONT graph diffusion",
      "glb": "assets/scenes/rooms/scene_10/instructscene.glb",
-     "glb_bytes": 2021668,
+     "glb_bytes": 2027364,
      "poster": "assets/img/rooms/scene_10/instructscene.webp",
      "poster_dark": "assets/img/rooms/scene_10/instructscene.dark.webp",
      "poster_size": [
@@ -2726,15 +2870,15 @@
      ],
      "metrics": {
       "objects": 12,
-      "lrs": -25.0,
-      "col": 14.3,
+      "lrs": -23.0,
+      "col": 21.43,
       "oob": 50.0,
       "fun": 0
      },
-     "shown_objects": 14,
+     "shown_objects": 12,
      "inventory": [
       [
-       "dining chair",
+       "dining_chair",
        4
       ],
       [
@@ -2746,34 +2890,31 @@
        2
       ],
       [
-       "pendant lamp",
-       2
-      ],
-      [
-       "coffee table",
+       "coffee_table",
        1
       ],
       [
-       "corner side table",
+       "corner_side_table",
        1
       ],
       [
-       "dining table",
+       "dining_table",
        1
       ],
       [
-       "multi seat sofa",
+       "multi_seat_sofa",
        1
       ]
      ],
-     "elevated_not_evaluated": 2
+     "protocol": "native",
+     "selected": "scenesmith_010__R00__s02"
     },
     {
      "key": "atiss",
      "name": "ATISS",
      "desc": "3D-FRONT autoregressive transformer",
      "glb": "assets/scenes/rooms/scene_10/atiss.glb",
-     "glb_bytes": 540108,
+     "glb_bytes": 540112,
      "poster": "assets/img/rooms/scene_10/atiss.webp",
      "poster_dark": "assets/img/rooms/scene_10/atiss.dark.webp",
      "poster_size": [
@@ -2787,27 +2928,27 @@
       "oob": 0.0,
       "fun": 100
      },
-     "shown_objects": 4,
+     "shown_objects": 3,
      "inventory": [
       [
-       "ceiling lamp",
+       "coffee_table",
        1
       ],
       [
-       "coffee table",
+       "console_table",
        1
       ],
       [
-       "console table",
-       1
-      ],
-      [
-       "l shaped sofa",
+       "l_shaped_sofa",
        1
       ]
      ],
-     "elevated_not_evaluated": 1
+     "protocol": "native",
+     "selected": "scenesmith_010__R00__s00"
     }
+   ],
+   "no_valid": [
+    "ReSpace"
    ]
   },
   {
@@ -2889,7 +3030,7 @@
      "name": "SceneSmith",
      "desc": "GPT-5.2 · released agentic scenes",
      "glb": "assets/scenes/rooms/scene_47/scenesmith.glb",
-     "glb_bytes": 4835808,
+     "glb_bytes": 5527092,
      "poster": "assets/img/rooms/scene_47/scenesmith.webp",
      "poster_dark": "assets/img/rooms/scene_47/scenesmith.dark.webp",
      "poster_size": [
@@ -2903,10 +3044,14 @@
       "oob": 0.0,
       "fun": 100
      },
-     "shown_objects": 6,
+     "shown_objects": 8,
      "inventory": [
       [
-       "floor lamp",
+       "floor_lamp",
+       2
+      ],
+      [
+       "lamp",
        2
       ],
       [
@@ -2922,64 +3067,17 @@
        1
       ]
      ],
-     "scored_not_shown": 2
+     "protocol": "released",
+     "selected": "scenesmith_047__R00__released"
     },
     {
      "key": "holodeck",
      "name": "Holodeck",
-     "desc": "Gemma-4-31B · constraint search",
+     "desc": "Gemma-4-31B · door-aware floor solver · four runs",
      "glb": "assets/scenes/rooms/scene_47/holodeck.glb",
-     "glb_bytes": 1418628,
+     "glb_bytes": 1184288,
      "poster": "assets/img/rooms/scene_47/holodeck.webp",
      "poster_dark": "assets/img/rooms/scene_47/holodeck.dark.webp",
-     "poster_size": [
-      480,
-      480
-     ],
-     "metrics": {
-      "objects": 5,
-      "lrs": 10.0,
-      "col": 0.0,
-      "oob": 0.0,
-      "fun": 50
-     },
-     "shown_objects": 7,
-     "inventory": [
-      [
-       "table",
-       2
-      ],
-      [
-       "bed",
-       1
-      ],
-      [
-       "cabinet",
-       1
-      ],
-      [
-       "clock",
-       1
-      ],
-      [
-       "picture",
-       1
-      ],
-      [
-       "tv stand",
-       1
-      ]
-     ],
-     "elevated_not_evaluated": 2
-    },
-    {
-     "key": "layoutvlm",
-     "name": "LayoutVLM",
-     "desc": "Gemma-4-31B · constraint program + optimisation",
-     "glb": "assets/scenes/rooms/scene_47/layoutvlm.glb",
-     "glb_bytes": 1681912,
-     "poster": "assets/img/rooms/scene_47/layoutvlm.webp",
-     "poster_dark": "assets/img/rooms/scene_47/layoutvlm.dark.webp",
      "poster_size": [
       480,
       480
@@ -2988,44 +3086,90 @@
       "objects": 7,
       "lrs": 10.0,
       "col": 0.0,
-      "oob": 42.9,
+      "oob": 0.0,
       "fun": 100
      },
-     "shown_objects": 7,
+     "shown_objects": 8,
      "inventory": [
       [
-       "nightstand",
+       "floor lamp",
        2
       ],
       [
-       "armchair",
-       1
+       "nightstand",
+       2
       ],
       [
        "bed",
        1
       ],
       [
-       "rug",
+       "clock",
        1
       ],
       [
-       "tv",
+       "table",
        1
       ],
       [
-       "tv stand",
+       "wardrobe",
        1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "matched",
+     "selected": "scenesmith_047__R00__t3c_c00"
+    },
+    {
+     "key": "layoutvlm",
+     "name": "LayoutVLM",
+     "desc": "Gemma-4-31B · overlap-loss correction · four runs",
+     "glb": "assets/scenes/rooms/scene_47/layoutvlm.glb",
+     "glb_bytes": 1136512,
+     "poster": "assets/img/rooms/scene_47/layoutvlm.webp",
+     "poster_dark": "assets/img/rooms/scene_47/layoutvlm.dark.webp",
+     "poster_size": [
+      480,
+      480
+     ],
+     "metrics": {
+      "objects": 8,
+      "lrs": 5.0,
+      "col": 0.0,
+      "oob": 0.0,
+      "fun": 100
+     },
+     "shown_objects": 8,
+     "inventory": [
+      [
+       "floor_lamp",
+       2
+      ],
+      [
+       "lamp",
+       2
+      ],
+      [
+       "nightstand",
+       2
+      ],
+      [
+       "bed",
+       1
+      ],
+      [
+       "wardrobe",
+       1
+      ]
+     ],
+     "protocol": "matched",
+     "selected": "scenesmith_047__R00__t3c_c01"
     },
     {
      "key": "layoutgpt",
      "name": "LayoutGPT",
-     "desc": "Gemma-4-31B · zero-shot CSS layout",
+     "desc": "Gemma-4-31B · zero-shot CSS · four runs",
      "glb": "assets/scenes/rooms/scene_47/layoutgpt.glb",
-     "glb_bytes": 1110092,
+     "glb_bytes": 1457084,
      "poster": "assets/img/rooms/scene_47/layoutgpt.webp",
      "poster_dark": "assets/img/rooms/scene_47/layoutgpt.dark.webp",
      "poster_size": [
@@ -3034,39 +3178,36 @@
      ],
      "metrics": {
       "objects": 7,
-      "lrs": 2.0,
-      "col": 28.6,
-      "oob": 14.3,
-      "fun": 100
+      "lrs": 8.0,
+      "col": 0.0,
+      "oob": 0.0,
+      "fun": 50
      },
-     "shown_objects": 7,
+     "shown_objects": 8,
      "inventory": [
       [
-       "nightstand",
+       "floor_lamp",
        2
       ],
       [
-       "armchair",
-       1
+       "lamp",
+       2
+      ],
+      [
+       "nightstand",
+       2
       ],
       [
        "bed",
        1
       ],
       [
-       "rug",
-       1
-      ],
-      [
-       "tv",
-       1
-      ],
-      [
-       "tv stand",
+       "wardrobe",
        1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "matched",
+     "selected": "scenesmith_047__R00__t3c_c00"
     },
     {
      "key": "diffuscene",
@@ -3082,7 +3223,7 @@
      ],
      "metrics": {
       "objects": 4,
-      "lrs": -1.8717,
+      "lrs": -1.8717142857142823,
       "col": 75.0,
       "oob": 0.0,
       "fun": 100
@@ -3094,7 +3235,7 @@
        2
       ],
       [
-       "double bed",
+       "double_bed",
        1
       ],
       [
@@ -3102,7 +3243,8 @@
        1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "native",
+     "selected": "scenesmith_047__R00__s00"
     },
     {
      "key": "instructscene",
@@ -3118,7 +3260,7 @@
      ],
      "metrics": {
       "objects": 5,
-      "lrs": 3.2171,
+      "lrs": 3.217142857142857,
       "col": 0.0,
       "oob": 20.0,
       "fun": 100
@@ -3130,11 +3272,11 @@
        2
       ],
       [
-       "single bed",
+       "single_bed",
        1
       ],
       [
-       "tv stand",
+       "tv_stand",
        1
       ],
       [
@@ -3142,14 +3284,15 @@
        1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "native",
+     "selected": "scenesmith_047__R00__s00"
     },
     {
      "key": "atiss",
      "name": "ATISS",
      "desc": "3D-FRONT autoregressive transformer",
      "glb": "assets/scenes/rooms/scene_47/atiss.glb",
-     "glb_bytes": 755560,
+     "glb_bytes": 968804,
      "poster": "assets/img/rooms/scene_47/atiss.webp",
      "poster_dark": "assets/img/rooms/scene_47/atiss.dark.webp",
      "poster_size": [
@@ -3157,10 +3300,10 @@
       480
      ],
      "metrics": {
-      "objects": 5,
-      "lrs": -11.0,
-      "col": 83.3,
-      "oob": 50.0,
+      "objects": 6,
+      "lrs": 5.0,
+      "col": 57.14,
+      "oob": 42.86,
       "fun": 50
      },
      "shown_objects": 6,
@@ -3174,11 +3317,11 @@
        1
       ],
       [
-       "double bed",
+       "double_bed",
        1
       ],
       [
-       "pendant lamp",
+       "tv_stand",
        1
       ],
       [
@@ -3186,8 +3329,12 @@
        1
       ]
      ],
-     "elevated_not_evaluated": 1
+     "protocol": "native",
+     "selected": "scenesmith_047__R00__s02"
     }
+   ],
+   "no_valid": [
+    "ReSpace"
    ]
   },
   {
@@ -3273,7 +3420,7 @@
      "name": "SceneSmith",
      "desc": "GPT-5.2 · released agentic scenes",
      "glb": "assets/scenes/rooms/scene_22/scenesmith.glb",
-     "glb_bytes": 9794732,
+     "glb_bytes": 10391292,
      "poster": "assets/img/rooms/scene_22/scenesmith.webp",
      "poster_dark": "assets/img/rooms/scene_22/scenesmith.dark.webp",
      "poster_size": [
@@ -3287,10 +3434,14 @@
       "oob": 0.0,
       "fun": 100
      },
-     "shown_objects": 9,
+     "shown_objects": 11,
      "inventory": [
       [
-       "bedside table",
+       "bedside_table",
+       2
+      ],
+      [
+       "lamp",
        2
       ],
       [
@@ -3298,7 +3449,7 @@
        1
       ],
       [
-       "filing cabinet",
+       "filing_cabinet",
        1
       ],
       [
@@ -3306,11 +3457,11 @@
        1
       ],
       [
-       "sideboard cabinet",
+       "sideboard_cabinet",
        1
       ],
       [
-       "task chair",
+       "task_chair",
        1
       ],
       [
@@ -3318,18 +3469,19 @@
        1
       ],
       [
-       "writing desk",
+       "writing_desk",
        1
       ]
      ],
-     "scored_not_shown": 2
+     "protocol": "released",
+     "selected": "scenesmith_022__R00__released"
     },
     {
      "key": "holodeck",
      "name": "Holodeck",
-     "desc": "Gemma-4-31B · constraint search",
+     "desc": "Gemma-4-31B · door-aware floor solver · four runs",
      "glb": "assets/scenes/rooms/scene_22/holodeck.glb",
-     "glb_bytes": 5024588,
+     "glb_bytes": 2155020,
      "poster": "assets/img/rooms/scene_22/holodeck.webp",
      "poster_dark": "assets/img/rooms/scene_22/holodeck.dark.webp",
      "poster_size": [
@@ -3338,20 +3490,20 @@
      ],
      "metrics": {
       "objects": 8,
-      "lrs": 7.0,
+      "lrs": 10.0,
       "col": 0.0,
       "oob": 0.0,
       "fun": 50
      },
-     "shown_objects": 12,
+     "shown_objects": 10,
      "inventory": [
       [
-       "box",
-       4
+       "shelf",
+       2
       ],
       [
-       "cabinet",
-       3
+       "side_table",
+       2
       ],
       [
        "armchair",
@@ -3362,26 +3514,31 @@
        1
       ],
       [
-       "coffee table",
+       "cabinet",
        1
       ],
       [
-       "desk",
+       "chair",
        1
       ],
       [
-       "shelves",
+       "mirror",
+       1
+      ],
+      [
+       "table",
        1
       ]
      ],
-     "elevated_not_evaluated": 4
+     "protocol": "matched",
+     "selected": "scenesmith_022__R00__t3c_c00"
     },
     {
      "key": "layoutvlm",
      "name": "LayoutVLM",
-     "desc": "Gemma-4-31B · constraint program + optimisation",
+     "desc": "Gemma-4-31B · overlap-loss correction · four runs",
      "glb": "assets/scenes/rooms/scene_22/layoutvlm.glb",
-     "glb_bytes": 3179676,
+     "glb_bytes": 1310560,
      "poster": "assets/img/rooms/scene_22/layoutvlm.webp",
      "poster_dark": "assets/img/rooms/scene_22/layoutvlm.dark.webp",
      "poster_size": [
@@ -3389,36 +3546,28 @@
       480
      ],
      "metrics": {
-      "objects": 9,
-      "lrs": 5.0,
-      "col": 33.3,
+      "objects": 7,
+      "lrs": 9.0,
+      "col": 0.0,
       "oob": 0.0,
       "fun": 100
      },
-     "shown_objects": 9,
+     "shown_objects": 7,
      "inventory": [
       [
-       "nightstand",
+       "lamp",
        2
-      ],
-      [
-       "armchair",
-       1
       ],
       [
        "bed",
        1
       ],
       [
-       "bench",
+       "chair",
        1
       ],
       [
-       "curtains",
-       1
-      ],
-      [
-       "radiator",
+       "rug",
        1
       ],
       [
@@ -3426,18 +3575,19 @@
        1
       ],
       [
-       "tv",
+       "wardrobe",
        1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "matched",
+     "selected": "scenesmith_022__R00__t3c_c00"
     },
     {
      "key": "layoutgpt",
      "name": "LayoutGPT",
-     "desc": "Gemma-4-31B · zero-shot CSS layout",
+     "desc": "Gemma-4-31B · zero-shot CSS · four runs",
      "glb": "assets/scenes/rooms/scene_22/layoutgpt.glb",
-     "glb_bytes": 1615232,
+     "glb_bytes": 1648872,
      "poster": "assets/img/rooms/scene_22/layoutgpt.webp",
      "poster_dark": "assets/img/rooms/scene_22/layoutgpt.dark.webp",
      "poster_size": [
@@ -3445,36 +3595,28 @@
       480
      ],
      "metrics": {
-      "objects": 9,
-      "lrs": -3.0,
-      "col": 22.2,
-      "oob": 33.3,
+      "objects": 7,
+      "lrs": 6.914285714285713,
+      "col": 0.0,
+      "oob": 14.29,
       "fun": 100
      },
-     "shown_objects": 9,
+     "shown_objects": 7,
      "inventory": [
       [
-       "nightstand",
+       "lamp",
        2
-      ],
-      [
-       "armchair",
-       1
       ],
       [
        "bed",
        1
       ],
       [
-       "bench",
+       "chair",
        1
       ],
       [
-       "curtains",
-       1
-      ],
-      [
-       "radiator",
+       "rug",
        1
       ],
       [
@@ -3482,18 +3624,19 @@
        1
       ],
       [
-       "tv",
+       "wardrobe",
        1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "matched",
+     "selected": "scenesmith_022__R00__t3c_c00"
     },
     {
      "key": "diffuscene",
      "name": "DiffuScene",
      "desc": "3D-FRONT diffusion model",
      "glb": "assets/scenes/rooms/scene_22/diffuscene.glb",
-     "glb_bytes": 724740,
+     "glb_bytes": 1379468,
      "poster": "assets/img/rooms/scene_22/diffuscene.webp",
      "poster_dark": "assets/img/rooms/scene_22/diffuscene.dark.webp",
      "poster_size": [
@@ -3501,10 +3644,84 @@
       480
      ],
      "metrics": {
-      "objects": 5,
-      "lrs": -4.0,
-      "col": 83.3,
+      "objects": 4,
+      "lrs": -2.0,
+      "col": 33.33,
       "oob": 0.0,
+      "fun": 100
+     },
+     "shown_objects": 4,
+     "inventory": [
+      [
+       "desk",
+       1
+      ],
+      [
+       "double_bed",
+       1
+      ],
+      [
+       "tv_stand",
+       1
+      ],
+      [
+       "wardrobe",
+       1
+      ]
+     ],
+     "protocol": "native",
+     "selected": "scenesmith_022__R00__s01"
+    },
+    {
+     "key": "instructscene",
+     "name": "InstructScene",
+     "desc": "3D-FRONT graph diffusion",
+     "glb": "assets/scenes/rooms/scene_22/instructscene.glb",
+     "glb_bytes": 435160,
+     "poster": "assets/img/rooms/scene_22/instructscene.webp",
+     "poster_dark": "assets/img/rooms/scene_22/instructscene.dark.webp",
+     "poster_size": [
+      480,
+      480
+     ],
+     "metrics": {
+      "objects": 3,
+      "lrs": 6.0,
+      "col": 0.0,
+      "oob": 0.0,
+      "fun": 50
+     },
+     "shown_objects": 3,
+     "inventory": [
+      [
+       "table",
+       2
+      ],
+      [
+       "double_bed",
+       1
+      ]
+     ],
+     "protocol": "native",
+     "selected": "scenesmith_022__R00__s01"
+    },
+    {
+     "key": "atiss",
+     "name": "ATISS",
+     "desc": "3D-FRONT autoregressive transformer",
+     "glb": "assets/scenes/rooms/scene_22/atiss.glb",
+     "glb_bytes": 1312888,
+     "poster": "assets/img/rooms/scene_22/atiss.webp",
+     "poster_dark": "assets/img/rooms/scene_22/atiss.dark.webp",
+     "poster_size": [
+      480,
+      480
+     ],
+     "metrics": {
+      "objects": 6,
+      "lrs": 8.0,
+      "col": 0.0,
+      "oob": 14.29,
       "fun": 100
      },
      "shown_objects": 6,
@@ -3514,95 +3731,69 @@
        2
       ],
       [
-       "tv stand",
-       2
-      ],
-      [
-       "ceiling lamp",
+       "chair",
        1
       ],
       [
-       "double bed",
+       "double_bed",
        1
-      ]
-     ],
-     "elevated_not_evaluated": 1
-    },
-    {
-     "key": "instructscene",
-     "name": "InstructScene",
-     "desc": "3D-FRONT graph diffusion",
-     "glb": "assets/scenes/rooms/scene_22/instructscene.glb",
-     "glb_bytes": 435152,
-     "poster": "assets/img/rooms/scene_22/instructscene.webp",
-     "poster_dark": "assets/img/rooms/scene_22/instructscene.dark.webp",
-     "poster_size": [
-      480,
-      480
-     ],
-     "metrics": {
-      "objects": 3,
-      "lrs": 4.0,
-      "col": 0.0,
-      "oob": 0.0,
-      "fun": 50
-     },
-     "shown_objects": 4,
-     "inventory": [
+      ],
       [
        "table",
-       2
-      ],
-      [
-       "double bed",
        1
       ],
       [
-       "pendant lamp",
+       "tv_stand",
        1
       ]
      ],
-     "elevated_not_evaluated": 1
+     "protocol": "native",
+     "selected": "scenesmith_022__R00__s03"
     },
     {
-     "key": "atiss",
-     "name": "ATISS",
-     "desc": "3D-FRONT autoregressive transformer",
-     "glb": "assets/scenes/rooms/scene_22/atiss.glb",
-     "glb_bytes": 624764,
-     "poster": "assets/img/rooms/scene_22/atiss.webp",
-     "poster_dark": "assets/img/rooms/scene_22/atiss.dark.webp",
+     "key": "respace",
+     "name": "ReSpace",
+     "desc": "Qwen + Llama · native furniture planning",
      "poster_size": [
       480,
       480
      ],
+     "protocol": "native",
+     "selected": "scenesmith_022__R00__c00",
      "metrics": {
-      "objects": 3,
-      "lrs": 2.0,
+      "objects": 5,
+      "lrs": 10.0,
       "col": 0.0,
-      "oob": 25.0,
+      "oob": 0.0,
       "fun": 100
      },
-     "shown_objects": 4,
+     "shown_objects": 5,
      "inventory": [
       [
-       "cabinet",
+       "armchair",
        1
       ],
       [
-       "ceiling lamp",
+       "double_bed",
        1
       ],
       [
-       "double bed",
+       "floor_lamp",
        1
       ],
       [
        "nightstand",
        1
+      ],
+      [
+       "unknown_category",
+       1
       ]
      ],
-     "elevated_not_evaluated": 1
+     "glb_bytes": 1751528,
+     "glb": "assets/scenes/rooms/scene_22/respace.glb",
+     "poster": "assets/img/rooms/scene_22/respace.webp",
+     "poster_dark": "assets/img/rooms/scene_22/respace.dark.webp"
     }
    ]
   },
@@ -3686,7 +3877,7 @@
      "name": "SceneSmith",
      "desc": "GPT-5.2 · released agentic scenes",
      "glb": "assets/scenes/rooms/scene_24/scenesmith.glb",
-     "glb_bytes": 3402532,
+     "glb_bytes": 8278632,
      "poster": "assets/img/rooms/scene_24/scenesmith.webp",
      "poster_dark": "assets/img/rooms/scene_24/scenesmith.dark.webp",
      "poster_size": [
@@ -3700,8 +3891,12 @@
       "oob": 0.0,
       "fun": 100
      },
-     "shown_objects": 8,
+     "shown_objects": 11,
      "inventory": [
+      [
+       "plant",
+       2
+      ],
       [
        "bed",
        1
@@ -3719,6 +3914,10 @@
        1
       ],
       [
+       "lamp",
+       1
+      ],
+      [
        "nightstand",
        1
       ],
@@ -3727,7 +3926,7 @@
        1
       ],
       [
-       "task chair",
+       "task_chair",
        1
       ],
       [
@@ -3735,14 +3934,15 @@
        1
       ]
      ],
-     "scored_not_shown": 1
+     "protocol": "released",
+     "selected": "scenesmith_024__R00__released"
     },
     {
      "key": "holodeck",
      "name": "Holodeck",
-     "desc": "Gemma-4-31B · constraint search",
+     "desc": "Gemma-4-31B · door-aware floor solver · four runs",
      "glb": "assets/scenes/rooms/scene_24/holodeck.glb",
-     "glb_bytes": 950376,
+     "glb_bytes": 1912296,
      "poster": "assets/img/rooms/scene_24/holodeck.webp",
      "poster_dark": "assets/img/rooms/scene_24/holodeck.dark.webp",
      "poster_size": [
@@ -3751,46 +3951,43 @@
      ],
      "metrics": {
       "objects": 6,
-      "lrs": 8.0,
+      "lrs": 10.0,
       "col": 0.0,
       "oob": 0.0,
-      "fun": 50
+      "fun": 100
      },
-     "shown_objects": 8,
+     "shown_objects": 7,
      "inventory": [
       [
-       "SideTable",
+       "chair",
        2
       ],
       [
-       "coatrack",
+       "nightstand",
        2
       ],
       [
-       "Bed",
+       "bed",
        1
       ],
       [
-       "light",
+       "bookcase",
        1
       ],
       [
-       "stool",
-       1
-      ],
-      [
-       "table",
+       "frame",
        1
       ]
      ],
-     "elevated_not_evaluated": 2
+     "protocol": "matched",
+     "selected": "scenesmith_024__R00__t3c_c01"
     },
     {
      "key": "layoutvlm",
      "name": "LayoutVLM",
-     "desc": "Gemma-4-31B · constraint program + optimisation",
+     "desc": "Gemma-4-31B · overlap-loss correction · four runs",
      "glb": "assets/scenes/rooms/scene_24/layoutvlm.glb",
-     "glb_bytes": 1876520,
+     "glb_bytes": 2308860,
      "poster": "assets/img/rooms/scene_24/layoutvlm.webp",
      "poster_dark": "assets/img/rooms/scene_24/layoutvlm.dark.webp",
      "poster_size": [
@@ -3799,19 +3996,15 @@
      ],
      "metrics": {
       "objects": 9,
-      "lrs": 2.0,
-      "col": 33.3,
-      "oob": 33.3,
+      "lrs": 6.0,
+      "col": 0.0,
+      "oob": 0.0,
       "fun": 100
      },
      "shown_objects": 9,
      "inventory": [
       [
-       "nightstand",
-       2
-      ],
-      [
-       "shelf",
+       "chair",
        2
       ],
       [
@@ -3819,30 +4012,39 @@
        1
       ],
       [
-       "chair",
+       "bookcase",
        1
       ],
       [
-       "coffee table",
+       "lamp",
        1
       ],
       [
-       "curtains",
+       "nightstand",
+       1
+      ],
+      [
+       "rug",
        1
       ],
       [
        "table",
        1
+      ],
+      [
+       "wardrobe",
+       1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "matched",
+     "selected": "scenesmith_024__R00__t3c_c00"
     },
     {
      "key": "layoutgpt",
      "name": "LayoutGPT",
-     "desc": "Gemma-4-31B · zero-shot CSS layout",
+     "desc": "Gemma-4-31B · zero-shot CSS · four runs",
      "glb": "assets/scenes/rooms/scene_24/layoutgpt.glb",
-     "glb_bytes": 2017192,
+     "glb_bytes": 1818724,
      "poster": "assets/img/rooms/scene_24/layoutgpt.webp",
      "poster_dark": "assets/img/rooms/scene_24/layoutgpt.dark.webp",
      "poster_size": [
@@ -3850,20 +4052,16 @@
       480
      ],
      "metrics": {
-      "objects": 9,
-      "lrs": -10.0,
-      "col": 22.2,
-      "oob": 22.2,
+      "objects": 8,
+      "lrs": 6.0,
+      "col": 0.0,
+      "oob": 11.11,
       "fun": 100
      },
      "shown_objects": 9,
      "inventory": [
       [
-       "nightstand",
-       2
-      ],
-      [
-       "shelf",
+       "chair",
        2
       ],
       [
@@ -3871,30 +4069,39 @@
        1
       ],
       [
-       "chair",
+       "bookcase",
        1
       ],
       [
-       "coffee table",
+       "lamp",
        1
       ],
       [
-       "curtains",
+       "nightstand",
+       1
+      ],
+      [
+       "rug",
        1
       ],
       [
        "table",
        1
+      ],
+      [
+       "wardrobe",
+       1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "matched",
+     "selected": "scenesmith_024__R00__t3c_c00"
     },
     {
      "key": "diffuscene",
      "name": "DiffuScene",
      "desc": "3D-FRONT diffusion model",
      "glb": "assets/scenes/rooms/scene_24/diffuscene.glb",
-     "glb_bytes": 2022116,
+     "glb_bytes": 461952,
      "poster": "assets/img/rooms/scene_24/diffuscene.webp",
      "poster_dark": "assets/img/rooms/scene_24/diffuscene.dark.webp",
      "poster_size": [
@@ -3902,47 +4109,32 @@
       480
      ],
      "metrics": {
-      "objects": 10,
-      "lrs": -73.0,
-      "col": 36.4,
-      "oob": 81.8,
-      "fun": 0
+      "objects": 2,
+      "lrs": 5.409428571428571,
+      "col": 50.0,
+      "oob": 0.0,
+      "fun": 100
      },
-     "shown_objects": 11,
+     "shown_objects": 2,
      "inventory": [
       [
-       "wardrobe",
-       5
+       "double_bed",
+       1
       ],
       [
        "nightstand",
-       2
-      ],
-      [
-       "cabinet",
-       1
-      ],
-      [
-       "chair",
-       1
-      ],
-      [
-       "double bed",
-       1
-      ],
-      [
-       "pendant lamp",
        1
       ]
      ],
-     "elevated_not_evaluated": 1
+     "protocol": "native",
+     "selected": "scenesmith_024__R00__s03"
     },
     {
      "key": "instructscene",
      "name": "InstructScene",
      "desc": "3D-FRONT graph diffusion",
      "glb": "assets/scenes/rooms/scene_24/instructscene.glb",
-     "glb_bytes": 629240,
+     "glb_bytes": 629216,
      "poster": "assets/img/rooms/scene_24/instructscene.webp",
      "poster_dark": "assets/img/rooms/scene_24/instructscene.dark.webp",
      "poster_size": [
@@ -3951,34 +4143,31 @@
      ],
      "metrics": {
       "objects": 3,
-      "lrs": 5.0506,
-      "col": 50.0,
+      "lrs": 5.331714285714286,
+      "col": 0.0,
       "oob": 0.0,
       "fun": 100
      },
-     "shown_objects": 4,
+     "shown_objects": 3,
      "inventory": [
       [
        "nightstand",
        2
       ],
       [
-       "double bed",
-       1
-      ],
-      [
-       "pendant lamp",
+       "double_bed",
        1
       ]
      ],
-     "elevated_not_evaluated": 1
+     "protocol": "native",
+     "selected": "scenesmith_024__R00__s03"
     },
     {
      "key": "atiss",
      "name": "ATISS",
      "desc": "3D-FRONT autoregressive transformer",
      "glb": "assets/scenes/rooms/scene_24/atiss.glb",
-     "glb_bytes": 1223624,
+     "glb_bytes": 1305208,
      "poster": "assets/img/rooms/scene_24/atiss.webp",
      "poster_dark": "assets/img/rooms/scene_24/atiss.dark.webp",
      "poster_size": [
@@ -3986,14 +4175,18 @@
       480
      ],
      "metrics": {
-      "objects": 5,
-      "lrs": -15.0,
-      "col": 42.9,
-      "oob": 71.4,
-      "fun": 0
+      "objects": 8,
+      "lrs": 0.0,
+      "col": 36.36,
+      "oob": 18.18,
+      "fun": 100
      },
-     "shown_objects": 7,
+     "shown_objects": 8,
      "inventory": [
+      [
+       "wardrobe",
+       3
+      ],
       [
        "nightstand",
        2
@@ -4003,23 +4196,49 @@
        1
       ],
       [
-       "ceiling lamp",
+       "chair",
        1
       ],
       [
-       "double bed",
-       1
-      ],
-      [
-       "pendant lamp",
-       1
-      ],
-      [
-       "wardrobe",
+       "double_bed",
        1
       ]
      ],
-     "elevated_not_evaluated": 2
+     "protocol": "native",
+     "selected": "scenesmith_024__R00__s00"
+    },
+    {
+     "key": "respace",
+     "name": "ReSpace",
+     "desc": "Qwen + Llama · native furniture planning",
+     "poster_size": [
+      480,
+      480
+     ],
+     "protocol": "native",
+     "selected": "scenesmith_024__R00__c03",
+     "metrics": {
+      "objects": 2,
+      "lrs": 10.0,
+      "col": 0.0,
+      "oob": 0.0,
+      "fun": 100
+     },
+     "shown_objects": 2,
+     "inventory": [
+      [
+       "double_bed",
+       1
+      ],
+      [
+       "nightstand",
+       1
+      ]
+     ],
+     "glb_bytes": 1056568,
+     "glb": "assets/scenes/rooms/scene_24/respace.glb",
+     "poster": "assets/img/rooms/scene_24/respace.webp",
+     "poster_dark": "assets/img/rooms/scene_24/respace.dark.webp"
     }
    ]
   },
@@ -4118,7 +4337,7 @@
      "name": "SceneSmith",
      "desc": "GPT-5.2 · released agentic scenes",
      "glb": "assets/scenes/rooms/scene_20/scenesmith.glb",
-     "glb_bytes": 4976868,
+     "glb_bytes": 4976684,
      "poster": "assets/img/rooms/scene_20/scenesmith.webp",
      "poster_dark": "assets/img/rooms/scene_20/scenesmith.dark.webp",
      "poster_size": [
@@ -4147,15 +4366,15 @@
        1
       ],
       [
-       "floor lamp",
+       "floor_lamp",
        1
       ],
       [
-       "toy box",
+       "toy_box",
        1
       ],
       [
-       "tv console",
+       "tv_console",
        1
       ],
       [
@@ -4163,14 +4382,15 @@
        1
       ]
      ],
-     "scored_not_shown": 0
+     "protocol": "released",
+     "selected": "scenesmith_020__R00__released"
     },
     {
      "key": "holodeck",
      "name": "Holodeck",
-     "desc": "Gemma-4-31B · constraint search",
+     "desc": "Gemma-4-31B · door-aware floor solver · four runs",
      "glb": "assets/scenes/rooms/scene_20/holodeck.glb",
-     "glb_bytes": 1239476,
+     "glb_bytes": 1099464,
      "poster": "assets/img/rooms/scene_20/holodeck.webp",
      "poster_dark": "assets/img/rooms/scene_20/holodeck.dark.webp",
      "poster_size": [
@@ -4178,76 +4398,24 @@
       480
      ],
      "metrics": {
-      "objects": 5,
-      "lrs": 10.0,
+      "objects": 8,
+      "lrs": 9.0,
       "col": 0.0,
       "oob": 0.0,
-      "fun": 50
-     },
-     "shown_objects": 7,
-     "inventory": [
-      [
-       "SideTable",
-       2
-      ],
-      [
-       "ToiletPaperHanger",
-       1
-      ],
-      [
-       "bed",
-       1
-      ],
-      [
-       "cabinet",
-       1
-      ],
-      [
-       "desk",
-       1
-      ],
-      [
-       "painting",
-       1
-      ]
-     ],
-     "elevated_not_evaluated": 2
-    },
-    {
-     "key": "layoutvlm",
-     "name": "LayoutVLM",
-     "desc": "Gemma-4-31B · constraint program + optimisation",
-     "glb": "assets/scenes/rooms/scene_20/layoutvlm.glb",
-     "glb_bytes": 1652452,
-     "poster": "assets/img/rooms/scene_20/layoutvlm.webp",
-     "poster_dark": "assets/img/rooms/scene_20/layoutvlm.dark.webp",
-     "poster_size": [
-      480,
-      480
-     ],
-     "metrics": {
-      "objects": 7,
-      "lrs": 1.0,
-      "col": 42.9,
-      "oob": 28.6,
       "fun": 100
      },
-     "shown_objects": 7,
+     "shown_objects": 8,
      "inventory": [
       [
        "nightstand",
        2
       ],
       [
+       "pouf",
+       2
+      ],
+      [
        "bed",
-       1
-      ],
-      [
-       "curtains",
-       1
-      ],
-      [
-       "dressing table",
        1
       ],
       [
@@ -4255,18 +4423,72 @@
        1
       ],
       [
-       "tv stand",
+       "tv_stand",
+       1
+      ],
+      [
+       "wardrobe",
        1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "matched",
+     "selected": "scenesmith_020__R00__t3c_c00"
+    },
+    {
+     "key": "layoutvlm",
+     "name": "LayoutVLM",
+     "desc": "Gemma-4-31B · overlap-loss correction · four runs",
+     "glb": "assets/scenes/rooms/scene_20/layoutvlm.glb",
+     "glb_bytes": 1112844,
+     "poster": "assets/img/rooms/scene_20/layoutvlm.webp",
+     "poster_dark": "assets/img/rooms/scene_20/layoutvlm.dark.webp",
+     "poster_size": [
+      480,
+      480
+     ],
+     "metrics": {
+      "objects": 8,
+      "lrs": 5.0,
+      "col": 0.0,
+      "oob": 12.5,
+      "fun": 100
+     },
+     "shown_objects": 8,
+     "inventory": [
+      [
+       "nightstand",
+       2
+      ],
+      [
+       "pouf",
+       2
+      ],
+      [
+       "bed",
+       1
+      ],
+      [
+       "floor_lamp",
+       1
+      ],
+      [
+       "tv_stand",
+       1
+      ],
+      [
+       "wardrobe",
+       1
+      ]
+     ],
+     "protocol": "matched",
+     "selected": "scenesmith_020__R00__t3c_c01"
     },
     {
      "key": "layoutgpt",
      "name": "LayoutGPT",
-     "desc": "Gemma-4-31B · zero-shot CSS layout",
+     "desc": "Gemma-4-31B · zero-shot CSS · four runs",
      "glb": "assets/scenes/rooms/scene_20/layoutgpt.glb",
-     "glb_bytes": 1486244,
+     "glb_bytes": 1166968,
      "poster": "assets/img/rooms/scene_20/layoutgpt.webp",
      "poster_dark": "assets/img/rooms/scene_20/layoutgpt.dark.webp",
      "poster_size": [
@@ -4275,15 +4497,19 @@
      ],
      "metrics": {
       "objects": 7,
-      "lrs": -1.0,
-      "col": 28.6,
-      "oob": 14.3,
-      "fun": 100
+      "lrs": 6.0,
+      "col": 0.0,
+      "oob": 0.0,
+      "fun": 50
      },
-     "shown_objects": 7,
+     "shown_objects": 8,
      "inventory": [
       [
        "nightstand",
+       2
+      ],
+      [
+       "pouf",
        2
       ],
       [
@@ -4291,63 +4517,11 @@
        1
       ],
       [
-       "curtains",
+       "floor_lamp",
        1
       ],
       [
-       "dressing table",
-       1
-      ],
-      [
-       "tv",
-       1
-      ],
-      [
-       "tv stand",
-       1
-      ]
-     ],
-     "elevated_not_evaluated": 0
-    },
-    {
-     "key": "diffuscene",
-     "name": "DiffuScene",
-     "desc": "3D-FRONT diffusion model",
-     "glb": "assets/scenes/rooms/scene_20/diffuscene.glb",
-     "glb_bytes": 716748,
-     "poster": "assets/img/rooms/scene_20/diffuscene.webp",
-     "poster_dark": "assets/img/rooms/scene_20/diffuscene.dark.webp",
-     "poster_size": [
-      480,
-      480
-     ],
-     "metrics": {
-      "objects": 6,
-      "lrs": -8.7411,
-      "col": 0.0,
-      "oob": 42.9,
-      "fun": 100
-     },
-     "shown_objects": 7,
-     "inventory": [
-      [
-       "nightstand",
-       2
-      ],
-      [
-       "desk",
-       1
-      ],
-      [
-       "double bed",
-       1
-      ],
-      [
-       "pendant lamp",
-       1
-      ],
-      [
-       "table",
+       "tv_stand",
        1
       ],
       [
@@ -4355,14 +4529,56 @@
        1
       ]
      ],
-     "elevated_not_evaluated": 1
+     "protocol": "matched",
+     "selected": "scenesmith_020__R00__t3c_c03"
+    },
+    {
+     "key": "diffuscene",
+     "name": "DiffuScene",
+     "desc": "3D-FRONT diffusion model",
+     "glb": "assets/scenes/rooms/scene_20/diffuscene.glb",
+     "glb_bytes": 1886164,
+     "poster": "assets/img/rooms/scene_20/diffuscene.webp",
+     "poster_dark": "assets/img/rooms/scene_20/diffuscene.dark.webp",
+     "poster_size": [
+      480,
+      480
+     ],
+     "metrics": {
+      "objects": 4,
+      "lrs": -5.0,
+      "col": 50.0,
+      "oob": 25.0,
+      "fun": 50
+     },
+     "shown_objects": 4,
+     "inventory": [
+      [
+       "nightstand",
+       1
+      ],
+      [
+       "single_bed",
+       1
+      ],
+      [
+       "tv_stand",
+       1
+      ],
+      [
+       "wardrobe",
+       1
+      ]
+     ],
+     "protocol": "native",
+     "selected": "scenesmith_020__R00__s03"
     },
     {
      "key": "instructscene",
      "name": "InstructScene",
      "desc": "3D-FRONT graph diffusion",
      "glb": "assets/scenes/rooms/scene_20/instructscene.glb",
-     "glb_bytes": 727868,
+     "glb_bytes": 727804,
      "poster": "assets/img/rooms/scene_20/instructscene.webp",
      "poster_dark": "assets/img/rooms/scene_20/instructscene.dark.webp",
      "poster_size": [
@@ -4371,23 +4587,19 @@
      ],
      "metrics": {
       "objects": 4,
-      "lrs": -3.2297,
+      "lrs": -3.0,
       "col": 60.0,
       "oob": 0.0,
       "fun": 100
      },
-     "shown_objects": 5,
+     "shown_objects": 4,
      "inventory": [
       [
        "nightstand",
        2
       ],
       [
-       "double bed",
-       1
-      ],
-      [
-       "pendant lamp",
+       "double_bed",
        1
       ],
       [
@@ -4395,14 +4607,15 @@
        1
       ]
      ],
-     "elevated_not_evaluated": 1
+     "protocol": "native",
+     "selected": "scenesmith_020__R00__s01"
     },
     {
      "key": "atiss",
      "name": "ATISS",
      "desc": "3D-FRONT autoregressive transformer",
      "glb": "assets/scenes/rooms/scene_20/atiss.glb",
-     "glb_bytes": 572864,
+     "glb_bytes": 619284,
      "poster": "assets/img/rooms/scene_20/atiss.webp",
      "poster_dark": "assets/img/rooms/scene_20/atiss.dark.webp",
      "poster_size": [
@@ -4413,25 +4626,59 @@
       "objects": 3,
       "lrs": 6.0,
       "col": 75.0,
-      "oob": 25.0,
+      "oob": 0.0,
       "fun": 100
      },
-     "shown_objects": 4,
+     "shown_objects": 3,
      "inventory": [
       [
        "nightstand",
        2
       ],
       [
-       "double bed",
-       1
-      ],
-      [
-       "pendant lamp",
+       "double_bed",
        1
       ]
      ],
-     "elevated_not_evaluated": 1
+     "protocol": "native",
+     "selected": "scenesmith_020__R00__s01"
+    },
+    {
+     "key": "respace",
+     "name": "ReSpace",
+     "desc": "Qwen + Llama · native furniture planning",
+     "poster_size": [
+      480,
+      480
+     ],
+     "protocol": "native",
+     "selected": "scenesmith_020__R00__c01",
+     "metrics": {
+      "objects": 3,
+      "lrs": 10.0,
+      "col": 66.67,
+      "oob": 0.0,
+      "fun": 100
+     },
+     "shown_objects": 3,
+     "inventory": [
+      [
+       "double_bed",
+       1
+      ],
+      [
+       "nightstand",
+       1
+      ],
+      [
+       "unknown_category",
+       1
+      ]
+     ],
+     "glb_bytes": 661852,
+     "glb": "assets/scenes/rooms/scene_20/respace.glb",
+     "poster": "assets/img/rooms/scene_20/respace.webp",
+     "poster_dark": "assets/img/rooms/scene_20/respace.dark.webp"
     }
    ]
   },
@@ -4522,7 +4769,7 @@
      "name": "SceneSmith",
      "desc": "GPT-5.2 · released agentic scenes",
      "glb": "assets/scenes/rooms/scene_64/scenesmith.glb",
-     "glb_bytes": 3651800,
+     "glb_bytes": 4661812,
      "poster": "assets/img/rooms/scene_64/scenesmith.webp",
      "poster_dark": "assets/img/rooms/scene_64/scenesmith.dark.webp",
      "poster_size": [
@@ -4536,10 +4783,10 @@
       "oob": 0.0,
       "fun": 100
      },
-     "shown_objects": 7,
+     "shown_objects": 9,
      "inventory": [
       [
-       "bedside table",
+       "bedside_table",
        2
       ],
       [
@@ -4547,11 +4794,19 @@
        1
       ],
       [
-       "desk chair",
+       "desk_chair",
        1
       ],
       [
-       "storage basket",
+       "lamp",
+       1
+      ],
+      [
+       "shelf",
+       1
+      ],
+      [
+       "storage_basket",
        1
       ],
       [
@@ -4559,18 +4814,19 @@
        1
       ],
       [
-       "writing desk",
+       "writing_desk",
        1
       ]
      ],
-     "scored_not_shown": 1
+     "protocol": "released",
+     "selected": "scenesmith_064__R00__released"
     },
     {
      "key": "holodeck",
      "name": "Holodeck",
-     "desc": "Gemma-4-31B · constraint search",
+     "desc": "Gemma-4-31B · door-aware floor solver · four runs",
      "glb": "assets/scenes/rooms/scene_64/holodeck.glb",
-     "glb_bytes": 2630208,
+     "glb_bytes": 2049740,
      "poster": "assets/img/rooms/scene_64/holodeck.webp",
      "poster_dark": "assets/img/rooms/scene_64/holodeck.dark.webp",
      "poster_size": [
@@ -4578,28 +4834,28 @@
       480
      ],
      "metrics": {
-      "objects": 10,
-      "lrs": 6.0,
+      "objects": 8,
+      "lrs": 10.0,
       "col": 0.0,
       "oob": 0.0,
       "fun": 50
      },
-     "shown_objects": 10,
+     "shown_objects": 12,
      "inventory": [
       [
-       "cabinet",
+       "chair",
        2
       ],
       [
-       "shelves",
+       "painting",
        2
       ],
       [
-       "Dresser",
-       1
+       "side_table",
+       2
       ],
       [
-       "armchair",
+       "Painting",
        1
       ],
       [
@@ -4607,26 +4863,31 @@
        1
       ],
       [
-       "desk",
+       "bookcase",
+       1
+      ],
+      [
+       "cabinet",
+       1
+      ],
+      [
+       "picture",
        1
       ],
       [
        "table",
        1
-      ],
-      [
-       "towel rack",
-       1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "matched",
+     "selected": "scenesmith_064__R00__t3c_c00"
     },
     {
      "key": "layoutvlm",
      "name": "LayoutVLM",
-     "desc": "Gemma-4-31B · constraint program + optimisation",
+     "desc": "Gemma-4-31B · overlap-loss correction · four runs",
      "glb": "assets/scenes/rooms/scene_64/layoutvlm.glb",
-     "glb_bytes": 988684,
+     "glb_bytes": 1077576,
      "poster": "assets/img/rooms/scene_64/layoutvlm.webp",
      "poster_dark": "assets/img/rooms/scene_64/layoutvlm.dark.webp",
      "poster_size": [
@@ -4635,23 +4896,27 @@
      ],
      "metrics": {
       "objects": 5,
-      "lrs": 0.0,
-      "col": 60.0,
-      "oob": 40.0,
+      "lrs": 9.0,
+      "col": 0.0,
+      "oob": 0.0,
       "fun": 100
      },
      "shown_objects": 5,
      "inventory": [
       [
-       "nightstand",
-       2
-      ],
-      [
        "bed",
        1
       ],
       [
-       "radiator",
+       "chair",
+       1
+      ],
+      [
+       "lamp",
+       1
+      ],
+      [
+       "table",
        1
       ],
       [
@@ -4659,14 +4924,15 @@
        1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "matched",
+     "selected": "scenesmith_064__R00__t3c_c00"
     },
     {
      "key": "layoutgpt",
      "name": "LayoutGPT",
-     "desc": "Gemma-4-31B · zero-shot CSS layout",
+     "desc": "Gemma-4-31B · zero-shot CSS · four runs",
      "glb": "assets/scenes/rooms/scene_64/layoutgpt.glb",
-     "glb_bytes": 1263952,
+     "glb_bytes": 1342856,
      "poster": "assets/img/rooms/scene_64/layoutgpt.webp",
      "poster_dark": "assets/img/rooms/scene_64/layoutgpt.dark.webp",
      "poster_size": [
@@ -4675,9 +4941,54 @@
      ],
      "metrics": {
       "objects": 5,
-      "lrs": -9.0,
-      "col": 40.0,
-      "oob": 20.0,
+      "lrs": 5.428571428571429,
+      "col": 0.0,
+      "oob": 0.0,
+      "fun": 100
+     },
+     "shown_objects": 5,
+     "inventory": [
+      [
+       "bed",
+       1
+      ],
+      [
+       "chair",
+       1
+      ],
+      [
+       "lamp",
+       1
+      ],
+      [
+       "table",
+       1
+      ],
+      [
+       "wardrobe",
+       1
+      ]
+     ],
+     "protocol": "matched",
+     "selected": "scenesmith_064__R00__t3c_c00"
+    },
+    {
+     "key": "diffuscene",
+     "name": "DiffuScene",
+     "desc": "3D-FRONT diffusion model",
+     "glb": "assets/scenes/rooms/scene_64/diffuscene.glb",
+     "glb_bytes": 1623808,
+     "poster": "assets/img/rooms/scene_64/diffuscene.webp",
+     "poster_dark": "assets/img/rooms/scene_64/diffuscene.dark.webp",
+     "poster_size": [
+      480,
+      480
+     ],
+     "metrics": {
+      "objects": 5,
+      "lrs": 1.8559999999999999,
+      "col": 0.0,
+      "oob": 0.0,
       "fun": 100
      },
      "shown_objects": 5,
@@ -4687,11 +4998,11 @@
        2
       ],
       [
-       "bed",
+       "double_bed",
        1
       ],
       [
-       "radiator",
+       "shelf",
        1
       ],
       [
@@ -4699,58 +5010,15 @@
        1
       ]
      ],
-     "elevated_not_evaluated": 0
-    },
-    {
-     "key": "diffuscene",
-     "name": "DiffuScene",
-     "desc": "3D-FRONT diffusion model",
-     "glb": "assets/scenes/rooms/scene_64/diffuscene.glb",
-     "glb_bytes": 1531820,
-     "poster": "assets/img/rooms/scene_64/diffuscene.webp",
-     "poster_dark": "assets/img/rooms/scene_64/diffuscene.dark.webp",
-     "poster_size": [
-      480,
-      480
-     ],
-     "metrics": {
-      "objects": 5,
-      "lrs": -5.9077,
-      "col": 62.5,
-      "oob": 0.0,
-      "fun": 100
-     },
-     "shown_objects": 8,
-     "inventory": [
-      [
-       "pendant lamp",
-       2
-      ],
-      [
-       "table",
-       2
-      ],
-      [
-       "wardrobe",
-       2
-      ],
-      [
-       "ceiling lamp",
-       1
-      ],
-      [
-       "double bed",
-       1
-      ]
-     ],
-     "elevated_not_evaluated": 3
+     "protocol": "native",
+     "selected": "scenesmith_064__R00__s01"
     },
     {
      "key": "instructscene",
      "name": "InstructScene",
      "desc": "3D-FRONT graph diffusion",
      "glb": "assets/scenes/rooms/scene_64/instructscene.glb",
-     "glb_bytes": 1857868,
+     "glb_bytes": 1857860,
      "poster": "assets/img/rooms/scene_64/instructscene.webp",
      "poster_dark": "assets/img/rooms/scene_64/instructscene.dark.webp",
      "poster_size": [
@@ -4759,23 +5027,19 @@
      ],
      "metrics": {
       "objects": 3,
-      "lrs": -11.0,
-      "col": 75.0,
-      "oob": 25.0,
+      "lrs": -8.0,
+      "col": 60.0,
+      "oob": 0.0,
       "fun": 100
      },
-     "shown_objects": 4,
+     "shown_objects": 3,
      "inventory": [
       [
        "bookshelf",
        1
       ],
       [
-       "double bed",
-       1
-      ],
-      [
-       "pendant lamp",
+       "double_bed",
        1
       ],
       [
@@ -4783,14 +5047,15 @@
        1
       ]
      ],
-     "elevated_not_evaluated": 1
+     "protocol": "native",
+     "selected": "scenesmith_064__R00__s02"
     },
     {
      "key": "atiss",
      "name": "ATISS",
      "desc": "3D-FRONT autoregressive transformer",
      "glb": "assets/scenes/rooms/scene_64/atiss.glb",
-     "glb_bytes": 995936,
+     "glb_bytes": 1280672,
      "poster": "assets/img/rooms/scene_64/atiss.webp",
      "poster_dark": "assets/img/rooms/scene_64/atiss.dark.webp",
      "poster_size": [
@@ -4799,27 +5064,23 @@
      ],
      "metrics": {
       "objects": 5,
-      "lrs": -1.12,
-      "col": 33.3,
-      "oob": 16.7,
+      "lrs": 9.0,
+      "col": 0.0,
+      "oob": 0.0,
       "fun": 100
      },
-     "shown_objects": 6,
+     "shown_objects": 5,
      "inventory": [
       [
        "nightstand",
        2
       ],
       [
-       "cabinet",
+       "double_bed",
        1
       ],
       [
-       "double bed",
-       1
-      ],
-      [
-       "pendant lamp",
+       "shelf",
        1
       ],
       [
@@ -4827,7 +5088,61 @@
        1
       ]
      ],
-     "elevated_not_evaluated": 1
+     "protocol": "native",
+     "selected": "scenesmith_064__R00__s00"
+    },
+    {
+     "key": "respace",
+     "name": "ReSpace",
+     "desc": "Qwen + Llama · native furniture planning",
+     "poster_size": [
+      480,
+      480
+     ],
+     "protocol": "native",
+     "selected": "scenesmith_064__R00__c02",
+     "metrics": {
+      "objects": 7,
+      "lrs": 8.0,
+      "col": 0.0,
+      "oob": 14.29,
+      "fun": 100
+     },
+     "shown_objects": 7,
+     "inventory": [
+      [
+       "chair",
+       1
+      ],
+      [
+       "coffee_table",
+       1
+      ],
+      [
+       "double_bed",
+       1
+      ],
+      [
+       "nightstand",
+       1
+      ],
+      [
+       "stool",
+       1
+      ],
+      [
+       "unknown_category",
+       1
+      ],
+      [
+       "wardrobe",
+       1
+      ]
+     ],
+     "glb_bytes": 1664724,
+     "glb": "assets/scenes/rooms/scene_64/respace.glb",
+     "poster": "assets/img/rooms/scene_64/respace.webp",
+     "poster_dark": "assets/img/rooms/scene_64/respace.dark.webp"
     }
    ]
   },
@@ -4910,7 +5225,7 @@
      "name": "SceneSmith",
      "desc": "GPT-5.2 · released agentic scenes",
      "glb": "assets/scenes/rooms/scene_0/scenesmith.glb",
-     "glb_bytes": 3619992,
+     "glb_bytes": 3714188,
      "poster": "assets/img/rooms/scene_0/scenesmith.webp",
      "poster_dark": "assets/img/rooms/scene_0/scenesmith.dark.webp",
      "poster_size": [
@@ -4924,7 +5239,7 @@
       "oob": 0.0,
       "fun": 100
      },
-     "shown_objects": 6,
+     "shown_objects": 7,
      "inventory": [
       [
        "nightstand",
@@ -4935,7 +5250,7 @@
        1
       ],
       [
-       "bedroom bench",
+       "bedroom_bench",
        1
       ],
       [
@@ -4943,18 +5258,23 @@
        1
       ],
       [
+       "shelf",
+       1
+      ],
+      [
        "wardrobe",
        1
       ]
      ],
-     "scored_not_shown": 1
+     "protocol": "released",
+     "selected": "scenesmith_000__R00__released"
     },
     {
      "key": "holodeck",
      "name": "Holodeck",
-     "desc": "Gemma-4-31B · constraint search",
+     "desc": "Gemma-4-31B · door-aware floor solver · four runs",
      "glb": "assets/scenes/rooms/scene_0/holodeck.glb",
-     "glb_bytes": 2653888,
+     "glb_bytes": 1869820,
      "poster": "assets/img/rooms/scene_0/holodeck.webp",
      "poster_dark": "assets/img/rooms/scene_0/holodeck.dark.webp",
      "poster_size": [
@@ -4962,59 +5282,48 @@
       480
      ],
      "metrics": {
-      "objects": 8,
-      "lrs": 6.0,
+      "objects": 6,
+      "lrs": 10.0,
       "col": 0.0,
       "oob": 0.0,
-      "fun": 50
+      "fun": 100
      },
-     "shown_objects": 12,
+     "shown_objects": 7,
      "inventory": [
       [
-       "box",
+       "nightstand",
        2
-      ],
-      [
-       "cabinet",
-       2
-      ],
-      [
-       "table",
-       2
-      ],
-      [
-       "Painting",
-       1
-      ],
-      [
-       "armchair",
-       1
       ],
       [
        "bed",
        1
       ],
       [
-       "dresser",
+       "chair",
        1
       ],
       [
-       "painting",
+       "poster",
        1
       ],
       [
-       "shelves",
+       "shelf",
+       1
+      ],
+      [
+       "table",
        1
       ]
      ],
-     "elevated_not_evaluated": 4
+     "protocol": "matched",
+     "selected": "scenesmith_000__R00__t3c_c02"
     },
     {
      "key": "layoutvlm",
      "name": "LayoutVLM",
-     "desc": "Gemma-4-31B · constraint program + optimisation",
+     "desc": "Gemma-4-31B · overlap-loss correction · four runs",
      "glb": "assets/scenes/rooms/scene_0/layoutvlm.glb",
-     "glb_bytes": 1687320,
+     "glb_bytes": 1518464,
      "poster": "assets/img/rooms/scene_0/layoutvlm.webp",
      "poster_dark": "assets/img/rooms/scene_0/layoutvlm.dark.webp",
      "poster_size": [
@@ -5023,9 +5332,9 @@
      ],
      "metrics": {
       "objects": 7,
-      "lrs": 10.0,
+      "lrs": 6.0,
       "col": 0.0,
-      "oob": 71.4,
+      "oob": 0.0,
       "fun": 100
      },
      "shown_objects": 7,
@@ -5035,11 +5344,11 @@
        2
       ],
       [
-       "armchair",
+       "bed",
        1
       ],
       [
-       "bed",
+       "chair",
        1
       ],
       [
@@ -5047,22 +5356,23 @@
        1
       ],
       [
-       "tv",
+       "shelf",
        1
       ],
       [
-       "tv stand",
+       "wardrobe",
        1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "matched",
+     "selected": "scenesmith_000__R00__t3c_c03"
     },
     {
      "key": "layoutgpt",
      "name": "LayoutGPT",
-     "desc": "Gemma-4-31B · zero-shot CSS layout",
+     "desc": "Gemma-4-31B · zero-shot CSS · four runs",
      "glb": "assets/scenes/rooms/scene_0/layoutgpt.glb",
-     "glb_bytes": 1361204,
+     "glb_bytes": 1779024,
      "poster": "assets/img/rooms/scene_0/layoutgpt.webp",
      "poster_dark": "assets/img/rooms/scene_0/layoutgpt.dark.webp",
      "poster_size": [
@@ -5071,9 +5381,9 @@
      ],
      "metrics": {
       "objects": 7,
-      "lrs": 2.0,
-      "col": 28.6,
-      "oob": 14.3,
+      "lrs": 2.1714285714285753,
+      "col": 28.57,
+      "oob": 0.0,
       "fun": 100
      },
      "shown_objects": 7,
@@ -5083,11 +5393,11 @@
        2
       ],
       [
-       "armchair",
+       "bed",
        1
       ],
       [
-       "bed",
+       "chair",
        1
       ],
       [
@@ -5095,22 +5405,23 @@
        1
       ],
       [
-       "tv",
+       "shelf",
        1
       ],
       [
-       "tv stand",
+       "wardrobe",
        1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "matched",
+     "selected": "scenesmith_000__R00__t3c_c03"
     },
     {
      "key": "diffuscene",
      "name": "DiffuScene",
      "desc": "3D-FRONT diffusion model",
      "glb": "assets/scenes/rooms/scene_0/diffuscene.glb",
-     "glb_bytes": 1458076,
+     "glb_bytes": 1822032,
      "poster": "assets/img/rooms/scene_0/diffuscene.webp",
      "poster_dark": "assets/img/rooms/scene_0/diffuscene.dark.webp",
      "poster_size": [
@@ -5118,43 +5429,48 @@
       480
      ],
      "metrics": {
-      "objects": 5,
-      "lrs": -0.3537,
-      "col": 50.0,
-      "oob": 0.0,
+      "objects": 10,
+      "lrs": 3.0,
+      "col": 40.0,
+      "oob": 10.0,
       "fun": 100
      },
-     "shown_objects": 6,
+     "shown_objects": 10,
      "inventory": [
+      [
+       "stool",
+       3
+      ],
       [
        "nightstand",
        2
       ],
       [
-       "armchair",
+       "wardrobe",
+       2
+      ],
+      [
+       "cabinet",
        1
       ],
       [
-       "double bed",
+       "double_bed",
        1
       ],
       [
-       "pendant lamp",
-       1
-      ],
-      [
-       "shelf",
+       "dressing_table",
        1
       ]
      ],
-     "elevated_not_evaluated": 1
+     "protocol": "native",
+     "selected": "scenesmith_000__R00__s03"
     },
     {
      "key": "instructscene",
      "name": "InstructScene",
      "desc": "3D-FRONT graph diffusion",
      "glb": "assets/scenes/rooms/scene_0/instructscene.glb",
-     "glb_bytes": 1273172,
+     "glb_bytes": 900352,
      "poster": "assets/img/rooms/scene_0/instructscene.webp",
      "poster_dark": "assets/img/rooms/scene_0/instructscene.dark.webp",
      "poster_size": [
@@ -5162,20 +5478,24 @@
       480
      ],
      "metrics": {
-      "objects": 3,
-      "lrs": 0.5943,
-      "col": 66.7,
+      "objects": 4,
+      "lrs": 7.325428571428571,
+      "col": 28.57,
       "oob": 0.0,
       "fun": 100
      },
-     "shown_objects": 3,
+     "shown_objects": 4,
      "inventory": [
       [
-       "double bed",
+       "double_bed",
        1
       ],
       [
-       "nightstand",
+       "table",
+       1
+      ],
+      [
+       "tv_stand",
        1
       ],
       [
@@ -5183,14 +5503,15 @@
        1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "native",
+     "selected": "scenesmith_000__R00__s02"
     },
     {
      "key": "atiss",
      "name": "ATISS",
      "desc": "3D-FRONT autoregressive transformer",
      "glb": "assets/scenes/rooms/scene_0/atiss.glb",
-     "glb_bytes": 1498232,
+     "glb_bytes": 700108,
      "poster": "assets/img/rooms/scene_0/atiss.webp",
      "poster_dark": "assets/img/rooms/scene_0/atiss.dark.webp",
      "poster_size": [
@@ -5198,36 +5519,78 @@
       480
      ],
      "metrics": {
-      "objects": 5,
-      "lrs": -5.0,
-      "col": 50.0,
-      "oob": 50.0,
-      "fun": 100
+      "objects": 4,
+      "lrs": 6.0,
+      "col": 60.0,
+      "oob": 40.0,
+      "fun": 50
      },
-     "shown_objects": 6,
+     "shown_objects": 4,
      "inventory": [
       [
        "nightstand",
        2
       ],
       [
+       "double_bed",
+       1
+      ],
+      [
+       "tv_stand",
+       1
+      ]
+     ],
+     "protocol": "native",
+     "selected": "scenesmith_000__R00__s00"
+    },
+    {
+     "key": "respace",
+     "name": "ReSpace",
+     "desc": "Qwen + Llama · native furniture planning",
+     "poster_size": [
+      480,
+      480
+     ],
+     "protocol": "native",
+     "selected": "scenesmith_000__R00__c01",
+     "metrics": {
+      "objects": 6,
+      "lrs": 10.0,
+      "col": 0.0,
+      "oob": 14.29,
+      "fun": 50
+     },
+     "shown_objects": 6,
+     "inventory": [
+      [
        "bookshelf",
        1
       ],
       [
-       "double bed",
+       "chair",
        1
       ],
       [
-       "pendant lamp",
+       "double_bed",
        1
       ],
       [
-       "wardrobe",
+       "dressing_table",
+       1
+      ],
+      [
+       "nightstand",
+       1
+      ],
+      [
+       "tv_stand",
        1
       ]
      ],
-     "elevated_not_evaluated": 1
+     "glb_bytes": 1699152,
+     "glb": "assets/scenes/rooms/scene_0/respace.glb",
+     "poster": "assets/img/rooms/scene_0/respace.webp",
+     "poster_dark": "assets/img/rooms/scene_0/respace.dark.webp"
     }
    ]
   },
@@ -5323,7 +5686,7 @@
      "name": "SceneSmith",
      "desc": "GPT-5.2 · released agentic scenes",
      "glb": "assets/scenes/rooms/scene_73/scenesmith.glb",
-     "glb_bytes": 21406456,
+     "glb_bytes": 21406300,
      "poster": "assets/img/rooms/scene_73/scenesmith.webp",
      "poster_dark": "assets/img/rooms/scene_73/scenesmith.dark.webp",
      "poster_size": [
@@ -5340,19 +5703,19 @@
      "shown_objects": 11,
      "inventory": [
       [
-       "bar stool",
+       "bar_stool",
        4
       ],
       [
-       "base cabinet",
+       "base_cabinet",
        4
       ],
       [
-       "bar height table",
+       "bar_height_table",
        1
       ],
       [
-       "pantry shelving unit",
+       "pantry_shelving_unit",
        1
       ],
       [
@@ -5360,14 +5723,15 @@
        1
       ]
      ],
-     "scored_not_shown": 0
+     "protocol": "released",
+     "selected": "scenesmith_073__R00__released"
     },
     {
      "key": "holodeck",
      "name": "Holodeck",
-     "desc": "Gemma-4-31B · constraint search",
+     "desc": "Gemma-4-31B · door-aware floor solver · four runs",
      "glb": "assets/scenes/rooms/scene_73/holodeck.glb",
-     "glb_bytes": 1086368,
+     "glb_bytes": 1877708,
      "poster": "assets/img/rooms/scene_73/holodeck.webp",
      "poster_dark": "assets/img/rooms/scene_73/holodeck.dark.webp",
      "poster_size": [
@@ -5375,47 +5739,48 @@
       480
      ],
      "metrics": {
-      "objects": 8,
-      "lrs": 1.08,
+      "objects": 11,
+      "lrs": 3.0,
       "col": 0.0,
       "oob": 0.0,
       "fun": 33
      },
-     "shown_objects": 10,
+     "shown_objects": 14,
      "inventory": [
       [
-       "highchair",
+       "cabinet",
        4
       ],
       [
-       "shelves",
-       2
+       "chair",
+       4
       ],
       [
-       "CounterTop",
+       "shelf",
+       3
+      ],
+      [
+       "bar_counter",
        1
       ],
       [
-       "Fridge",
+       "fridge",
        1
       ],
       [
-       "desk",
-       1
-      ],
-      [
-       "table",
+       "kitchen_island",
        1
       ]
      ],
-     "elevated_not_evaluated": 2
+     "protocol": "matched",
+     "selected": "scenesmith_073__R00__t3c_c02"
     },
     {
      "key": "layoutvlm",
      "name": "LayoutVLM",
-     "desc": "Gemma-4-31B · constraint program + optimisation",
+     "desc": "Gemma-4-31B · overlap-loss correction · four runs",
      "glb": "assets/scenes/rooms/scene_73/layoutvlm.glb",
-     "glb_bytes": 757164,
+     "glb_bytes": 1477100,
      "poster": "assets/img/rooms/scene_73/layoutvlm.webp",
      "poster_dark": "assets/img/rooms/scene_73/layoutvlm.dark.webp",
      "poster_size": [
@@ -5423,39 +5788,44 @@
       480
      ],
      "metrics": {
-      "objects": 8,
-      "lrs": 4.0,
+      "objects": 11,
+      "lrs": 2.0,
       "col": 0.0,
-      "oob": 0.0,
+      "oob": 36.36,
       "fun": 33
      },
-     "shown_objects": 8,
+     "shown_objects": 11,
      "inventory": [
+      [
+       "cabinet",
+       4
+      ],
       [
        "chair",
        4
       ],
       [
-       "countertop",
-       2
-      ],
-      [
-       "island",
+       "bar_counter",
        1
       ],
       [
-       "sink",
+       "fridge",
+       1
+      ],
+      [
+       "shelf",
        1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "matched",
+     "selected": "scenesmith_073__R00__t3c_c01"
     },
     {
      "key": "layoutgpt",
      "name": "LayoutGPT",
-     "desc": "Gemma-4-31B · zero-shot CSS layout",
+     "desc": "Gemma-4-31B · zero-shot CSS · four runs",
      "glb": "assets/scenes/rooms/scene_73/layoutgpt.glb",
-     "glb_bytes": 941248,
+     "glb_bytes": 1487424,
      "poster": "assets/img/rooms/scene_73/layoutgpt.webp",
      "poster_dark": "assets/img/rooms/scene_73/layoutgpt.dark.webp",
      "poster_size": [
@@ -5463,32 +5833,37 @@
       480
      ],
      "metrics": {
-      "objects": 8,
-      "lrs": 8.0,
+      "objects": 11,
+      "lrs": 4.0,
       "col": 0.0,
-      "oob": 0.0,
+      "oob": 18.18,
       "fun": 33
      },
-     "shown_objects": 8,
+     "shown_objects": 11,
      "inventory": [
+      [
+       "cabinet",
+       4
+      ],
       [
        "chair",
        4
       ],
       [
-       "countertop",
-       2
-      ],
-      [
-       "island",
+       "bar_counter",
        1
       ],
       [
-       "sink",
+       "fridge",
+       1
+      ],
+      [
+       "shelf",
        1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "matched",
+     "selected": "scenesmith_073__R00__t3c_c02"
     }
    ]
   },
@@ -5580,7 +5955,7 @@
      "name": "SceneSmith",
      "desc": "GPT-5.2 · released agentic scenes",
      "glb": "assets/scenes/rooms/scene_91/scenesmith.glb",
-     "glb_bytes": 8392304,
+     "glb_bytes": 8392688,
      "poster": "assets/img/rooms/scene_91/scenesmith.webp",
      "poster_dark": "assets/img/rooms/scene_91/scenesmith.dark.webp",
      "poster_size": [
@@ -5597,11 +5972,11 @@
      "shown_objects": 6,
      "inventory": [
       [
-       "dining chair",
+       "dining_chair",
        2
       ],
       [
-       "bistro dining table",
+       "bistro_dining_table",
        1
       ],
       [
@@ -5609,22 +5984,23 @@
        1
       ],
       [
-       "prep table",
+       "prep_table",
        1
       ],
       [
-       "sink base cabinet",
+       "sink_base_cabinet",
        1
       ]
      ],
-     "scored_not_shown": 0
+     "protocol": "released",
+     "selected": "scenesmith_091__R00__released"
     },
     {
      "key": "holodeck",
      "name": "Holodeck",
-     "desc": "Gemma-4-31B · constraint search",
+     "desc": "Gemma-4-31B · door-aware floor solver · four runs",
      "glb": "assets/scenes/rooms/scene_91/holodeck.glb",
-     "glb_bytes": 1095576,
+     "glb_bytes": 443432,
      "poster": "assets/img/rooms/scene_91/holodeck.webp",
      "poster_dark": "assets/img/rooms/scene_91/holodeck.dark.webp",
      "poster_size": [
@@ -5632,55 +6008,44 @@
       480
      ],
      "metrics": {
-      "objects": 9,
-      "lrs": 0.0,
+      "objects": 6,
+      "lrs": 8.0,
       "col": 0.0,
       "oob": 0.0,
-      "fun": 100
+      "fun": 67
      },
-     "shown_objects": 12,
+     "shown_objects": 7,
      "inventory": [
       [
-       "frame",
-       3
+       "chair",
+       2
       ],
       [
-       "shelves",
+       "table",
        2
+      ],
+      [
+       "LightSwitch",
+       1
+      ],
+      [
+       "fridge",
+       1
       ],
       [
        "sink",
-       2
-      ],
-      [
-       "Fridge",
-       1
-      ],
-      [
-       "GarbageCan",
-       1
-      ],
-      [
-       "cabinet",
-       1
-      ],
-      [
-       "drawer",
-       1
-      ],
-      [
-       "oven",
        1
       ]
      ],
-     "elevated_not_evaluated": 3
+     "protocol": "matched",
+     "selected": "scenesmith_091__R00__t3c_c01"
     },
     {
      "key": "layoutvlm",
      "name": "LayoutVLM",
-     "desc": "Gemma-4-31B · constraint program + optimisation",
+     "desc": "Gemma-4-31B · overlap-loss correction · four runs",
      "glb": "assets/scenes/rooms/scene_91/layoutvlm.glb",
-     "glb_bytes": 1047452,
+     "glb_bytes": 850312,
      "poster": "assets/img/rooms/scene_91/layoutvlm.webp",
      "poster_dark": "assets/img/rooms/scene_91/layoutvlm.dark.webp",
      "poster_size": [
@@ -5688,39 +6053,40 @@
       480
      ],
      "metrics": {
-      "objects": 5,
-      "lrs": 1.0,
+      "objects": 6,
+      "lrs": 10.0,
       "col": 0.0,
       "oob": 0.0,
       "fun": 67
      },
-     "shown_objects": 5,
+     "shown_objects": 6,
      "inventory": [
       [
-       "sink",
+       "chair",
        2
       ],
       [
-       "countertop",
+       "table",
+       2
+      ],
+      [
+       "fridge",
        1
       ],
       [
-       "island",
-       1
-      ],
-      [
-       "stove",
+       "sink",
        1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "matched",
+     "selected": "scenesmith_091__R00__t3c_c02"
     },
     {
      "key": "layoutgpt",
      "name": "LayoutGPT",
-     "desc": "Gemma-4-31B · zero-shot CSS layout",
+     "desc": "Gemma-4-31B · zero-shot CSS · four runs",
      "glb": "assets/scenes/rooms/scene_91/layoutgpt.glb",
-     "glb_bytes": 2754072,
+     "glb_bytes": 904072,
      "poster": "assets/img/rooms/scene_91/layoutgpt.webp",
      "poster_dark": "assets/img/rooms/scene_91/layoutgpt.dark.webp",
      "poster_size": [
@@ -5728,32 +6094,33 @@
       480
      ],
      "metrics": {
-      "objects": 5,
-      "lrs": 1.0,
+      "objects": 6,
+      "lrs": 10.0,
       "col": 0.0,
-      "oob": 20.0,
+      "oob": 0.0,
       "fun": 67
      },
-     "shown_objects": 5,
+     "shown_objects": 6,
      "inventory": [
       [
-       "sink",
+       "chair",
        2
       ],
       [
-       "countertop",
+       "table",
+       2
+      ],
+      [
+       "fridge",
        1
       ],
       [
-       "island",
-       1
-      ],
-      [
-       "stove",
+       "sink",
        1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "matched",
+     "selected": "scenesmith_091__R00__t3c_c01"
     }
    ]
   },
@@ -5763,7 +6130,7 @@
    "label": "Kitchen & dining",
    "view": "east",
    "rank": 3,
-   "figure": true,
+   "figure": false,
    "kind": "kitchen",
    "interior_m": [
     3.7,
@@ -5849,7 +6216,7 @@
      "name": "SceneSmith",
      "desc": "GPT-5.2 · released agentic scenes",
      "glb": "assets/scenes/rooms/scene_57/scenesmith.glb",
-     "glb_bytes": 2805244,
+     "glb_bytes": 2929768,
      "poster": "assets/img/rooms/scene_57/scenesmith.webp",
      "poster_dark": "assets/img/rooms/scene_57/scenesmith.dark.webp",
      "poster_size": [
@@ -5863,22 +6230,22 @@
       "oob": 0.0,
       "fun": 67
      },
-     "shown_objects": 7,
+     "shown_objects": 8,
      "inventory": [
       [
-       "dining chair",
+       "dining_chair",
        2
       ],
       [
-       "base cabinet run",
+       "base_cabinet_run",
        1
       ],
       [
-       "bistro table",
+       "bistro_table",
        1
       ],
       [
-       "cooking unit",
+       "cooking_unit",
        1
       ],
       [
@@ -5886,18 +6253,23 @@
        1
       ],
       [
-       "kitchen prep cart",
+       "kitchen_prep_cart",
+       1
+      ],
+      [
+       "shelf",
        1
       ]
      ],
-     "scored_not_shown": 0
+     "protocol": "released",
+     "selected": "scenesmith_057__R00__released"
     },
     {
      "key": "holodeck",
      "name": "Holodeck",
-     "desc": "Gemma-4-31B · constraint search",
+     "desc": "Gemma-4-31B · door-aware floor solver · four runs",
      "glb": "assets/scenes/rooms/scene_57/holodeck.glb",
-     "glb_bytes": 1141296,
+     "glb_bytes": 1226240,
      "poster": "assets/img/rooms/scene_57/holodeck.webp",
      "poster_dark": "assets/img/rooms/scene_57/holodeck.dark.webp",
      "poster_size": [
@@ -5905,70 +6277,10 @@
       480
      ],
      "metrics": {
-      "objects": 10,
-      "lrs": 2.0,
+      "objects": 7,
+      "lrs": 8.0,
       "col": 0.0,
       "oob": 0.0,
-      "fun": 100
-     },
-     "shown_objects": 11,
-     "inventory": [
-      [
-       "cabinet",
-       2
-      ],
-      [
-       "chair",
-       2
-      ],
-      [
-       "ToiletPaperHanger",
-       1
-      ],
-      [
-       "dining table",
-       1
-      ],
-      [
-       "heater",
-       1
-      ],
-      [
-       "oven",
-       1
-      ],
-      [
-       "refrigerator",
-       1
-      ],
-      [
-       "shelves",
-       1
-      ],
-      [
-       "sink",
-       1
-      ]
-     ],
-     "elevated_not_evaluated": 1
-    },
-    {
-     "key": "layoutvlm",
-     "name": "LayoutVLM",
-     "desc": "Gemma-4-31B · constraint program + optimisation",
-     "glb": "assets/scenes/rooms/scene_57/layoutvlm.glb",
-     "glb_bytes": 1342916,
-     "poster": "assets/img/rooms/scene_57/layoutvlm.webp",
-     "poster_dark": "assets/img/rooms/scene_57/layoutvlm.dark.webp",
-     "poster_size": [
-      480,
-      480
-     ],
-     "metrics": {
-      "objects": 10,
-      "lrs": -2.0,
-      "col": 0.0,
-      "oob": 20.0,
       "fun": 67
      },
      "shown_objects": 10,
@@ -5978,7 +6290,11 @@
        2
       ],
       [
-       "countertop",
+       "shelf",
+       2
+      ],
+      [
+       "table",
        2
       ],
       [
@@ -5986,15 +6302,7 @@
        1
       ],
       [
-       "dishwashing machine",
-       1
-      ],
-      [
-       "radiator",
-       1
-      ],
-      [
-       "sink",
+       "fridge",
        1
       ],
       [
@@ -6002,18 +6310,64 @@
        1
       ],
       [
-       "table",
+       "wall_clock",
        1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "matched",
+     "selected": "scenesmith_057__R00__t3c_c02"
+    },
+    {
+     "key": "layoutvlm",
+     "name": "LayoutVLM",
+     "desc": "Gemma-4-31B · overlap-loss correction · four runs",
+     "glb": "assets/scenes/rooms/scene_57/layoutvlm.glb",
+     "glb_bytes": 1217320,
+     "poster": "assets/img/rooms/scene_57/layoutvlm.webp",
+     "poster_dark": "assets/img/rooms/scene_57/layoutvlm.dark.webp",
+     "poster_size": [
+      480,
+      480
+     ],
+     "metrics": {
+      "objects": 7,
+      "lrs": 6.0,
+      "col": 0.0,
+      "oob": 0.0,
+      "fun": 67
+     },
+     "shown_objects": 7,
+     "inventory": [
+      [
+       "chair",
+       2
+      ],
+      [
+       "table",
+       2
+      ],
+      [
+       "cabinet",
+       1
+      ],
+      [
+       "fridge",
+       1
+      ],
+      [
+       "stove",
+       1
+      ]
+     ],
+     "protocol": "matched",
+     "selected": "scenesmith_057__R00__t3c_c00"
     },
     {
      "key": "layoutgpt",
      "name": "LayoutGPT",
-     "desc": "Gemma-4-31B · zero-shot CSS layout",
+     "desc": "Gemma-4-31B · zero-shot CSS · four runs",
      "glb": "assets/scenes/rooms/scene_57/layoutgpt.glb",
-     "glb_bytes": 2083356,
+     "glb_bytes": 1258820,
      "poster": "assets/img/rooms/scene_57/layoutgpt.webp",
      "poster_dark": "assets/img/rooms/scene_57/layoutgpt.dark.webp",
      "poster_size": [
@@ -6021,20 +6375,20 @@
       480
      ],
      "metrics": {
-      "objects": 10,
-      "lrs": -9.0,
+      "objects": 7,
+      "lrs": 8.0,
       "col": 0.0,
-      "oob": 20.0,
+      "oob": 14.29,
       "fun": 33
      },
-     "shown_objects": 10,
+     "shown_objects": 7,
      "inventory": [
       [
        "chair",
        2
       ],
       [
-       "countertop",
+       "table",
        2
       ],
       [
@@ -6042,27 +6396,16 @@
        1
       ],
       [
-       "dishwashing machine",
-       1
-      ],
-      [
-       "radiator",
-       1
-      ],
-      [
-       "sink",
+       "fridge",
        1
       ],
       [
        "stove",
        1
-      ],
-      [
-       "table",
-       1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "matched",
+     "selected": "scenesmith_057__R00__t3c_c00"
     }
    ]
   },
@@ -6146,7 +6489,7 @@
      "name": "SceneSmith",
      "desc": "GPT-5.2 · released agentic scenes",
      "glb": "assets/scenes/rooms/scene_58/scenesmith.glb",
-     "glb_bytes": 3497236,
+     "glb_bytes": 3597284,
      "poster": "assets/img/rooms/scene_58/scenesmith.webp",
      "poster_dark": "assets/img/rooms/scene_58/scenesmith.dark.webp",
      "poster_size": [
@@ -6160,10 +6503,10 @@
       "oob": 0.0,
       "fun": 67
      },
-     "shown_objects": 7,
+     "shown_objects": 8,
      "inventory": [
       [
-       "counter height stool",
+       "counter_height_stool",
        2
       ],
       [
@@ -6171,30 +6514,35 @@
        1
       ],
       [
-       "pantry cabinet",
+       "pantry_cabinet",
        1
       ],
       [
-       "prep station island",
+       "prep_station_island",
        1
       ],
       [
-       "prep table",
+       "prep_table",
        1
       ],
       [
-       "range oven",
+       "range_oven",
+       1
+      ],
+      [
+       "shelf",
        1
       ]
      ],
-     "scored_not_shown": 0
+     "protocol": "released",
+     "selected": "scenesmith_058__R00__released"
     },
     {
      "key": "holodeck",
      "name": "Holodeck",
-     "desc": "Gemma-4-31B · constraint search",
+     "desc": "Gemma-4-31B · door-aware floor solver · four runs",
      "glb": "assets/scenes/rooms/scene_58/holodeck.glb",
-     "glb_bytes": 1674220,
+     "glb_bytes": 1787564,
      "poster": "assets/img/rooms/scene_58/holodeck.webp",
      "poster_dark": "assets/img/rooms/scene_58/holodeck.dark.webp",
      "poster_size": [
@@ -6202,47 +6550,48 @@
       480
      ],
      "metrics": {
-      "objects": 7,
-      "lrs": 4.0,
+      "objects": 10,
+      "lrs": 7.0,
       "col": 0.0,
       "oob": 0.0,
       "fun": 33
      },
-     "shown_objects": 8,
+     "shown_objects": 10,
      "inventory": [
       [
-       "cabinet",
-       3
+       "chair",
+       4
       ],
       [
-       "chair",
+       "cabinet",
+       2
+      ],
+      [
+       "cylinder",
        1
       ],
       [
-       "sink",
+       "kitchen_island",
+       1
+      ],
+      [
+       "stove",
        1
       ],
       [
        "table",
        1
-      ],
-      [
-       "trash can",
-       1
-      ],
-      [
-       "wall clock",
-       1
       ]
      ],
-     "elevated_not_evaluated": 1
+     "protocol": "matched",
+     "selected": "scenesmith_058__R00__t3c_c03"
     },
     {
      "key": "layoutvlm",
      "name": "LayoutVLM",
-     "desc": "Gemma-4-31B · constraint program + optimisation",
+     "desc": "Gemma-4-31B · overlap-loss correction · four runs",
      "glb": "assets/scenes/rooms/scene_58/layoutvlm.glb",
-     "glb_bytes": 2005984,
+     "glb_bytes": 1271320,
      "poster": "assets/img/rooms/scene_58/layoutvlm.webp",
      "poster_dark": "assets/img/rooms/scene_58/layoutvlm.dark.webp",
      "poster_size": [
@@ -6250,24 +6599,20 @@
       480
      ],
      "metrics": {
-      "objects": 9,
-      "lrs": -5.64,
+      "objects": 7,
+      "lrs": 5.0,
       "col": 0.0,
-      "oob": 22.2,
+      "oob": 14.29,
       "fun": 67
      },
-     "shown_objects": 9,
+     "shown_objects": 7,
      "inventory": [
       [
        "chair",
        2
       ],
       [
-       "countertop",
-       2
-      ],
-      [
-       "dishwashing machine",
+       "cabinet",
        1
       ],
       [
@@ -6275,7 +6620,7 @@
        1
       ],
       [
-       "sink",
+       "island",
        1
       ],
       [
@@ -6287,14 +6632,15 @@
        1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "matched",
+     "selected": "scenesmith_058__R00__t3c_c03"
     },
     {
      "key": "layoutgpt",
      "name": "LayoutGPT",
-     "desc": "Gemma-4-31B · zero-shot CSS layout",
+     "desc": "Gemma-4-31B · zero-shot CSS · four runs",
      "glb": "assets/scenes/rooms/scene_58/layoutgpt.glb",
-     "glb_bytes": 1395352,
+     "glb_bytes": 1296444,
      "poster": "assets/img/rooms/scene_58/layoutgpt.webp",
      "poster_dark": "assets/img/rooms/scene_58/layoutgpt.dark.webp",
      "poster_size": [
@@ -6302,24 +6648,20 @@
       480
      ],
      "metrics": {
-      "objects": 4,
-      "lrs": -3.0,
+      "objects": 7,
+      "lrs": 7.6,
       "col": 0.0,
-      "oob": 22.2,
+      "oob": 0.0,
       "fun": 67
      },
-     "shown_objects": 9,
+     "shown_objects": 7,
      "inventory": [
       [
        "chair",
        2
       ],
       [
-       "countertop",
-       2
-      ],
-      [
-       "dishwashing machine",
+       "cabinet",
        1
       ],
       [
@@ -6327,7 +6669,7 @@
        1
       ],
       [
-       "sink",
+       "island",
        1
       ],
       [
@@ -6339,7 +6681,8 @@
        1
       ]
      ],
-     "elevated_not_evaluated": 5
+     "protocol": "matched",
+     "selected": "scenesmith_058__R00__t3c_c00"
     }
    ]
   },
@@ -6430,7 +6773,7 @@
      "name": "SceneSmith",
      "desc": "GPT-5.2 · released agentic scenes",
      "glb": "assets/scenes/rooms/scene_93/scenesmith.glb",
-     "glb_bytes": 4643412,
+     "glb_bytes": 4643576,
      "poster": "assets/img/rooms/scene_93/scenesmith.webp",
      "poster_dark": "assets/img/rooms/scene_93/scenesmith.dark.webp",
      "poster_size": [
@@ -6441,25 +6784,25 @@
       "objects": 9,
       "lrs": 10.0,
       "col": 0.0,
-      "oob": 11.1,
+      "oob": 11.11,
       "fun": 100
      },
      "shown_objects": 9,
      "inventory": [
       [
-       "dining chair",
+       "dining_chair",
        4
       ],
       [
-       "dining table",
+       "dining_table",
        1
       ],
       [
-       "floor lamp",
+       "floor_lamp",
        1
       ],
       [
-       "plant stand",
+       "plant_stand",
        1
       ],
       [
@@ -6471,14 +6814,15 @@
        1
       ]
      ],
-     "scored_not_shown": 0
+     "protocol": "released",
+     "selected": "scenesmith_093__R00__released"
     },
     {
      "key": "holodeck",
      "name": "Holodeck",
-     "desc": "Gemma-4-31B · constraint search",
+     "desc": "Gemma-4-31B · door-aware floor solver · four runs",
      "glb": "assets/scenes/rooms/scene_93/holodeck.glb",
-     "glb_bytes": 3487324,
+     "glb_bytes": 2842820,
      "poster": "assets/img/rooms/scene_93/holodeck.webp",
      "poster_dark": "assets/img/rooms/scene_93/holodeck.dark.webp",
      "poster_size": [
@@ -6486,8 +6830,8 @@
       480
      ],
      "metrics": {
-      "objects": 10,
-      "lrs": 8.0,
+      "objects": 11,
+      "lrs": 10.0,
       "col": 0.0,
       "oob": 0.0,
       "fun": 100
@@ -6496,53 +6840,46 @@
      "inventory": [
       [
        "chair",
-       4
+       6
       ],
       [
-       "drawer",
+       "shelf",
        2
       ],
       [
-       "Fridge",
+       "cabinet",
        1
       ],
       [
-       "GarbageCan",
+       "mirror",
        1
       ],
       [
-       "kitchen sink",
+       "painting",
        1
       ],
       [
-       "kitchen table",
+       "rack",
        1
       ],
       [
-       "light",
+       "side_table",
        1
       ],
       [
        "table",
        1
-      ],
-      [
-       "toaster oven",
-       1
-      ],
-      [
-       "wall clock",
-       1
       ]
      ],
-     "elevated_not_evaluated": 4
+     "protocol": "matched",
+     "selected": "scenesmith_093__R00__t3c_c02"
     },
     {
      "key": "layoutvlm",
      "name": "LayoutVLM",
-     "desc": "Gemma-4-31B · constraint program + optimisation",
+     "desc": "Gemma-4-31B · overlap-loss correction · four runs",
      "glb": "assets/scenes/rooms/scene_93/layoutvlm.glb",
-     "glb_bytes": 1628728,
+     "glb_bytes": 378596,
      "poster": "assets/img/rooms/scene_93/layoutvlm.webp",
      "poster_dark": "assets/img/rooms/scene_93/layoutvlm.dark.webp",
      "poster_size": [
@@ -6550,40 +6887,20 @@
       480
      ],
      "metrics": {
-      "objects": 12,
-      "lrs": -8.61,
-      "col": 25.0,
+      "objects": 6,
+      "lrs": 10.0,
+      "col": 0.0,
       "oob": 0.0,
-      "fun": 67
+      "fun": 100
      },
-     "shown_objects": 12,
+     "shown_objects": 6,
      "inventory": [
       [
        "chair",
        4
       ],
       [
-       "countertop",
-       2
-      ],
-      [
-       "cabinet",
-       1
-      ],
-      [
-       "fridge",
-       1
-      ],
-      [
-       "oven",
-       1
-      ],
-      [
-       "sink",
-       1
-      ],
-      [
-       "stove",
+       "side_table",
        1
       ],
       [
@@ -6591,14 +6908,15 @@
        1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "matched",
+     "selected": "scenesmith_093__R00__t3c_c00"
     },
     {
      "key": "layoutgpt",
      "name": "LayoutGPT",
-     "desc": "Gemma-4-31B · zero-shot CSS layout",
+     "desc": "Gemma-4-31B · zero-shot CSS · four runs",
      "glb": "assets/scenes/rooms/scene_93/layoutgpt.glb",
-     "glb_bytes": 2438512,
+     "glb_bytes": 479012,
      "poster": "assets/img/rooms/scene_93/layoutgpt.webp",
      "poster_dark": "assets/img/rooms/scene_93/layoutgpt.dark.webp",
      "poster_size": [
@@ -6606,40 +6924,20 @@
       480
      ],
      "metrics": {
-      "objects": 12,
-      "lrs": -14.0,
-      "col": 25.0,
-      "oob": 25.0,
-      "fun": 67
+      "objects": 6,
+      "lrs": 10.0,
+      "col": 0.0,
+      "oob": 0.0,
+      "fun": 100
      },
-     "shown_objects": 12,
+     "shown_objects": 6,
      "inventory": [
       [
        "chair",
        4
       ],
       [
-       "countertop",
-       2
-      ],
-      [
-       "cabinet",
-       1
-      ],
-      [
-       "fridge",
-       1
-      ],
-      [
-       "oven",
-       1
-      ],
-      [
-       "sink",
-       1
-      ],
-      [
-       "stove",
+       "side_table",
        1
       ],
       [
@@ -6647,7 +6945,8 @@
        1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "matched",
+     "selected": "scenesmith_093__R00__t3c_c01"
     },
     {
      "key": "diffuscene",
@@ -6663,15 +6962,15 @@
      ],
      "metrics": {
       "objects": 13,
-      "lrs": -24.0,
-      "col": 26.7,
+      "lrs": -27.0,
+      "col": 26.67,
       "oob": 40.0,
       "fun": 50
      },
-     "shown_objects": 15,
+     "shown_objects": 13,
      "inventory": [
       [
-       "dining chair",
+       "dining_chair",
        4
       ],
       [
@@ -6679,42 +6978,39 @@
        3
       ],
       [
-       "pendant lamp",
-       2
-      ],
-      [
        "bookshelf",
        1
       ],
       [
-       "coffee table",
+       "coffee_table",
        1
       ],
       [
-       "dining table",
+       "dining_table",
        1
       ],
       [
-       "l shaped sofa",
+       "l_shaped_sofa",
        1
       ],
       [
-       "lounge chair",
+       "lounge_chair",
        1
       ],
       [
-       "tv stand",
+       "tv_stand",
        1
       ]
      ],
-     "elevated_not_evaluated": 2
+     "protocol": "native",
+     "selected": "scenesmith_093__R00__s00"
     },
     {
      "key": "instructscene",
      "name": "InstructScene",
      "desc": "3D-FRONT graph diffusion",
      "glb": "assets/scenes/rooms/scene_93/instructscene.glb",
-     "glb_bytes": 2866800,
+     "glb_bytes": 2845688,
      "poster": "assets/img/rooms/scene_93/instructscene.webp",
      "poster_dark": "assets/img/rooms/scene_93/instructscene.dark.webp",
      "poster_size": [
@@ -6723,58 +7019,51 @@
      ],
      "metrics": {
       "objects": 11,
-      "lrs": -36.0,
-      "col": 15.4,
-      "oob": 69.2,
+      "lrs": -33.0,
+      "col": 15.38,
+      "oob": 61.54,
       "fun": 50
      },
-     "shown_objects": 13,
+     "shown_objects": 11,
      "inventory": [
       [
-       "dining chair",
+       "dining_chair",
        4
       ],
       [
-       "wine cabinet",
+       "wine_cabinet",
        2
       ],
       [
-       "ceiling lamp",
+       "coffee_table",
        1
       ],
       [
-       "coffee table",
+       "corner_side_table",
        1
       ],
       [
-       "corner side table",
+       "dining_table",
        1
       ],
       [
-       "dining table",
+       "multi_seat_sofa",
        1
       ],
       [
-       "multi seat sofa",
-       1
-      ],
-      [
-       "pendant lamp",
-       1
-      ],
-      [
-       "tv stand",
+       "tv_stand",
        1
       ]
      ],
-     "elevated_not_evaluated": 2
+     "protocol": "native",
+     "selected": "scenesmith_093__R00__s01"
     },
     {
      "key": "atiss",
      "name": "ATISS",
      "desc": "3D-FRONT autoregressive transformer",
      "glb": "assets/scenes/rooms/scene_93/atiss.glb",
-     "glb_bytes": 1002504,
+     "glb_bytes": 1206356,
      "poster": "assets/img/rooms/scene_93/atiss.webp",
      "poster_dark": "assets/img/rooms/scene_93/atiss.dark.webp",
      "poster_size": [
@@ -6782,36 +7071,90 @@
       480
      ],
      "metrics": {
-      "objects": 8,
+      "objects": 7,
       "lrs": 5.0,
-      "col": 40.0,
+      "col": 22.22,
       "oob": 0.0,
       "fun": 100
      },
-     "shown_objects": 10,
+     "shown_objects": 7,
      "inventory": [
       [
-       "dining chair",
+       "dining_chair",
        4
       ],
       [
-       "dining table",
-       2
-      ],
-      [
-       "pendant lamp",
-       2
-      ],
-      [
-       "multi seat sofa",
+       "dining_table",
        1
       ],
       [
-       "round end table",
+       "multi_seat_sofa",
+       1
+      ],
+      [
+       "round_end_table",
        1
       ]
      ],
-     "elevated_not_evaluated": 2
+     "protocol": "native",
+     "selected": "scenesmith_093__R00__s01"
+    },
+    {
+     "key": "respace",
+     "name": "ReSpace",
+     "desc": "Qwen + Llama · native furniture planning",
+     "poster_size": [
+      480,
+      480
+     ],
+     "protocol": "native",
+     "selected": "scenesmith_093__R00__c00",
+     "metrics": {
+      "objects": 8,
+      "lrs": 10.0,
+      "col": 0.0,
+      "oob": 12.5,
+      "fun": 0
+     },
+     "shown_objects": 8,
+     "inventory": [
+      [
+       "armchair",
+       1
+      ],
+      [
+       "bookshelf",
+       1
+      ],
+      [
+       "coffee_table",
+       1
+      ],
+      [
+       "floor_lamp",
+       1
+      ],
+      [
+       "l_shaped_sofa",
+       1
+      ],
+      [
+       "round_end_table",
+       1
+      ],
+      [
+       "tv_stand",
+       1
+      ],
+      [
+       "unknown_category",
+       1
+      ]
+     ],
+     "glb_bytes": 1551800,
+     "glb": "assets/scenes/rooms/scene_93/respace.glb",
+     "poster": "assets/img/rooms/scene_93/respace.webp",
+     "poster_dark": "assets/img/rooms/scene_93/respace.dark.webp"
     }
    ]
   },
@@ -6902,7 +7245,7 @@
      "name": "SceneSmith",
      "desc": "GPT-5.2 · released agentic scenes",
      "glb": "assets/scenes/rooms/scene_107/scenesmith.glb",
-     "glb_bytes": 3501052,
+     "glb_bytes": 3606440,
      "poster": "assets/img/rooms/scene_107/scenesmith.webp",
      "poster_dark": "assets/img/rooms/scene_107/scenesmith.dark.webp",
      "poster_size": [
@@ -6916,18 +7259,18 @@
       "oob": 0.0,
       "fun": 100
      },
-     "shown_objects": 8,
+     "shown_objects": 9,
      "inventory": [
       [
-       "dining chair",
+       "dining_chair",
        4
       ],
       [
-       "dining table",
+       "dining_table",
        1
       ],
       [
-       "floor lamp",
+       "floor_lamp",
        1
       ],
       [
@@ -6935,18 +7278,23 @@
        1
       ],
       [
+       "shelf",
+       1
+      ],
+      [
        "sideboard",
        1
       ]
      ],
-     "scored_not_shown": 0
+     "protocol": "released",
+     "selected": "scenesmith_107__R00__released"
     },
     {
      "key": "holodeck",
      "name": "Holodeck",
-     "desc": "Gemma-4-31B · constraint search",
+     "desc": "Gemma-4-31B · door-aware floor solver · four runs",
      "glb": "assets/scenes/rooms/scene_107/holodeck.glb",
-     "glb_bytes": 2505056,
+     "glb_bytes": 1861780,
      "poster": "assets/img/rooms/scene_107/holodeck.webp",
      "poster_dark": "assets/img/rooms/scene_107/holodeck.dark.webp",
      "poster_size": [
@@ -6954,55 +7302,48 @@
       480
      ],
      "metrics": {
-      "objects": 9,
-      "lrs": 4.0,
+      "objects": 10,
+      "lrs": 9.0,
       "col": 0.0,
       "oob": 0.0,
-      "fun": 67
+      "fun": 100
      },
-     "shown_objects": 11,
+     "shown_objects": 16,
      "inventory": [
       [
-       "Stool",
+       "chair",
+       6
+      ],
+      [
+       "cabinet",
+       3
+      ],
+      [
+       "shelf",
+       3
+      ],
+      [
+       "painting",
        2
       ],
       [
-       "shelves",
-       2
+       "frame",
+       1
       ],
       [
        "table",
-       2
-      ],
-      [
-       "bathtub",
-       1
-      ],
-      [
-       "microwave oven",
-       1
-      ],
-      [
-       "oven",
-       1
-      ],
-      [
-       "refrigerator",
-       1
-      ],
-      [
-       "toaster oven",
        1
       ]
      ],
-     "elevated_not_evaluated": 2
+     "protocol": "matched",
+     "selected": "scenesmith_107__R00__t3c_c02"
     },
     {
      "key": "layoutvlm",
      "name": "LayoutVLM",
-     "desc": "Gemma-4-31B · constraint program + optimisation",
+     "desc": "Gemma-4-31B · overlap-loss correction · four runs",
      "glb": "assets/scenes/rooms/scene_107/layoutvlm.glb",
-     "glb_bytes": 1368972,
+     "glb_bytes": 442080,
      "poster": "assets/img/rooms/scene_107/layoutvlm.webp",
      "poster_dark": "assets/img/rooms/scene_107/layoutvlm.dark.webp",
      "poster_size": [
@@ -7010,55 +7351,32 @@
       480
      ],
      "metrics": {
-      "objects": 10,
-      "lrs": -5.0,
+      "objects": 5,
+      "lrs": 10.0,
       "col": 0.0,
       "oob": 0.0,
-      "fun": 33
+      "fun": 100
      },
-     "shown_objects": 10,
+     "shown_objects": 5,
      "inventory": [
       [
        "chair",
-       2
+       4
       ],
       [
-       "countertop",
-       2
-      ],
-      [
-       "dishwashing machine",
-       1
-      ],
-      [
-       "fridge",
-       1
-      ],
-      [
-       "island",
-       1
-      ],
-      [
-       "oven",
-       1
-      ],
-      [
-       "sink",
-       1
-      ],
-      [
-       "stove",
+       "table",
        1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "matched",
+     "selected": "scenesmith_107__R00__t3c_c00"
     },
     {
      "key": "layoutgpt",
      "name": "LayoutGPT",
-     "desc": "Gemma-4-31B · zero-shot CSS layout",
+     "desc": "Gemma-4-31B · zero-shot CSS · four runs",
      "glb": "assets/scenes/rooms/scene_107/layoutgpt.glb",
-     "glb_bytes": 1681808,
+     "glb_bytes": 453088,
      "poster": "assets/img/rooms/scene_107/layoutgpt.webp",
      "poster_dark": "assets/img/rooms/scene_107/layoutgpt.dark.webp",
      "poster_size": [
@@ -7066,48 +7384,25 @@
       480
      ],
      "metrics": {
-      "objects": 10,
-      "lrs": 2.0,
+      "objects": 5,
+      "lrs": 10.0,
       "col": 0.0,
-      "oob": 10.0,
-      "fun": 67
+      "oob": 0.0,
+      "fun": 100
      },
-     "shown_objects": 10,
+     "shown_objects": 5,
      "inventory": [
       [
        "chair",
-       2
+       4
       ],
       [
-       "countertop",
-       2
-      ],
-      [
-       "dishwashing machine",
-       1
-      ],
-      [
-       "fridge",
-       1
-      ],
-      [
-       "island",
-       1
-      ],
-      [
-       "oven",
-       1
-      ],
-      [
-       "sink",
-       1
-      ],
-      [
-       "stove",
+       "table",
        1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "matched",
+     "selected": "scenesmith_107__R00__t3c_c00"
     },
     {
      "key": "diffuscene",
@@ -7123,38 +7418,35 @@
      ],
      "metrics": {
       "objects": 8,
-      "lrs": 6.0,
+      "lrs": 3.0,
       "col": 0.0,
-      "oob": 11.1,
+      "oob": 11.11,
       "fun": 100
      },
-     "shown_objects": 9,
+     "shown_objects": 8,
      "inventory": [
       [
-       "dining chair",
+       "dining_chair",
        6
       ],
       [
-       "dining table",
+       "dining_table",
        1
       ],
       [
-       "pendant lamp",
-       1
-      ],
-      [
-       "wine cabinet",
+       "wine_cabinet",
        1
       ]
      ],
-     "elevated_not_evaluated": 1
+     "protocol": "native",
+     "selected": "scenesmith_107__R00__s00"
     },
     {
      "key": "instructscene",
      "name": "InstructScene",
      "desc": "3D-FRONT graph diffusion",
      "glb": "assets/scenes/rooms/scene_107/instructscene.glb",
-     "glb_bytes": 5319928,
+     "glb_bytes": 2756732,
      "poster": "assets/img/rooms/scene_107/instructscene.webp",
      "poster_dark": "assets/img/rooms/scene_107/instructscene.dark.webp",
      "poster_size": [
@@ -7162,63 +7454,52 @@
       480
      ],
      "metrics": {
-      "objects": 14,
-      "lrs": -56.0,
-      "col": 12.5,
-      "oob": 68.8,
+      "objects": 11,
+      "lrs": -28.0,
+      "col": 50.0,
+      "oob": 25.0,
       "fun": 50
      },
-     "shown_objects": 16,
+     "shown_objects": 11,
      "inventory": [
       [
-       "dining chair",
-       5
+       "dining_chair",
+       3
       ],
       [
-       "corner side table",
+       "coffee_table",
        2
       ],
       [
-       "loveseat sofa",
+       "corner_side_table",
        2
       ],
       [
-       "ceiling lamp",
+       "console_table",
        1
       ],
       [
-       "coffee table",
+       "dining_table",
        1
       ],
       [
-       "console table",
+       "multi_seat_sofa",
        1
       ],
       [
-       "dining table",
-       1
-      ],
-      [
-       "pendant lamp",
-       1
-      ],
-      [
-       "stool",
-       1
-      ],
-      [
-       "tv stand",
+       "tv_stand",
        1
       ]
      ],
-     "elevated_not_evaluated": 2
+     "protocol": "native",
+     "selected": "scenesmith_107__R00__s01"
     },
     {
      "key": "atiss",
      "name": "ATISS",
      "desc": "3D-FRONT autoregressive transformer",
      "glb": "assets/scenes/rooms/scene_107/atiss.glb",
-     "glb_bytes": 1017760,
+     "glb_bytes": 1309720,
      "poster": "assets/img/rooms/scene_107/atiss.webp",
      "poster_dark": "assets/img/rooms/scene_107/atiss.dark.webp",
      "poster_size": [
@@ -7226,36 +7507,90 @@
       480
      ],
      "metrics": {
-      "objects": 9,
-      "lrs": 0.0,
-      "col": 45.5,
+      "objects": 8,
+      "lrs": 1.0,
+      "col": 40.0,
       "oob": 0.0,
       "fun": 100
      },
-     "shown_objects": 11,
+     "shown_objects": 8,
      "inventory": [
       [
-       "dining chair",
+       "dining_chair",
        4
       ],
       [
-       "dining table",
+       "dining_table",
        2
       ],
       [
-       "pendant lamp",
-       2
+       "multi_seat_sofa",
+       1
       ],
       [
-       "round end table",
-       2
-      ],
-      [
-       "multi seat sofa",
+       "round_end_table",
        1
       ]
      ],
-     "elevated_not_evaluated": 2
+     "protocol": "native",
+     "selected": "scenesmith_107__R00__s03"
+    },
+    {
+     "key": "respace",
+     "name": "ReSpace",
+     "desc": "Qwen + Llama · native furniture planning",
+     "poster_size": [
+      480,
+      480
+     ],
+     "protocol": "native",
+     "selected": "scenesmith_107__R00__c01",
+     "metrics": {
+      "objects": 8,
+      "lrs": 5.0,
+      "col": 0.0,
+      "oob": 0.0,
+      "fun": 0
+     },
+     "shown_objects": 8,
+     "inventory": [
+      [
+       "armchair",
+       1
+      ],
+      [
+       "coffee_table",
+       1
+      ],
+      [
+       "corner_side_table",
+       1
+      ],
+      [
+       "floor_lamp",
+       1
+      ],
+      [
+       "lounge_chair",
+       1
+      ],
+      [
+       "multi_seat_sofa",
+       1
+      ],
+      [
+       "stool",
+       1
+      ],
+      [
+       "tv_stand",
+       1
+      ]
+     ],
+     "glb_bytes": 1880968,
+     "glb": "assets/scenes/rooms/scene_107/respace.glb",
+     "poster": "assets/img/rooms/scene_107/respace.webp",
+     "poster_dark": "assets/img/rooms/scene_107/respace.dark.webp"
     }
    ]
   },
@@ -7265,7 +7600,7 @@
    "label": "Bathroom",
    "view": "south",
    "rank": 1,
-   "figure": true,
+   "figure": false,
    "kind": "bathroom",
    "interior_m": [
     2.5,
@@ -7334,7 +7669,7 @@
      "name": "SceneSmith",
      "desc": "GPT-5.2 · released agentic scenes",
      "glb": "assets/scenes/rooms/scene_100/scenesmith.glb",
-     "glb_bytes": 1768752,
+     "glb_bytes": 1769024,
      "poster": "assets/img/rooms/scene_100/scenesmith.webp",
      "poster_dark": "assets/img/rooms/scene_100/scenesmith.dark.webp",
      "poster_size": [
@@ -7351,15 +7686,15 @@
      "shown_objects": 5,
      "inventory": [
       [
-       "base cabinet",
+       "base_cabinet",
        1
       ],
       [
-       "bath mat rug",
+       "bath_mat_rug",
        1
       ],
       [
-       "laundry hamper",
+       "laundry_hamper",
        1
       ],
       [
@@ -7367,18 +7702,19 @@
        1
       ],
       [
-       "towel ladder rack",
+       "towel_ladder_rack",
        1
       ]
      ],
-     "scored_not_shown": 0
+     "protocol": "released",
+     "selected": "scenesmith_100__R00__released"
     },
     {
      "key": "holodeck",
      "name": "Holodeck",
-     "desc": "Gemma-4-31B · constraint search",
+     "desc": "Gemma-4-31B · door-aware floor solver · four runs",
      "glb": "assets/scenes/rooms/scene_100/holodeck.glb",
-     "glb_bytes": 1279776,
+     "glb_bytes": 978892,
      "poster": "assets/img/rooms/scene_100/holodeck.webp",
      "poster_dark": "assets/img/rooms/scene_100/holodeck.dark.webp",
      "poster_size": [
@@ -7387,27 +7723,23 @@
      ],
      "metrics": {
       "objects": 4,
-      "lrs": 8.0,
+      "lrs": 10.0,
       "col": 0.0,
       "oob": 0.0,
-      "fun": 67
+      "fun": 33
      },
      "shown_objects": 6,
      "inventory": [
       [
-       "SideTable",
+       "shelf",
+       2
+      ],
+      [
+       "cabinet",
        1
       ],
       [
-       "bathtub",
-       1
-      ],
-      [
-       "chalkboard",
-       1
-      ],
-      [
-       "cupboard",
+       "hamper",
        1
       ],
       [
@@ -7415,18 +7747,19 @@
        1
       ],
       [
-       "towel rack",
+       "tray",
        1
       ]
      ],
-     "elevated_not_evaluated": 2
+     "protocol": "matched",
+     "selected": "scenesmith_100__R00__t3c_c01"
     },
     {
      "key": "layoutvlm",
      "name": "LayoutVLM",
-     "desc": "Gemma-4-31B · constraint program + optimisation",
+     "desc": "Gemma-4-31B · overlap-loss correction · four runs",
      "glb": "assets/scenes/rooms/scene_100/layoutvlm.glb",
-     "glb_bytes": 907288,
+     "glb_bytes": 211920,
      "poster": "assets/img/rooms/scene_100/layoutvlm.webp",
      "poster_dark": "assets/img/rooms/scene_100/layoutvlm.dark.webp",
      "poster_size": [
@@ -7434,20 +7767,16 @@
       480
      ],
      "metrics": {
-      "objects": 3,
-      "lrs": 7.0,
+      "objects": 2,
+      "lrs": 10.0,
       "col": 0.0,
-      "oob": 66.7,
-      "fun": 100
+      "oob": 0.0,
+      "fun": 33
      },
-     "shown_objects": 3,
+     "shown_objects": 2,
      "inventory": [
       [
-       "bathtub",
-       1
-      ],
-      [
-       "sink",
+       "cabinet",
        1
       ],
       [
@@ -7455,14 +7784,15 @@
        1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "matched",
+     "selected": "scenesmith_100__R00__t3c_c00"
     },
     {
      "key": "layoutgpt",
      "name": "LayoutGPT",
-     "desc": "Gemma-4-31B · zero-shot CSS layout",
+     "desc": "Gemma-4-31B · zero-shot CSS · four runs",
      "glb": "assets/scenes/rooms/scene_100/layoutgpt.glb",
-     "glb_bytes": 658616,
+     "glb_bytes": 206220,
      "poster": "assets/img/rooms/scene_100/layoutgpt.webp",
      "poster_dark": "assets/img/rooms/scene_100/layoutgpt.dark.webp",
      "poster_size": [
@@ -7470,20 +7800,16 @@
       480
      ],
      "metrics": {
-      "objects": 3,
-      "lrs": 8.0,
+      "objects": 2,
+      "lrs": 10.0,
       "col": 0.0,
       "oob": 0.0,
-      "fun": 100
+      "fun": 33
      },
-     "shown_objects": 3,
+     "shown_objects": 2,
      "inventory": [
       [
-       "bathtub",
-       1
-      ],
-      [
-       "sink",
+       "cabinet",
        1
       ],
       [
@@ -7491,7 +7817,8 @@
        1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "matched",
+     "selected": "scenesmith_100__R00__t3c_c00"
     }
    ]
   },
@@ -7571,7 +7898,7 @@
      "name": "SceneSmith",
      "desc": "GPT-5.2 · released agentic scenes",
      "glb": "assets/scenes/rooms/scene_101/scenesmith.glb",
-     "glb_bytes": 4299440,
+     "glb_bytes": 4416592,
      "poster": "assets/img/rooms/scene_101/scenesmith.webp",
      "poster_dark": "assets/img/rooms/scene_101/scenesmith.dark.webp",
      "poster_size": [
@@ -7585,22 +7912,26 @@
       "oob": 0.0,
       "fun": 100
      },
-     "shown_objects": 6,
+     "shown_objects": 7,
      "inventory": [
       [
-       "bath mat",
+       "bath_mat",
        1
       ],
       [
-       "laundry hamper",
+       "laundry_hamper",
        1
       ],
       [
-       "medicine cabinet",
+       "medicine_cabinet",
        1
       ],
       [
-       "shower cabin",
+       "shelf",
+       1
+      ],
+      [
+       "shower_cabin",
        1
       ],
       [
@@ -7612,14 +7943,15 @@
        1
       ]
      ],
-     "scored_not_shown": 0
+     "protocol": "released",
+     "selected": "scenesmith_101__R00__released"
     },
     {
      "key": "holodeck",
      "name": "Holodeck",
-     "desc": "Gemma-4-31B · constraint search",
+     "desc": "Gemma-4-31B · door-aware floor solver · four runs",
      "glb": "assets/scenes/rooms/scene_101/holodeck.glb",
-     "glb_bytes": 706580,
+     "glb_bytes": 969440,
      "poster": "assets/img/rooms/scene_101/holodeck.webp",
      "poster_dark": "assets/img/rooms/scene_101/holodeck.dark.webp",
      "poster_size": [
@@ -7627,24 +7959,28 @@
       480
      ],
      "metrics": {
-      "objects": 4,
-      "lrs": 8.0,
+      "objects": 5,
+      "lrs": 10.0,
       "col": 0.0,
       "oob": 0.0,
       "fun": 33
      },
-     "shown_objects": 8,
+     "shown_objects": 9,
      "inventory": [
       [
-       "painting",
+       "cabinet",
        2
       ],
       [
-       "LaundryHamper",
+       "shelf",
+       2
+      ],
+      [
+       "GarbageCan",
        1
       ],
       [
-       "WashingMachine",
+       "box",
        1
       ],
       [
@@ -7652,26 +7988,23 @@
        1
       ],
       [
-       "counter",
-       1
-      ],
-      [
        "toilet",
        1
       ],
       [
-       "towel rack",
+       "towel_rack",
        1
       ]
      ],
-     "elevated_not_evaluated": 4
+     "protocol": "matched",
+     "selected": "scenesmith_101__R00__t3c_c03"
     },
     {
      "key": "layoutvlm",
      "name": "LayoutVLM",
-     "desc": "Gemma-4-31B · constraint program + optimisation",
+     "desc": "Gemma-4-31B · overlap-loss correction · four runs",
      "glb": "assets/scenes/rooms/scene_101/layoutvlm.glb",
-     "glb_bytes": 105288,
+     "glb_bytes": 336896,
      "poster": "assets/img/rooms/scene_101/layoutvlm.webp",
      "poster_dark": "assets/img/rooms/scene_101/layoutvlm.dark.webp",
      "poster_size": [
@@ -7680,38 +8013,35 @@
      ],
      "metrics": {
       "objects": 4,
-      "lrs": 8.0,
+      "lrs": 10.0,
       "col": 0.0,
-      "oob": 75.0,
+      "oob": 25.0,
       "fun": 67
      },
      "shown_objects": 4,
      "inventory": [
       [
-       "service void",
-       1
+       "cabinet",
+       2
       ],
       [
-       "sink",
+       "shower",
        1
       ],
       [
        "toilet",
        1
-      ],
-      [
-       "washing machine",
-       1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "matched",
+     "selected": "scenesmith_101__R00__t3c_c00"
     },
     {
      "key": "layoutgpt",
      "name": "LayoutGPT",
-     "desc": "Gemma-4-31B · zero-shot CSS layout",
+     "desc": "Gemma-4-31B · zero-shot CSS · four runs",
      "glb": "assets/scenes/rooms/scene_101/layoutgpt.glb",
-     "glb_bytes": 150076,
+     "glb_bytes": 226968,
      "poster": "assets/img/rooms/scene_101/layoutgpt.webp",
      "poster_dark": "assets/img/rooms/scene_101/layoutgpt.dark.webp",
      "poster_size": [
@@ -7720,7 +8050,7 @@
      ],
      "metrics": {
       "objects": 4,
-      "lrs": 0.0,
+      "lrs": 10.0,
       "col": 0.0,
       "oob": 0.0,
       "fun": 67
@@ -7728,23 +8058,20 @@
      "shown_objects": 4,
      "inventory": [
       [
-       "service void",
-       1
+       "cabinet",
+       2
       ],
       [
-       "sink",
+       "shower",
        1
       ],
       [
        "toilet",
        1
-      ],
-      [
-       "washing machine",
-       1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "matched",
+     "selected": "scenesmith_101__R00__t3c_c02"
     }
    ]
   },
@@ -7815,7 +8142,7 @@
      "name": "SceneSmith",
      "desc": "GPT-5.2 · released agentic scenes",
      "glb": "assets/scenes/rooms/scene_60/scenesmith.glb",
-     "glb_bytes": 1592688,
+     "glb_bytes": 1592556,
      "poster": "assets/img/rooms/scene_60/scenesmith.webp",
      "poster_dark": "assets/img/rooms/scene_60/scenesmith.dark.webp",
      "poster_size": [
@@ -7832,11 +8159,11 @@
      "shown_objects": 4,
      "inventory": [
       [
-       "bath runner",
+       "bath_runner",
        1
       ],
       [
-       "bathroom vanity",
+       "bathroom_vanity",
        1
       ],
       [
@@ -7844,18 +8171,19 @@
        1
       ],
       [
-       "tower cabinet",
+       "tower_cabinet",
        1
       ]
      ],
-     "scored_not_shown": 0
+     "protocol": "released",
+     "selected": "scenesmith_060__R00__released"
     },
     {
      "key": "holodeck",
      "name": "Holodeck",
-     "desc": "Gemma-4-31B · constraint search",
+     "desc": "Gemma-4-31B · door-aware floor solver · four runs",
      "glb": "assets/scenes/rooms/scene_60/holodeck.glb",
-     "glb_bytes": 354136,
+     "glb_bytes": 981720,
      "poster": "assets/img/rooms/scene_60/holodeck.webp",
      "poster_dark": "assets/img/rooms/scene_60/holodeck.dark.webp",
      "poster_size": [
@@ -7863,35 +8191,48 @@
       480
      ],
      "metrics": {
-      "objects": 2,
+      "objects": 4,
       "lrs": 10.0,
       "col": 0.0,
       "oob": 0.0,
       "fun": 33
      },
-     "shown_objects": 3,
+     "shown_objects": 8,
      "inventory": [
       [
-       "bathtub",
+       "cabinet",
+       2
+      ],
+      [
+       "shelf",
+       2
+      ],
+      [
+       "hamper",
        1
       ],
       [
-       "sign",
+       "painting",
        1
       ],
       [
-       "statue (sculpture)",
+       "toilet",
+       1
+      ],
+      [
+       "towel_rack",
        1
       ]
      ],
-     "elevated_not_evaluated": 1
+     "protocol": "matched",
+     "selected": "scenesmith_060__R00__t3c_c00"
     },
     {
      "key": "layoutvlm",
      "name": "LayoutVLM",
-     "desc": "Gemma-4-31B · constraint program + optimisation",
+     "desc": "Gemma-4-31B · overlap-loss correction · four runs",
      "glb": "assets/scenes/rooms/scene_60/layoutvlm.glb",
-     "glb_bytes": 803084,
+     "glb_bytes": 471892,
      "poster": "assets/img/rooms/scene_60/layoutvlm.webp",
      "poster_dark": "assets/img/rooms/scene_60/layoutvlm.dark.webp",
      "poster_size": [
@@ -7899,51 +8240,32 @@
       480
      ],
      "metrics": {
-      "objects": 8,
-      "lrs": 6.0,
+      "objects": 3,
+      "lrs": 10.0,
       "col": 0.0,
-      "oob": 0.0,
-      "fun": 100
+      "oob": 33.33,
+      "fun": 33
      },
-     "shown_objects": 8,
+     "shown_objects": 3,
      "inventory": [
       [
        "cabinet",
        2
       ],
       [
-       "bathtub",
-       1
-      ],
-      [
-       "plumbing chase",
-       1
-      ],
-      [
-       "service void",
-       1
-      ],
-      [
-       "shelf",
-       1
-      ],
-      [
-       "sink",
-       1
-      ],
-      [
        "toilet",
        1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "matched",
+     "selected": "scenesmith_060__R00__t3c_c00"
     },
     {
      "key": "layoutgpt",
      "name": "LayoutGPT",
-     "desc": "Gemma-4-31B · zero-shot CSS layout",
+     "desc": "Gemma-4-31B · zero-shot CSS · four runs",
      "glb": "assets/scenes/rooms/scene_60/layoutgpt.glb",
-     "glb_bytes": 1336708,
+     "glb_bytes": 571844,
      "poster": "assets/img/rooms/scene_60/layoutgpt.webp",
      "poster_dark": "assets/img/rooms/scene_60/layoutgpt.dark.webp",
      "poster_size": [
@@ -7951,44 +8273,25 @@
       480
      ],
      "metrics": {
-      "objects": 8,
-      "lrs": -6.0,
+      "objects": 3,
+      "lrs": 8.0,
       "col": 0.0,
-      "oob": 25.0,
+      "oob": 0.0,
       "fun": 33
      },
-     "shown_objects": 8,
+     "shown_objects": 3,
      "inventory": [
       [
        "cabinet",
        2
       ],
       [
-       "bathtub",
-       1
-      ],
-      [
-       "plumbing chase",
-       1
-      ],
-      [
-       "service void",
-       1
-      ],
-      [
-       "shelf",
-       1
-      ],
-      [
-       "sink",
-       1
-      ],
-      [
        "toilet",
        1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "matched",
+     "selected": "scenesmith_060__R00__t3c_c01"
     }
    ]
   },
@@ -7998,7 +8301,7 @@
    "label": "Bathroom",
    "view": "south",
    "rank": 4,
-   "figure": false,
+   "figure": true,
    "kind": "bathroom",
    "interior_m": [
     3.1,
@@ -8064,7 +8367,7 @@
      "name": "SceneSmith",
      "desc": "GPT-5.2 · released agentic scenes",
      "glb": "assets/scenes/rooms/scene_76/scenesmith.glb",
-     "glb_bytes": 3586752,
+     "glb_bytes": 3586652,
      "poster": "assets/img/rooms/scene_76/scenesmith.webp",
      "poster_dark": "assets/img/rooms/scene_76/scenesmith.dark.webp",
      "poster_size": [
@@ -8081,7 +8384,7 @@
      "shown_objects": 8,
      "inventory": [
       [
-       "bath stool",
+       "bath_stool",
        1
       ],
       [
@@ -8097,7 +8400,7 @@
        1
       ],
       [
-       "shelving unit",
+       "shelving_unit",
        1
       ],
       [
@@ -8105,22 +8408,23 @@
        1
       ],
       [
-       "towel ladder rack",
+       "towel_ladder_rack",
        1
       ],
       [
-       "vanity cabinet",
+       "vanity_cabinet",
        1
       ]
      ],
-     "scored_not_shown": 0
+     "protocol": "released",
+     "selected": "scenesmith_076__R00__released"
     },
     {
      "key": "holodeck",
      "name": "Holodeck",
-     "desc": "Gemma-4-31B · constraint search",
+     "desc": "Gemma-4-31B · door-aware floor solver · four runs",
      "glb": "assets/scenes/rooms/scene_76/holodeck.glb",
-     "glb_bytes": 1629404,
+     "glb_bytes": 2007212,
      "poster": "assets/img/rooms/scene_76/holodeck.webp",
      "poster_dark": "assets/img/rooms/scene_76/holodeck.dark.webp",
      "poster_size": [
@@ -8132,24 +8436,24 @@
       "lrs": 10.0,
       "col": 0.0,
       "oob": 0.0,
-      "fun": 67
+      "fun": 100
      },
-     "shown_objects": 9,
+     "shown_objects": 7,
      "inventory": [
       [
-       "shelves",
-       4
+       "cabinet",
+       2
       ],
       [
-       "LaundryHamper",
+       "bathtub",
        1
       ],
       [
-       "kitchen sink",
+       "shelf",
        1
       ],
       [
-       "painting",
+       "sink",
        1
       ],
       [
@@ -8157,18 +8461,19 @@
        1
       ],
       [
-       "towel rack",
+       "towel_rack",
        1
       ]
      ],
-     "elevated_not_evaluated": 4
+     "protocol": "matched",
+     "selected": "scenesmith_076__R00__t3c_c02"
     },
     {
      "key": "layoutvlm",
      "name": "LayoutVLM",
-     "desc": "Gemma-4-31B · constraint program + optimisation",
+     "desc": "Gemma-4-31B · overlap-loss correction · four runs",
      "glb": "assets/scenes/rooms/scene_76/layoutvlm.glb",
-     "glb_bytes": 579524,
+     "glb_bytes": 419400,
      "poster": "assets/img/rooms/scene_76/layoutvlm.webp",
      "poster_dark": "assets/img/rooms/scene_76/layoutvlm.dark.webp",
      "poster_size": [
@@ -8177,23 +8482,23 @@
      ],
      "metrics": {
       "objects": 4,
-      "lrs": 8.0,
+      "lrs": 10.0,
       "col": 0.0,
-      "oob": 25.0,
-      "fun": 100
+      "oob": 0.0,
+      "fun": 67
      },
      "shown_objects": 4,
      "inventory": [
       [
-       "radiator",
+       "bathtub",
        1
       ],
       [
-       "shower",
+       "cabinet",
        1
       ],
       [
-       "sink",
+       "shelf",
        1
       ],
       [
@@ -8201,14 +8506,15 @@
        1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "matched",
+     "selected": "scenesmith_076__R00__t3c_c01"
     },
     {
      "key": "layoutgpt",
      "name": "LayoutGPT",
-     "desc": "Gemma-4-31B · zero-shot CSS layout",
+     "desc": "Gemma-4-31B · zero-shot CSS · four runs",
      "glb": "assets/scenes/rooms/scene_76/layoutgpt.glb",
-     "glb_bytes": 847076,
+     "glb_bytes": 487608,
      "poster": "assets/img/rooms/scene_76/layoutgpt.webp",
      "poster_dark": "assets/img/rooms/scene_76/layoutgpt.dark.webp",
      "poster_size": [
@@ -8217,23 +8523,23 @@
      ],
      "metrics": {
       "objects": 4,
-      "lrs": 7.0,
+      "lrs": 8.0,
       "col": 0.0,
       "oob": 0.0,
-      "fun": 100
+      "fun": 67
      },
      "shown_objects": 4,
      "inventory": [
       [
-       "radiator",
+       "bathtub",
        1
       ],
       [
-       "shower",
+       "cabinet",
        1
       ],
       [
-       "sink",
+       "shelf",
        1
       ],
       [
@@ -8241,7 +8547,8 @@
        1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "matched",
+     "selected": "scenesmith_076__R00__t3c_c00"
     }
    ]
   },
@@ -8317,7 +8624,7 @@
      "name": "SceneSmith",
      "desc": "GPT-5.2 · released agentic scenes",
      "glb": "assets/scenes/rooms/scene_75/scenesmith.glb",
-     "glb_bytes": 2584724,
+     "glb_bytes": 2584932,
      "poster": "assets/img/rooms/scene_75/scenesmith.webp",
      "poster_dark": "assets/img/rooms/scene_75/scenesmith.dark.webp",
      "poster_size": [
@@ -8334,7 +8641,7 @@
      "shown_objects": 5,
      "inventory": [
       [
-       "bathroom vanity",
+       "bathroom_vanity",
        1
       ],
       [
@@ -8342,11 +8649,11 @@
        1
       ],
       [
-       "floor basket",
+       "floor_basket",
        1
       ],
       [
-       "laundry hamper",
+       "laundry_hamper",
        1
       ],
       [
@@ -8354,14 +8661,15 @@
        1
       ]
      ],
-     "scored_not_shown": 0
+     "protocol": "released",
+     "selected": "scenesmith_075__R00__released"
     },
     {
      "key": "holodeck",
      "name": "Holodeck",
-     "desc": "Gemma-4-31B · constraint search",
+     "desc": "Gemma-4-31B · door-aware floor solver · four runs",
      "glb": "assets/scenes/rooms/scene_75/holodeck.glb",
-     "glb_bytes": 1078808,
+     "glb_bytes": 1361356,
      "poster": "assets/img/rooms/scene_75/holodeck.webp",
      "poster_dark": "assets/img/rooms/scene_75/holodeck.dark.webp",
      "poster_size": [
@@ -8369,64 +8677,8 @@
       480
      ],
      "metrics": {
-      "objects": 8,
-      "lrs": 2.0,
-      "col": 0.0,
-      "oob": 0.0,
-      "fun": 33
-     },
-     "shown_objects": 10,
-     "inventory": [
-      [
-       "pipe",
-       2
-      ],
-      [
-       "shelves",
-       2
-      ],
-      [
-       "SideTable",
-       1
-      ],
-      [
-       "automatic washer",
-       1
-      ],
-      [
-       "box",
-       1
-      ],
-      [
-       "cabinet",
-       1
-      ],
-      [
-       "poster",
-       1
-      ],
-      [
-       "toilet",
-       1
-      ]
-     ],
-     "elevated_not_evaluated": 2
-    },
-    {
-     "key": "layoutvlm",
-     "name": "LayoutVLM",
-     "desc": "Gemma-4-31B · constraint program + optimisation",
-     "glb": "assets/scenes/rooms/scene_75/layoutvlm.glb",
-     "glb_bytes": 354048,
-     "poster": "assets/img/rooms/scene_75/layoutvlm.webp",
-     "poster_dark": "assets/img/rooms/scene_75/layoutvlm.dark.webp",
-     "poster_size": [
-      480,
-      480
-     ],
-     "metrics": {
-      "objects": 6,
-      "lrs": 7.0,
+      "objects": 4,
+      "lrs": 10.0,
       "col": 0.0,
       "oob": 0.0,
       "fun": 100
@@ -8434,15 +8686,15 @@
      "shown_objects": 6,
      "inventory": [
       [
-       "pipes",
+       "bathtub",
        1
       ],
       [
-       "plumbing chase",
+       "cabinet",
        1
       ],
       [
-       "shower",
+       "frame",
        1
       ],
       [
@@ -8454,18 +8706,56 @@
        1
       ],
       [
-       "washing machine",
+       "towel_rack",
        1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "matched",
+     "selected": "scenesmith_075__R00__t3c_c03"
+    },
+    {
+     "key": "layoutvlm",
+     "name": "LayoutVLM",
+     "desc": "Gemma-4-31B · overlap-loss correction · four runs",
+     "glb": "assets/scenes/rooms/scene_75/layoutvlm.glb",
+     "glb_bytes": 744392,
+     "poster": "assets/img/rooms/scene_75/layoutvlm.webp",
+     "poster_dark": "assets/img/rooms/scene_75/layoutvlm.dark.webp",
+     "poster_size": [
+      480,
+      480
+     ],
+     "metrics": {
+      "objects": 3,
+      "lrs": 10.0,
+      "col": 0.0,
+      "oob": 0.0,
+      "fun": 67
+     },
+     "shown_objects": 3,
+     "inventory": [
+      [
+       "bathtub",
+       1
+      ],
+      [
+       "cabinet",
+       1
+      ],
+      [
+       "toilet",
+       1
+      ]
+     ],
+     "protocol": "matched",
+     "selected": "scenesmith_075__R00__t3c_c01"
     },
     {
      "key": "layoutgpt",
      "name": "LayoutGPT",
-     "desc": "Gemma-4-31B · zero-shot CSS layout",
+     "desc": "Gemma-4-31B · zero-shot CSS · four runs",
      "glb": "assets/scenes/rooms/scene_75/layoutgpt.glb",
-     "glb_bytes": 228644,
+     "glb_bytes": 744272,
      "poster": "assets/img/rooms/scene_75/layoutgpt.webp",
      "poster_dark": "assets/img/rooms/scene_75/layoutgpt.dark.webp",
      "poster_size": [
@@ -8473,40 +8763,29 @@
       480
      ],
      "metrics": {
-      "objects": 6,
-      "lrs": -11.0,
+      "objects": 3,
+      "lrs": 1.0,
       "col": 0.0,
-      "oob": 33.3,
-      "fun": 67
+      "oob": 33.33,
+      "fun": 33
      },
-     "shown_objects": 6,
+     "shown_objects": 3,
      "inventory": [
       [
-       "pipes",
+       "bathtub",
        1
       ],
       [
-       "plumbing chase",
-       1
-      ],
-      [
-       "shower",
-       1
-      ],
-      [
-       "sink",
+       "cabinet",
        1
       ],
       [
        "toilet",
        1
-      ],
-      [
-       "washing machine",
-       1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "matched",
+     "selected": "scenesmith_075__R00__t3c_c03"
     }
    ]
   },
@@ -8582,7 +8861,7 @@
      "name": "SceneSmith",
      "desc": "GPT-5.2 · released agentic scenes",
      "glb": "assets/scenes/rooms/scene_59/scenesmith.glb",
-     "glb_bytes": 3047676,
+     "glb_bytes": 3158724,
      "poster": "assets/img/rooms/scene_59/scenesmith.webp",
      "poster_dark": "assets/img/rooms/scene_59/scenesmith.dark.webp",
      "poster_size": [
@@ -8596,14 +8875,14 @@
       "oob": 0.0,
       "fun": 100
      },
-     "shown_objects": 6,
+     "shown_objects": 7,
      "inventory": [
       [
-       "bath stool",
+       "bath_stool",
        1
       ],
       [
-       "bathroom vanity",
+       "bathroom_vanity",
        1
       ],
       [
@@ -8611,11 +8890,15 @@
        1
       ],
       [
-       "laundry hamper",
+       "laundry_hamper",
        1
       ],
       [
-       "linen cabinet",
+       "linen_cabinet",
+       1
+      ],
+      [
+       "shelf",
        1
       ],
       [
@@ -8623,14 +8906,15 @@
        1
       ]
      ],
-     "scored_not_shown": 0
+     "protocol": "released",
+     "selected": "scenesmith_059__R00__released"
     },
     {
      "key": "holodeck",
      "name": "Holodeck",
-     "desc": "Gemma-4-31B · constraint search",
+     "desc": "Gemma-4-31B · door-aware floor solver · four runs",
      "glb": "assets/scenes/rooms/scene_59/holodeck.glb",
-     "glb_bytes": 795480,
+     "glb_bytes": 592688,
      "poster": "assets/img/rooms/scene_59/holodeck.webp",
      "poster_dark": "assets/img/rooms/scene_59/holodeck.dark.webp",
      "poster_size": [
@@ -8638,32 +8922,24 @@
       480
      ],
      "metrics": {
-      "objects": 6,
-      "lrs": 6.0,
+      "objects": 4,
+      "lrs": 10.0,
       "col": 0.0,
       "oob": 0.0,
-      "fun": 33
+      "fun": 67
      },
-     "shown_objects": 7,
+     "shown_objects": 6,
      "inventory": [
       [
-       "basket",
-       1
-      ],
-      [
-       "bookcase",
-       1
-      ],
-      [
        "cabinet",
+       2
+      ],
+      [
+       "bathtub",
        1
       ],
       [
-       "drawer",
-       1
-      ],
-      [
-       "shelves",
+       "chalkboard",
        1
       ],
       [
@@ -8671,18 +8947,19 @@
        1
       ],
       [
-       "towel rack",
+       "towel_rack",
        1
       ]
      ],
-     "elevated_not_evaluated": 1
+     "protocol": "matched",
+     "selected": "scenesmith_059__R00__t3c_c00"
     },
     {
      "key": "layoutvlm",
      "name": "LayoutVLM",
-     "desc": "Gemma-4-31B · constraint program + optimisation",
+     "desc": "Gemma-4-31B · overlap-loss correction · four runs",
      "glb": "assets/scenes/rooms/scene_59/layoutvlm.glb",
-     "glb_bytes": 104916,
+     "glb_bytes": 953588,
      "poster": "assets/img/rooms/scene_59/layoutvlm.webp",
      "poster_dark": "assets/img/rooms/scene_59/layoutvlm.dark.webp",
      "poster_size": [
@@ -8690,20 +8967,20 @@
       480
      ],
      "metrics": {
-      "objects": 3,
-      "lrs": 8.0,
+      "objects": 4,
+      "lrs": 10.0,
       "col": 0.0,
-      "oob": 0.0,
+      "oob": 25.0,
       "fun": 67
      },
-     "shown_objects": 3,
+     "shown_objects": 4,
      "inventory": [
       [
-       "plumbing chase",
-       1
+       "cabinet",
+       2
       ],
       [
-       "sink",
+       "bathtub",
        1
       ],
       [
@@ -8711,14 +8988,15 @@
        1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "matched",
+     "selected": "scenesmith_059__R00__t3c_c01"
     },
     {
      "key": "layoutgpt",
      "name": "LayoutGPT",
-     "desc": "Gemma-4-31B · zero-shot CSS layout",
+     "desc": "Gemma-4-31B · zero-shot CSS · four runs",
      "glb": "assets/scenes/rooms/scene_59/layoutgpt.glb",
-     "glb_bytes": 137812,
+     "glb_bytes": 997224,
      "poster": "assets/img/rooms/scene_59/layoutgpt.webp",
      "poster_dark": "assets/img/rooms/scene_59/layoutgpt.dark.webp",
      "poster_size": [
@@ -8726,20 +9004,20 @@
       480
      ],
      "metrics": {
-      "objects": 3,
-      "lrs": 3.0,
+      "objects": 4,
+      "lrs": 7.0,
       "col": 0.0,
-      "oob": 0.0,
-      "fun": 67
+      "oob": 50.0,
+      "fun": 33
      },
-     "shown_objects": 3,
+     "shown_objects": 4,
      "inventory": [
       [
-       "plumbing chase",
-       1
+       "cabinet",
+       2
       ],
       [
-       "sink",
+       "bathtub",
        1
       ],
       [
@@ -8747,152 +9025,10 @@
        1
       ]
      ],
-     "elevated_not_evaluated": 0
+     "protocol": "matched",
+     "selected": "scenesmith_059__R00__t3c_c01"
     }
    ]
-  }
- ],
- "houses": [
-  {
-   "id": "a",
-   "title": "Architect-Ant preferred over Holodeck",
-   "winner": "B",
-   "reason": "for its visible kitchen and clearer circulation",
-   "judge": "Claude Sonnet 5",
-   "A": {
-    "key": "holodeck_11",
-    "name": "Holodeck",
-    "house_index": 11,
-    "glb": "assets/scenes/houses/holodeck_11.glb",
-    "glb_bytes": 3018404,
-    "poster": "assets/img/houses/holodeck_11.webp",
-    "poster_size": [
-     1100,
-     809
-    ],
-    "objects": 37,
-    "rooms": 4,
-    "frame_m": [
-     12.226060493562095,
-     9.189237929836402
-    ],
-    "decimated_objects": 14,
-    "max_tris": 3000
-   },
-   "B": {
-    "key": "oursv11b_66",
-    "name": "Architect-Ant",
-    "house_index": 66,
-    "glb": "assets/scenes/houses/oursv11b_66.glb",
-    "glb_bytes": 734536,
-    "poster": "assets/img/houses/oursv11b_66.webp",
-    "poster_size": [
-     1100,
-     750
-    ],
-    "objects": 48,
-    "rooms": 7,
-    "frame_m": [
-     12.962288311132275,
-     9.007145913782368
-    ],
-    "decimated_objects": 5,
-    "max_tris": 3000
-   }
-  },
-  {
-   "id": "b",
-   "title": "Architect-Ant preferred over SceneSmith",
-   "winner": "A",
-   "reason": "for its cooking/dining setup and complete bathroom",
-   "judge": "Claude Sonnet 5",
-   "A": {
-    "key": "oursv11b_57",
-    "name": "Architect-Ant",
-    "house_index": 57,
-    "glb": "assets/scenes/houses/oursv11b_57.glb",
-    "glb_bytes": 705768,
-    "poster": "assets/img/houses/oursv11b_57.webp",
-    "poster_size": [
-     1100,
-     856
-    ],
-    "objects": 34,
-    "rooms": 6,
-    "frame_m": [
-     10.324709395619243,
-     8.064940183889421
-    ],
-    "decimated_objects": 6,
-    "max_tris": 3000
-   },
-   "B": {
-    "key": "scenesmith_8",
-    "name": "SceneSmith",
-    "house_index": 8,
-    "glb": "assets/scenes/houses/scenesmith_8.glb",
-    "glb_bytes": 2222140,
-    "poster": "assets/img/houses/scenesmith_8.webp",
-    "poster_size": [
-     1100,
-     425
-    ],
-    "objects": 14,
-    "rooms": 3,
-    "frame_m": [
-     11.05,
-     4.3500000000000005
-    ],
-    "decimated_objects": 17,
-    "max_tris": 3000
-   }
-  },
-  {
-   "id": "c",
-   "title": "SceneSmith preferred over Architect-Ant",
-   "winner": "A",
-   "reason": "for clearer circulation and separation of living and sleeping areas",
-   "judge": "Claude Sonnet 5",
-   "A": {
-    "key": "scenesmith_30",
-    "name": "SceneSmith",
-    "house_index": 30,
-    "glb": "assets/scenes/houses/scenesmith_30.glb",
-    "glb_bytes": 16648780,
-    "poster": "assets/img/houses/scenesmith_30.webp",
-    "poster_size": [
-     718,
-     1400
-    ],
-    "objects": 128,
-    "rooms": 14,
-    "frame_m": [
-     16.09,
-     31.55
-    ],
-    "decimated_objects": 214,
-    "max_tris": 3000
-   },
-   "B": {
-    "key": "oursv11b_39",
-    "name": "Architect-Ant",
-    "house_index": 39,
-    "glb": "assets/scenes/houses/oursv11b_39.glb",
-    "glb_bytes": 542948,
-    "poster": "assets/img/houses/oursv11b_39.webp",
-    "poster_size": [
-     1100,
-     1369
-    ],
-    "objects": 30,
-    "rooms": 5,
-    "frame_m": [
-     6.768172424009281,
-     8.243005763653562
-    ],
-    "decimated_objects": 3,
-    "max_tris": 3000
-   }
   }
  ],
  "selection": {
@@ -8905,9 +9041,9 @@
   },
   "figure_rooms_selected": [
    22,
-   29,
-   57,
-   100
+   43,
+   67,
+   76
   ]
  }
 }

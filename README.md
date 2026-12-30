@@ -6,8 +6,11 @@ Fedor Rodionov, Aleksandar Cvejić, Michael Birsak, John Femiani, Peter Wonka
 
 [Paper (arXiv)](https://arxiv.org/pdf/2606.10953) · [AntPlan dataset](https://huggingface.co/datasets/OldDelorean/AntPlan)
 
-This repository holds the static project page: interactive 3D comparisons of furnished SS109 rooms and whole houses,
-rendered from the scenes used in the paper. It has no build step; three.js loads from a CDN.
+The [room gallery](https://olddelorean.github.io/Architect-Ant/#explore) shows 24 shells with the revised baseline runs and the original Architect-Ant demos. In the [blind room study](https://olddelorean.github.io/Architect-Ant/#preference), browse all 109 image pairs from the paper and reveal the methods and judges’ decisions. [Download the 218 votes, explanations, scores and image hashes](assets/data/room-votes.csv). This study used the original image-conditioned model, not the interactive demos.
+
+The [house gallery](https://olddelorean.github.io/Architect-Ant/#houses) shows 17 curated Architect-Ant homes against Holodeck on the same plans and SceneSmith on different plans. Switch between each pair’s judged images and interactive 3D views. [Download the votes and zone ratings](assets/data/house-votes.csv) or inspect the [pair assignments, image hashes and explanations](assets/data/houses.json).
+
+The static site has no build step; three.js loads from a CDN.
 
 ## Preview locally
 
