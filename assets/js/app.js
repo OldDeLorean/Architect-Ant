@@ -284,18 +284,16 @@ class Viewer {
     const vfov = THREE.MathUtils.degToRad(this.camera.fov);
     const hfov = 2 * Math.atan(Math.tan(vfov / 2) * this.camera.aspect);
     let dist = (radius / Math.sin(Math.min(vfov, hfov) / 2)) * (mode === 'top' ? 0.9 : 0.96);
-    if (this.kind === 'room') {
-      // The diagonal estimate can crop the back wall of a small, tall room.
-      // Fit the shell, not the furniture: outliers must not change the scale between methods.
-      const width = view === 'east' ? size.z : size.x;
-      const depth = view === 'east' ? size.x : size.z;
-      const sin = Math.sin(el), cos = Math.cos(el);
-      const xFit = width / (2 * 0.94 * Math.tan(hfov / 2));
-      const yScale = 1 / (0.94 * Math.tan(vfov / 2));
-      for (const y of [this.arch.min.y - target.y, this.arch.max.y - target.y]) {
-        for (const z of [-depth / 2, depth / 2]) {
-          dist = Math.max(dist, sin * y + cos * z + Math.max(xFit, Math.abs(cos * y - sin * z) * yScale));
-        }
+    // Fit the shell corners as well as the diagonal. Long plans otherwise clip
+    // in square phone views. Furniture outliers must not change the scale.
+    const width = view === 'east' ? size.z : size.x;
+    const depth = view === 'east' ? size.x : size.z;
+    const sin = dir.y, cos = view === 'east' ? dir.x : dir.z;
+    const xFit = width / (2 * 0.94 * Math.tan(hfov / 2));
+    const yScale = 1 / (0.94 * Math.tan(vfov / 2));
+    for (const y of [this.arch.min.y - target.y, this.arch.max.y - target.y]) {
+      for (const z of [-depth / 2, depth / 2]) {
+        dist = Math.max(dist, sin * y + cos * z + Math.max(xFit, Math.abs(cos * y - sin * z) * yScale));
       }
     }
     this.camera.position.copy(target).addScaledVector(dir, dist);
@@ -412,6 +410,16 @@ function toggleFullscreen(el) {
   else if (el.requestFullscreen) el.requestFullscreen().catch(() => {});
 }
 
+// Keep the active thumbnail visible without scrolling the page vertically.
+function revealThumbnail(item) {
+  const strip = item.parentElement;
+  if (strip.scrollWidth <= strip.clientWidth) return;
+  const offset = item.getBoundingClientRect().left - strip.getBoundingClientRect().left;
+  if (offset < 3 || offset + item.offsetWidth > strip.clientWidth - 3) {
+    strip.scrollLeft += offset - (strip.clientWidth - item.offsetWidth) / 2;
+  }
+}
+
 /* ------------------------------------------------------------------ rooms */
 function dslHTML(text) {
   const esc = (x) => x.replace(/&/g, '&amp;').replace(/</g, '&lt;');
@@ -459,7 +467,7 @@ function initRooms(data, gl) {
           if (state.sync) viewers.B.copyCamera(viewers.A);
         }, true);
       }
-      p.tool('full', 'Fullscreen', () => toggleFullscreen(p.el));
+      if (p.el.requestFullscreen) p.tool('full', 'Fullscreen', () => toggleFullscreen(p.el));
       v.onCamera = (src) => {
         if (!state.sync || state.single) return;
         const other = viewers[s === 'A' ? 'B' : 'A'];
@@ -491,7 +499,12 @@ function initRooms(data, gl) {
     openMenu = null;
   };
   document.addEventListener('pointerdown', (e) => { if (openMenu && !openMenu.wrap.contains(e.target)) closeMenu(); });
-  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeMenu(); });
+  document.addEventListener('keydown', (e) => {
+    if (openMenu && e.key === 'Escape') {
+      openMenu.btn.focus({ preventScroll: true });
+      closeMenu();
+    }
+  });
 
   function choose(i) {
     closeMenu();
@@ -550,7 +563,8 @@ function initRooms(data, gl) {
     const step = (d) => choose(list[(k + d + list.length) % list.length][1]);
     $('#room-line').replaceChildren(
       h('button', { class: 'step', type: 'button', 'aria-label': 'Previous room', onclick: () => step(-1) }, '‹'),
-      h('span', {}, h('b', {}, `${cur.label} ${k + 1} of ${list.length}`), mixedKinds(cur.room) ? ` · ${cur.kind}` : '', ` · shell #${cur.id} · ${cur.interior_m[0]} × ${cur.interior_m[1]} m`,
+      h('span', {}, h('b', {}, `${mixedKinds(cur.room) ? cur.kind[0].toUpperCase() + cur.kind.slice(1) : cur.label} ${k + 1} of ${list.length}`),
+        ` · shell #${cur.id} · `, h('span', { class: 'dimensions' }, `${cur.interior_m[0]} × ${cur.interior_m[1]} m`),
         cur.figure ? h('span', { class: 'figtag' }, 'paper shell') : null),
       h('button', { class: 'step', type: 'button', 'aria-label': 'Next room', onclick: () => step(1) }, '›'));
   }
@@ -584,13 +598,15 @@ function initRooms(data, gl) {
     strip.replaceChildren(...room().methods.map((m) => {
       const slots = ['A', 'B'].filter((s) => state[s] === m.key && (s === 'A' || !state.single));
       return h('button', {
-        class: `card${m.key === 'oursv11b' ? ' ours' : ''}`, type: 'button', 'aria-current': String(slots.length > 0),
+        class: 'card', type: 'button', 'aria-current': String(slots.length > 0),
         title: `${m.name}: ${m.desc}`, onclick: () => assign(state.single ? 'A' : state.focus, m.key),
       }, h('img', { src: posterOf(m), alt: `${m.name} render`, loading: 'lazy' }),
       h('div', { class: 'slots' }, slots.map((s) => h('span', {}, s))),
       h('div', { class: 'nm' }, m.name),
       h('div', { class: 'sc' }, `LRS ${fmt(m.metrics.lrs)}`));
     }));
+    const active = state[state.single ? 'A' : state.focus];
+    revealThumbnail(strip.children[room().methods.findIndex((m) => m.key === active)]);
   }
 
   function renderTable() {
@@ -606,7 +622,6 @@ function initRooms(data, gl) {
     $('#room-table').replaceChildren(h('table', { class: 'mini' },
       h('thead', {}, h('tr', {}, h('th', {}, 'Method'), h('th', {}, 'Objects'), h('th', {}, 'COL+ % ↓'), h('th', {}, 'OOB % ↓'), h('th', {}, 'FUN+ % ↑'), h('th', {}, 'LRS ↑'))),
       tbody));
-    $('#room-study-link').href = studyLink(r.id);
     const ours = method('oursv11b');
     const native = r.methods.some((m) => m.protocol === 'native');
     $('#room-protocol').textContent = 'SceneSmith shows its released scene. Holodeck, LayoutVLM and LayoutGPT received its furniture list.' +
@@ -648,9 +663,13 @@ function initRooms(data, gl) {
       state.single = single;
       $$('#room-mode button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
       stage.classList.toggle('single', single);
-      if (!single && gl) {
-        if (stale || viewers.B.roomId !== room().id) { stale = false; renderPanel('B', true); }
-        else if (viewers.A.model) viewers.B.copyCamera(viewers.A);
+      if (!single) {
+        if (state.A === state.B) {
+          state.B = state.A === 'oursv11b' ? 'scenesmith' : 'oursv11b';
+          stale = true;
+        }
+        if (stale || (gl && viewers.B.roomId !== room().id)) { stale = false; renderPanel('B', true); }
+        else if (gl && viewers.A.model) viewers.B.copyCamera(viewers.A);
       }
       renderStrip(); renderTable(); setFocus(state.focus);
     });
@@ -670,9 +689,8 @@ function initRooms(data, gl) {
   themeHooks.add(() => { renderTabs(); renderStrip(); });
 }
 
-/* ------------------------------------------------------------------ blind room study */
+/* ------------------------------------------------------------------ houses */
 const judges = { sonnet: 'Claude Sonnet 5', kimi: 'Kimi K3' };
-const studyLink = (id) => `?room=${id}#preference`;
 
 function showVotes(votes, methods, host, reasons) {
   reasons.replaceChildren();
@@ -684,91 +702,6 @@ function showVotes(votes, methods, host, reasons) {
   }));
 }
 
-function roomSummary(pairs) {
-  const groups = [
-    ['Bathroom', pairs.filter((p) => p.room === 'bathroom')],
-    ['Bedroom', pairs.filter((p) => p.room === 'bedroom')],
-    ['Kitchen / dining', pairs.filter((p) => p.room === 'kitchen' || p.room === 'diningroom')],
-    ['Living room', pairs.filter((p) => p.room === 'livingroom')],
-    ['Overall', pairs],
-  ];
-  const bars = $('#pref-bars');
-  for (const [tag, name] of Object.entries(judges)) {
-    const box = h('div', { class: 'pref-judge' }, h('h4', {}, name));
-    for (const [label, rows] of groups) {
-      const counts = { ant: 0, tie: 0, scenesmith: 0 };
-      for (const p of rows) counts[p[p.votes[tag].preference] ?? 'tie']++;
-      const { ant, tie, scenesmith } = counts;
-      const bar = h('div', { class: 'bar', role: 'img',
-        'aria-label': `${label}: Architect-Ant ${ant}, tie ${tie}, SceneSmith ${scenesmith}` });
-      for (const [cls, title, n] of [['w', 'Architect-Ant', ant], ['t', 'Tie', tie], ['l', 'SceneSmith', scenesmith]]) {
-        if (n) bar.append(h('i', { class: cls, style: `flex:${n}`, 'data-tip': `${title}: ${n} of ${rows.length}` },
-          cls === 'w' ? h('span', {}, n) : null));
-      }
-      box.append(h('div', { class: 'pref-row' },
-        h('div', { class: 'lab' }, label, h('span', {}, `n=${rows.length}`)), bar,
-        h('div', { class: 'val' }, `${ant} / ${tie} / ${scenesmith}`)));
-    }
-    bars.append(box);
-  }
-  const scores = groups.map(([label, rows]) => {
-    const mean = (key) => fmt(rows.reduce((sum, p) => sum + p.lrs[key], 0) / rows.length, 2);
-    return `${label} ${mean('ant')} / ${mean('scenesmith')}`;
-  });
-  bars.append(h('p', { class: 'table-note' }, `Mean LRS (Architect-Ant / SceneSmith): ${scores.join(' · ')}.`));
-}
-
-function initRoomStudy(pairs) {
-  roomSummary(pairs);
-  const filter = $('#study-filter');
-  const labels = Object.fromEntries([...filter.options].map((o) => [o.value, o.text]));
-  const names = { ant: 'Architect-Ant', scenesmith: 'SceneSmith' };
-  const select = $('#study-pair');
-  const results = $('#study-results');
-  const reveal = $('#study-reveal');
-  const stage = $('#study-stage');
-  const requested = new URLSearchParams(location.search).get('room');
-  let visible;
-
-  function filterPairs(id) {
-    visible = filter.value ? pairs.filter((p) => p.room === filter.value) : pairs;
-    select.replaceChildren(...visible.map((p) => h('option', { value: p.id }, `${labels[p.room]} · #${p.id}`)));
-    show(Math.max(0, visible.findIndex((p) => String(p.id) === id)));
-  }
-
-  function display(revealed) {
-    const pair = visible[select.selectedIndex];
-    results.hidden = !revealed;
-    reveal.textContent = revealed ? 'Hide methods and votes' : 'Reveal methods and votes';
-    reveal.setAttribute('aria-expanded', String(revealed));
-    const methods = { A: names[pair.A], B: names[pair.B] };
-    for (const slot of ['A', 'B']) {
-      $(`[data-letter="${slot}"]`, stage).textContent = revealed
-        ? `${slot} · ${methods[slot]} · LRS ${fmt(pair.lrs[pair[slot]], 2)}` : `Image ${slot}`;
-    }
-    if (revealed) showVotes(pair.votes, methods, $('.judges', results), $('.reasons', results));
-  }
-
-  function show(index) {
-    select.selectedIndex = (index + visible.length) % visible.length;
-    const { id } = visible[select.selectedIndex];
-    $('#study-link').href = studyLink(id);
-    stage.replaceChildren(...['A', 'B'].map((slot) => {
-      const url = `assets/img/room-study/${id}-${slot}.jpg`;
-      return h('a', { class: 'panel', href: url, target: '_blank', rel: 'noopener' },
-        h('div', { class: 'panel-head' }, h('b', { 'data-letter': slot }), h('span', { class: 'small' }, 'Full image ↗')),
-        h('img', { loading: 'lazy', src: url, alt: `Judged room #${id}, option ${slot}` }));
-    }));
-    display(false);
-  }
-  filter.onchange = () => filterPairs(select.value);
-  reveal.onclick = () => display(results.hidden);
-  select.onchange = () => show(select.selectedIndex);
-  $$('#study-controls .step').forEach((b, i) => { b.onclick = () => show(select.selectedIndex + (i ? 1 : -1)); });
-  filterPairs(requested);
-}
-
-/* ------------------------------------------------------------------ houses */
 function initHouses({ homes, assets }, gl) {
   const names = { architect_ant: 'Architect-Ant', holodeck: 'Holodeck', scenesmith: 'SceneSmith' };
   const baselines = ['holodeck', 'scenesmith'];
@@ -776,11 +709,15 @@ function initHouses({ homes, assets }, gl) {
     const key = pair[pair.votes[tag].preference];
     return key ? assets[key].method : 'tie';
   };
-  for (const [tag, name] of Object.entries(judges)) {
-    $('#house-results tbody').append(h('tr', {}, h('td', {}, name), baselines.map((vs) => {
+  for (const vs of baselines) {
+    const plan = vs === 'holodeck' ? 'same plan' : 'different plans';
+    const body = h('tbody', {}, h('tr', {}, h('th', { scope: 'rowgroup', colspan: 4 }, `${names[vs]} · ${plan}`)));
+    for (const [tag, name] of Object.entries(judges)) {
       const votes = homes.map((row) => winner(row[vs], tag));
-      return h('td', {}, ['architect_ant', 'tie', vs].map((m) => votes.filter((w) => w === m).length).join(' / '));
-    })));
+      body.append(h('tr', {}, h('td', {}, name),
+        ['architect_ant', 'tie', vs].map((m) => h('td', {}, votes.filter((w) => w === m).length))));
+    }
+    $('#house-results').append(body);
   }
 
   const stage = $('#house-stage');
@@ -805,7 +742,7 @@ function initHouses({ homes, assets }, gl) {
     const v = new Viewer(p.viewport, { kind: 'house' });
     p.tool('reset', 'Reset view', () => v.frame('south'));
     p.tool('top', 'Top view', () => v.frame('south', 'top'));
-    p.tool('full', 'Fullscreen', () => toggleFullscreen(p.el));
+    if (p.el.requestFullscreen) p.tool('full', 'Fullscreen', () => toggleFullscreen(p.el));
     const input = h('input', { type: 'range', min: '0.3', max: '2.8', step: '0.05', value: String(v.cutHeight), 'aria-label': 'Plan cut height' });
     const out = h('span', {}, `${v.cutHeight.toFixed(1)} m`);
     input.addEventListener('input', () => {
@@ -853,6 +790,7 @@ function initHouses({ homes, assets }, gl) {
     const pair = home[baseline];
     for (const b of $$('#house-tabs button')) b.setAttribute('aria-pressed', String(b.dataset.vs === baseline));
     thumbnails.forEach((b, i) => b.setAttribute('aria-current', String(i === current)));
+    revealThumbnail(thumbnails[current]);
     $('#house-position').textContent = `Home ${current + 1} of ${homes.length} · Plan ${home.id}`;
     $('#house-link').href = `?house=${home.id}&vs=${baseline}#houses`;
     $('#house-context').textContent = pair.brief
@@ -883,8 +821,95 @@ function initHouses({ homes, assets }, gl) {
   show(current);
 }
 
+/* ------------------------------------------------------------------ results */
+function initTables() {
+  const metrics = $('#metrics');
+  const comparison = $('#comparison');
+  const columns = { scores: [10, 11, 12], geometry: [7, 8, 9], openings: [13, 14, 15], stats: [2, 3, 4, 5, 6] };
+  const narrow = matchMedia('(max-width: 1020px)');
+  function selectMetrics() {
+    const visible = narrow.matches && columns[metrics.value];
+    comparison.tHead.rows[0].hidden = !!visible;
+    for (const row of comparison.rows) {
+      if (row.cells.length === 1) {
+        row.cells[0].colSpan = visible ? visible.length + 1 : 15;
+      } else if (!row.classList.contains('group')) {
+        for (const cell of row.cells) {
+          cell.hidden = !!visible && cell.cellIndex > 0 && !visible.includes(cell.cellIndex + 1);
+        }
+      }
+    }
+    comparison.parentElement.scrollLeft = 0;
+  }
+  metrics.addEventListener('change', selectMetrics);
+  narrow.addEventListener('change', selectMetrics);
+  selectMetrics();
+
+  // Both phone views read the paper tables directly, including uncertainty and ties.
+  const ablation = $('#ablation');
+  const [mean, best] = Array.from(ablation.tBodies, (body) => [...body.rows].slice(1));
+  const room = h('select', { 'aria-label': 'Room type for training results' },
+    mean.map((row, i) => h('option', { value: String(i) }, row.cells[0].textContent)));
+  const compact = h('table', { 'aria-label': 'Training scores by model' },
+    h('thead', {}, h('tr', {}, h('th', {}, 'Model'), h('th', {}, 'Mean LRS'), h('th', {}, 'Best of 8'))));
+  const showRoom = () => {
+    const body = h('tbody');
+    ['Base', 'SFT', 'SFT + direct-DSL GRPO', 'SFT + reasoning GRPO', 'Δ [95% CI]'].forEach((name, i) => {
+      const scores = [mean, best].map((rows) => {
+        const cell = rows[room.selectedIndex].cells[i + 1].cloneNode(true);
+        const [score, ...interval] = cell.textContent.split(' ');
+        cell.replaceChildren(score, h('small', {}, interval.join(' ')));
+        return cell;
+      });
+      body.append(h('tr', {}, h('td', {}, name), scores));
+    });
+    compact.tBodies[0]?.remove();
+    compact.append(body);
+  };
+  room.addEventListener('change', showRoom);
+  ablation.parentElement.after(h('div', { class: 'compact-table' },
+    h('label', {}, 'Room', room), h('div', { class: 'table-wrap' }, compact)));
+  showRoom();
+
+  const knowledge = $('#knowledge-table');
+  for (const dot of $$('.dot', knowledge)) {
+    dot.setAttribute('role', 'img');
+    dot.setAttribute('aria-label', dot.classList.contains('on') ? 'Yes' : 'No');
+  }
+  const criteria = [...knowledge.tBodies[0].rows];
+  const methods = [...knowledge.tHead.rows[0].cells].slice(1);
+  const key = h('ol', {}, criteria.map((r) => h('li', {}, r.cells[0].textContent)));
+  const matrix = h('table', { 'aria-label': knowledge.getAttribute('aria-label') },
+    h('thead', {}, h('tr', {}, h('th', {}, 'Method'), criteria.map((r, i) =>
+      h('th', { 'aria-label': r.cells[0].textContent }, i + 1)))),
+    h('tbody', {}, methods.map((method, i) =>
+      h('tr', {}, h('td', {}, method.textContent), criteria.map((r) => r.cells[i + 1].cloneNode(true))))));
+  knowledge.parentElement.after(h('div', { class: 'compact-table' }, key, h('div', { class: 'table-wrap' }, matrix)));
+  ablation.parentElement.classList.add('wide-table');
+  knowledge.parentElement.classList.add('wide-table');
+}
+
 /* ------------------------------------------------------------------ page chrome */
 function initChrome() {
+  const contents = $('#contents');
+  const close = () => contents.setAttribute('aria-expanded', 'false');
+  contents.addEventListener('click', () => {
+    contents.setAttribute('aria-expanded', String(contents.getAttribute('aria-expanded') !== 'true'));
+  });
+  $('.nav').addEventListener('click', (e) => { if (e.target.closest('a')) close(); });
+  document.addEventListener('pointerdown', (e) => { if (!e.target.closest('.nav')) close(); });
+  document.addEventListener('focusin', (e) => { if (!e.target.closest('.nav')) close(); });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && contents.getAttribute('aria-expanded') === 'true') {
+      close();
+      contents.focus();
+    }
+  });
+  for (const image of $$('figure > img')) {
+    const link = h('a', { href: image.src, target: '_blank', rel: 'noopener' });
+    image.replaceWith(link);
+    link.append(image);
+  }
   // scroll-spy: the active entry is the last target whose top has passed 35% of the viewport
   const links = $$('.nav a.link');
   const targets = links.map((a) => [a, $(a.getAttribute('href'))]).filter(([, t]) => t);
@@ -936,22 +961,23 @@ function initChrome() {
 
 async function main() {
   initChrome();
+  initTables();
   const gl = webglOK();
   if (!gl) $$('.needs-webgl').forEach((el) => (el.hidden = false));
   if (gl) requestAnimationFrame(loop);
   window.__viewers = viewers; // for automated checks
   const load = async (file, init) => {
-    const response = await fetch(`assets/data/${file}.json?v=houses17`);
+    const response = await fetch(`assets/data/${file}.json?v=matched109`);
     if (!response.ok) throw new Error(`${file}: ${response.status}`);
     init(await response.json(), gl);
   };
-  await Promise.all([load('scenes', initRooms), load('houses', initHouses), load('room-study', initRoomStudy)]);
+  await Promise.all([load('scenes', initRooms), load('houses', initHouses)]);
   // The room explorer changes the position of links below it as it loads.
   const anchor = location.hash;
-  if (['#houses', '#antplan', '#preference', '#results', '#training'].includes(anchor)) {
+  const target = document.getElementById(anchor.slice(1));
+  if (target) {
     await document.fonts.ready;
-    const target = anchor === '#preference' && new URLSearchParams(location.search).has('room') ? '#study-controls' : anchor;
-    if (location.hash === anchor) $(target).scrollIntoView({ behavior: 'instant' });
+    if (location.hash === anchor) target.scrollIntoView({ behavior: 'instant' });
   }
   document.documentElement.classList.add('gallery-ready');
 }

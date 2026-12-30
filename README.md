@@ -6,9 +6,9 @@ Fedor Rodionov, Aleksandar Cvejić, Michael Birsak, John Femiani, Peter Wonka
 
 [Paper (arXiv)](https://arxiv.org/pdf/2606.10953) · [AntPlan dataset](https://huggingface.co/datasets/OldDelorean/AntPlan)
 
-The [room gallery](https://olddelorean.github.io/Architect-Ant/#explore) shows 24 shells with the revised baseline runs and the original Architect-Ant demos. In the [blind room study](https://olddelorean.github.io/Architect-Ant/#preference), browse all 109 image pairs from the paper and reveal the methods and judges’ decisions. [Download the 218 votes, explanations, scores and image hashes](assets/data/room-votes.csv). This study used the original image-conditioned model, not the interactive demos.
+The [room gallery](https://olddelorean.github.io/Architect-Ant/#explore) shows 24 floor plans with the revised baseline runs and the original Architect-Ant demos. The separate [blind comparison](https://olddelorean.github.io/Architect-Ant/#preference) reports aggregate results for the final text-only models against SceneSmith on all 109 rooms in Table 3a.
 
-The [house gallery](https://olddelorean.github.io/Architect-Ant/#houses) shows 17 curated Architect-Ant homes against Holodeck on the same plans and SceneSmith on different plans. Switch between each pair’s judged images and interactive 3D views. [Download the votes and zone ratings](assets/data/house-votes.csv) or inspect the [pair assignments, image hashes and explanations](assets/data/houses.json).
+The [home gallery](https://olddelorean.github.io/Architect-Ant/#houses) compares 17 selected Architect-Ant homes with Holodeck on the same plans and SceneSmith on different plans. Switch between the judged images and interactive 3D views, or open each pair’s judge explanations.
 
 The static site has no build step; three.js loads from a CDN.
 
