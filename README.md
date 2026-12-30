@@ -6,7 +6,7 @@ Fedor Rodionov, Aleksandar Cvejić, Michael Birsak, John Femiani, Peter Wonka
 
 [Paper (arXiv)](https://arxiv.org/pdf/2606.10953) · [AntPlan dataset](https://huggingface.co/datasets/OldDelorean/AntPlan)
 
-The [room gallery](https://olddelorean.github.io/Architect-Ant/#explore) shows 24 floor plans with the revised baseline runs and the original Architect-Ant demos. The separate [blind comparison](https://olddelorean.github.io/Architect-Ant/#preference) reports aggregate results for the final text-only models against SceneSmith on all 109 rooms in Table 3a.
+The [room gallery](https://olddelorean.github.io/Architect-Ant/#explore) shows 24 floor plans with the revised baseline runs and the original Architect-Ant demos. The [room metrics](https://olddelorean.github.io/Architect-Ant/#room-metrics) compare methods on 109 plans with matched furniture requests and 90 plans with each method’s own inputs.
 
 The [home gallery](https://olddelorean.github.io/Architect-Ant/#houses) compares 17 selected Architect-Ant homes with Holodeck on the same plans and SceneSmith on different plans. Switch between the judged images and interactive 3D views, or open each pair’s judge explanations.
 

@@ -845,24 +845,19 @@ function initTables() {
   narrow.addEventListener('change', selectMetrics);
   selectMetrics();
 
-  // Both phone views read the paper tables directly, including uncertainty and ties.
+  // Build both phone views from the desktop tables.
   const ablation = $('#ablation');
-  const [mean, best] = Array.from(ablation.tBodies, (body) => [...body.rows].slice(1));
+  const rooms = [...ablation.tBodies[0].rows];
+  const models = [...ablation.tHead.rows[1].cells].slice(0, 3);
   const room = h('select', { 'aria-label': 'Room type for training results' },
-    mean.map((row, i) => h('option', { value: String(i) }, row.cells[0].textContent)));
+    rooms.map((row, i) => h('option', { value: String(i) }, row.cells[0].textContent)));
   const compact = h('table', { 'aria-label': 'Training scores by model' },
     h('thead', {}, h('tr', {}, h('th', {}, 'Model'), h('th', {}, 'Mean LRS'), h('th', {}, 'Best of 8'))));
   const showRoom = () => {
-    const body = h('tbody');
-    ['Base', 'SFT', 'SFT + direct-DSL GRPO', 'SFT + reasoning GRPO', 'Δ [95% CI]'].forEach((name, i) => {
-      const scores = [mean, best].map((rows) => {
-        const cell = rows[room.selectedIndex].cells[i + 1].cloneNode(true);
-        const [score, ...interval] = cell.textContent.split(' ');
-        cell.replaceChildren(score, h('small', {}, interval.join(' ')));
-        return cell;
-      });
-      body.append(h('tr', {}, h('td', {}, name), scores));
-    });
+    const cells = rooms[room.selectedIndex].cells;
+    const body = h('tbody', {}, models.map((model, i) =>
+      h('tr', {}, h('td', {}, model.textContent),
+        cells[1 + i].cloneNode(true), cells[1 + models.length + i].cloneNode(true))));
     compact.tBodies[0]?.remove();
     compact.append(body);
   };

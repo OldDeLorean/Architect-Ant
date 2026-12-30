@@ -216,9 +216,7 @@ figcaption b, .caption b { color: var(--ink); font-weight: 600; }
 /* ---------- sections ---------- */
 section.block { margin-top: 86px; }
 .sec-head { margin-bottom: 36px; }
-.sec-num { font: 500 12px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); display: flex; align-items: center; gap: 12px; }
-.sec-num::after { content: ""; flex: 1; height: 1px; background: var(--rule); }
-h2 { font: 500 clamp(32px, 4.4vw, 48px)/1.08 var(--serif); letter-spacing: -.028em; margin: 18px 0 16px; }
+h2 { font: 500 clamp(32px, 4.4vw, 48px)/1.08 var(--serif); letter-spacing: -.028em; margin: 0 0 14px; border-top: 1px solid var(--rule); padding-top: 24px; }
 h3 { font: 600 19px/1.3 var(--sans); letter-spacing: -.012em; margin: 56px 0 10px; }
 h3 .tag { font: 500 11px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-right: 10px; vertical-align: 2px; }
 .lede { font-size: 18px; line-height: 1.6; color: var(--ink-2); max-width: var(--text); margin: 0; }
@@ -383,6 +381,9 @@ th, td { padding: 10px 10px; text-align: right; white-space: nowrap; }
 th:first-child, td:first-child { text-align: left; padding-left: 4px; }
 thead th { font: 500 11.5px/1.3 var(--mono); letter-spacing: .02em; color: var(--muted); border-bottom: 1px solid var(--rule-strong); vertical-align: bottom; }
 thead tr.group th { border-bottom: 0; color: var(--ink); padding-bottom: 2px; text-align: center; }
+#ablation thead th[rowspan] { text-align: left; border-bottom: 1px solid var(--rule-strong); padding-bottom: 10px; }
+#ablation thead tr:last-child th:first-child { text-align: right; position: static; }
+#ablation :is(td, th):nth-last-child(3):not([colspan]) { border-left: 1px solid var(--rule); }
 tbody td { border-bottom: 1px solid var(--rule); }
 tbody tr:last-child td { border-bottom: 0; }
 tbody tr.ours td { background: var(--soft); }
@@ -434,10 +435,7 @@ td .sub { color: var(--muted); font-weight: 400; font-size: 12px; }
 .notes { font-size: 14px; color: var(--ink-2); }
 .notes summary { width: fit-content; padding-block: 10px; cursor: pointer; font-weight: 500; }
 .notes p { max-width: var(--text); }
-#preference .split { margin-top: 22px; gap: 24px; }
-#preference h4 { font-weight: 600; margin: 0 0 8px; }
-#preference tfoot td { font-weight: 600; border-top: 1px solid var(--rule-strong); }
-#preference th, #house-results thead th { font-family: var(--sans); font-size: 13px; letter-spacing: 0; }
+#house-results thead th { font-family: var(--sans); font-size: 13px; letter-spacing: 0; }
 
 /* bibtex */
 .bib { position: relative; }
@@ -469,7 +467,6 @@ footer p { max-width: 640px; margin: 0; }
   }
   .wide-table { display: none; }
   .compact-table { display: block; }
-  .compact-table small { display: block; color: var(--muted); font-weight: 400; font-size: 12px; }
   .compact-table ol { font-size: 14px; padding-left: 24px; }
   .compact-table ol li::marker { font-family: var(--mono); color: var(--muted); }
   .compact-table:has(ol) :is(th,td):not(:first-child) { width: 12%; text-align: center; }
@@ -555,10 +552,9 @@ footer p { max-width: 640px; margin: 0; }
   .kv { display: block; }
   .kv dt { margin-top: 14px; font-size: 13px; }
   .metric-picker select, .compact-table select { flex: 1; }
-  .compact-table :is(th, td), #comparison :is(th, td), #preference :is(th, td), #house-results :is(th, td) { padding: 8px 5px; }
-  #preference table, #house-results, #comparison, .compact-table table { font-size: 13px; }
-  #preference th, #house-results thead th { font-size: 12px; white-space: normal; }
-  .compact-table small { font-size: 11px; }
+  .compact-table :is(th, td), #comparison :is(th, td), #house-results :is(th, td) { padding: 8px 5px; }
+  #house-results, #comparison, .compact-table table { font-size: 13px; }
+  #house-results thead th { font-size: 12px; white-space: normal; }
   .compact-table td:first-child { line-height: 1.35; }
   .table-note { font-size: 13px; }
   .code { padding: 12px; font-size: 12px; }
@@ -581,8 +577,8 @@ footer p { max-width: 640px; margin: 0; }
   .rank-key > :not(:first-child) { padding-inline: 5px; }
   #comparison :is(th, td) { padding-inline: 4px; }
   .compact-table td:first-child { max-width: 90px; }
-  #preference td:first-child, #house-results td:first-child { white-space: normal; }
-  #preference :is(th,td), #house-results :is(th,td) { padding-inline: 3px; }
+  #house-results td:first-child { white-space: normal; }
+  #house-results :is(th,td) { padding-inline: 3px; }
 }
 @media (prefers-reduced-motion: no-preference) {
   html.gallery-ready { scroll-behavior: smooth; }
