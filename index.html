@@ -281,10 +281,10 @@
         </tbody>
       </table>
     </div>
-    <p class="table-note">Architect-Ant’s 29 seconds include generating four layouts and rendering the selected one in 3D. Timings reflect different hardware and levels of parallelism. *SceneSmith’s time is an estimate. We rank each group separately; ties share a rank.</p>
+    <p class="table-note">Architect-Ant’s 29 seconds include generating four layouts and rendering the selected one in 3D. *SceneSmith’s time is an estimate. We rank each group separately; ties share a rank.</p>
     <details class="notes">
       <summary>Comparison protocol and metrics</summary>
-      <p><b>3a.</b> The four Gemma methods use the same floor plan and SceneSmith’s furniture list. We select one of four layouts, penalizing underfilling during selection, and report raw LRS. LayoutVLM’s time includes queueing. SceneSmith contributes its released scene. We estimate its time by scaling the published full-pipeline runtime by object count.</p>
+      <p><b>3a.</b> The four Gemma methods use the same floor plan and SceneSmith’s furniture list. We select one of four layouts, penalizing underfilling during selection, and report raw LRS. SceneSmith contributes its released scene. We estimate its time by scaling the published full-pipeline runtime by object count.</p>
       <p><b>3b.</b> Each method uses its own inputs on 90 bedrooms, living rooms and dining rooms. ReSpace uses its living-room label for dining rooms. It produced no valid result for 17 rooms. These count as −5 for LRS and are excluded from the other layout metrics.</p>
       <p>COL+ and OOB are the percentages of objects in disallowed collisions and outside the room. Acc. pairs measures mutual reachability. FUN+ measures how many required functions are served by accessible objects inside the room. The final columns show missing items and blocked doors and windows.</p>
     </details>
