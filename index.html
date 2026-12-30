@@ -152,7 +152,8 @@
     <h3 id="antplan"><span class="tag">2.1</span>AntPlan</h3>
     <div class="prose">
       <p>AntPlan covers ten room types and 92 object classes. We used RT-DETR-X to extract walls, doors, windows and railings. Annotators labeled rooms and corrected furniture detections.</p>
-      <p>We used 2,320 rooms for training and held out 257 for validation. Within each room type, the two sets come from different floor plans. <a href="https://huggingface.co/datasets/OldDelorean/AntPlan" target="_blank" rel="noopener">AntPlan on Hugging Face</a></p>
+      <p>We trained models for five room types: bedrooms, bathrooms, kitchens, living rooms and dining rooms. Across these five types, we used 2,320 rooms for training and 257 for validation. For each room type, the training and validation rooms came from different floor plans.</p>
+      <p><a href="https://huggingface.co/datasets/OldDelorean/AntPlan" target="_blank" rel="noopener">Browse all 505 floor plans on Hugging Face</a></p>
     </div>
     <figure class="fig">
       <img src="assets/img/examples_fp.webp" width="2400" height="517" loading="lazy" alt="Examples of original architectural floor-plan images from AntPlan.">
@@ -236,10 +237,11 @@
   <section class="block wrap" id="results">
     <div class="sec-head">
       <h2>Results</h2>
+      <p class="lede">Across 109 SceneSmith rooms, Architect-Ant averaged <strong>29 seconds per room</strong> and achieved the highest mean Layout Rule Score (<strong>9.67</strong>). Given the same rooms and furniture lists, Holodeck took about <strong>18× as long</strong> and scored 9.45. LayoutVLM took about <strong>31× as long</strong> and scored 8.81.</p>
     </div>
 
     <h3 id="room-metrics"><span class="tag">3.1</span>Room layouts on SceneSmith</h3>
-    <p class="lede">On 109 rooms with matched furniture lists, Architect-Ant placed every requested item. Holodeck avoided collisions but left out 23.3% of the items.</p>
+    <p class="lede">Architect-Ant placed all 832 requested items. Holodeck avoided collisions but left out 23.3% of the items.</p>
     <label class="metric-picker">Show
       <select id="metrics" aria-controls="comparison">
         <option value="scores">LRS, function and time</option>
@@ -279,10 +281,10 @@
         </tbody>
       </table>
     </div>
-    <p class="table-note">We rank each group separately. Ties share a rank. *SceneSmith’s runtime is an estimate.</p>
+    <p class="table-note">Architect-Ant’s 29 seconds include generating four layouts and rendering the selected one in 3D. Timings reflect different hardware and levels of parallelism. *SceneSmith’s time is an estimate. We rank each group separately; ties share a rank.</p>
     <details class="notes">
       <summary>Comparison protocol and metrics</summary>
-      <p><b>3a.</b> The four Gemma methods use the same floor plan and SceneSmith’s furniture list. We select one of four layouts, penalizing underfilling during selection, and report raw LRS. SceneSmith contributes its released scene. We scale its published runtime by object count. Timing scopes and hardware differ.</p>
+      <p><b>3a.</b> The four Gemma methods use the same floor plan and SceneSmith’s furniture list. We select one of four layouts, penalizing underfilling during selection, and report raw LRS. LayoutVLM’s time includes queueing. SceneSmith contributes its released scene. We estimate its time by scaling the published full-pipeline runtime by object count.</p>
       <p><b>3b.</b> Each method uses its own inputs on 90 bedrooms, living rooms and dining rooms. ReSpace uses its living-room label for dining rooms. It produced no valid result for 17 rooms. These count as −5 for LRS and are excluded from the other layout metrics.</p>
       <p>COL+ and OOB are the percentages of objects in disallowed collisions and outside the room. Acc. pairs measures mutual reachability. FUN+ measures how many required functions are served by accessible objects inside the room. The final columns show missing items and blocked doors and windows.</p>
     </details>
