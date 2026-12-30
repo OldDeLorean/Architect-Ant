@@ -397,8 +397,7 @@
        "sleeping": "usable"
       }
      }
-    },
-    "brief": "A dorm suite with a bedroom, a study room, a common_room, and a bathroom."
+    }
    }
   },
   {
@@ -489,8 +488,7 @@
        "sleeping": "usable"
       }
      }
-    },
-    "brief": "A cozy guest cottage with a bedroom, a sitting area, and a bathroom."
+    }
    }
   },
   {
@@ -581,8 +579,7 @@
        "sleeping": "not_identified"
       }
      }
-    },
-    "brief": "A community center with a main hall, four activity rooms, a kitchen, an office, a reception, a locker room, a hallway, two bathrooms, and a storage room."
+    }
    }
   },
   {
@@ -674,8 +671,7 @@
        "sleeping": "usable"
       }
      }
-    },
-    "brief": "A tiny house with a bedroom, a living-kitchen, and a bathroom."
+    }
    }
   },
   {
@@ -766,8 +762,7 @@
        "sleeping": "usable"
       }
      }
-    },
-    "brief": "This bedroom has a full-size bed against a wall with a cartoon painting above."
+    }
    }
   },
   {
@@ -859,8 +854,7 @@
        "sleeping": "usable"
       }
      }
-    },
-    "brief": "A hotel room with a bedroom and an en-suite bathroom."
+    }
    }
   },
   {
@@ -951,8 +945,7 @@
        "sleeping": "usable"
       }
      }
-    },
-    "brief": "The space includes three rooms: a spacious living room with an L-shaped sectional sofa facing a wall-mounted TV and a rectangular coffee table in front, holding a small serving tray with napkins."
+    }
    }
   },
   {
@@ -1043,8 +1036,7 @@
        "sleeping": "usable"
       }
      }
-    },
-    "brief": "This is a modern bedroom with a spa-like bathroom."
+    }
    }
   },
   {
@@ -1135,8 +1127,7 @@
        "sleeping": "usable"
       }
      }
-    },
-    "brief": "A master bedroom with a king-size bed, an attached walk-in closet, and a master bathroom."
+    }
    }
   },
   {
@@ -1227,8 +1218,7 @@
        "sleeping": "usable"
       }
      }
-    },
-    "brief": "A two-bedroom apartment with a master bedroom, a second bedroom, a living room, a hallway, and a bathroom."
+    }
    }
   },
   {
@@ -1319,8 +1309,7 @@
        "sleeping": "usable"
       }
      }
-    },
-    "brief": "This cozy bedroom features a full-size bed against a wall with two nightstands on each side where the left one has a small clock."
+    }
    }
   },
   {
@@ -1412,8 +1401,7 @@
        "sleeping": "usable"
       }
      }
-    },
-    "brief": "A boutique hotel suite with a bedroom, a living area, a walk-in closet, a dressing room, and a bathroom."
+    }
    }
   },
   {
@@ -1505,8 +1493,7 @@
        "sleeping": "usable"
       }
      }
-    },
-    "brief": "A small family home with a master bedroom, a kids room, a living-dining room, a kitchen, a hallway, and a bathroom."
+    }
    }
   },
   {
@@ -1597,8 +1584,7 @@
        "sleeping": "usable"
       }
      }
-    },
-    "brief": "A boutique hotel with a reception, four guest bedrooms with en-suite bathrooms, a restaurant, a kitchen, a gym, a lounge, and a corridor."
+    }
    }
   },
   {
@@ -1689,8 +1675,7 @@
        "sleeping": "usable"
       }
      }
-    },
-    "brief": "A compact studio apartment with a single open-plan room and a bathroom."
+    }
    }
   },
   {
@@ -1781,8 +1766,7 @@
        "sleeping": "usable"
       }
      }
-    },
-    "brief": "A large family home with a master bedroom, two kids bedrooms, a living room, a kitchen, a dining room, a hallway, and two bathrooms."
+    }
    }
   },
   {
@@ -1873,8 +1857,7 @@
        "sleeping": "usable"
       }
      }
-    },
-    "brief": "A one-bedroom apartment with a bedroom, a living room, and a bathroom."
+    }
    }
   }
  ]

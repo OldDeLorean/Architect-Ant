@@ -793,8 +793,8 @@ function initHouses({ homes, assets }, gl) {
     revealThumbnail(thumbnails[current]);
     $('#house-position').textContent = `Home ${current + 1} of ${homes.length} · Plan ${home.id}`;
     $('#house-link').href = `?house=${home.id}&vs=${baseline}#houses`;
-    $('#house-context').textContent = pair.brief
-      ? `Different plans. SceneSmith’s brief (excerpt): ${pair.brief}`
+    $('#house-context').textContent = baseline === 'scenesmith'
+      ? 'Different plans.'
       : 'Same plan and camera. Each method chose its own furniture.';
     for (const p of panels) showPanel(p, pair[p.slot]);
     showVotes(pair.votes, { A: names[assets[pair.A].method], B: names[assets[pair.B].method] },
@@ -962,7 +962,7 @@ async function main() {
   if (gl) requestAnimationFrame(loop);
   window.__viewers = viewers; // for automated checks
   const load = async (file, init) => {
-    const response = await fetch(`assets/data/${file}.json?v=matched109`);
+    const response = await fetch(`assets/data/${file}.json?v=home-plans`);
     if (!response.ok) throw new Error(`${file}: ${response.status}`);
     init(await response.json(), gl);
   };
